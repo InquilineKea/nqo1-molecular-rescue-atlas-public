@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import {valueAt,footprint,metric,summary,pearson,spearman,lagged,factorial,median} from '../docs/full/cofactor-coupling-core.mjs';
+import {valueAt,footprint,metric,summary,pearson,spearman,lagged,factorial,median,redoxPairs,median} from '../docs/full/cofactor-coupling-core.mjs';
 const base=new URL('../docs/full/data/',import.meta.url),read=f=>fs.readFileSync(new URL(f,base)),json=f=>JSON.parse(read(f)),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),array=b=>new Float32Array(b.buffer,b.byteOffset,b.length/4);
 const idx=json('cofactor-coupling/index.json');assert.equal(idx.replicas.length,17);assert.deepEqual(idx.shape,[2,2,40,549]);assert.equal(idx.ringNames.length,18);
 let checks=0,frames=0,samples=0,medRows=[];
@@ -17,10 +17,12 @@ for(const rec of idx.replicas){const k=rec.key,n=rec.residues.length,b=read('cof
   samples+=40;
  }
  assert.ok(rec.values['C:bend'].every(v=>v>=0&&v<=90));assert.ok(rec.values['D:bend'].every(v=>v>=0&&v<=90));frames+=40;
- medRows.push({...rec,v:median(rec.values['C:bend'])});
+ medRows.push({...rec,v:median(rec.values['C:bend']),x:median(rec.values['C:bend']),y:median(rec.values['D:bend'])});
  console.log(k, 'C bend',median(rec.values['C:bend']).toFixed(3),'D bend',median(rec.values['D:bend']).toFixed(3),'r(C bend, A clamp)',summary(rec.values['C:bend'],rec.values['A:clamp']).r?.toFixed(3));
 }
 assert.equal(frames,680);assert.equal(pearson([1,2,3],[9,7,5]),-1);assert.equal(pearson([1,1,1],[1,2,3]),null);assert.equal(spearman([1,2,2,3],[4,3,3,2]),-1);assert.equal(lagged([0,2,1,3],[9,0,2,1],1),1);
 const f1=factorial(medRows,'oxidized',12217),f2=factorial(medRows,'oxidized',84743);
 assert.ok(Number.isFinite(f1.J)&&Number.isFinite(f2.J));assert.equal(factorial(medRows,'reduced',12217).J,null);assert.equal(factorial(medRows,'reduced',84743).J,null);
 console.log({frames,samples,independentMinimumChecks:checks,oxidizedMedianRingBendInteraction:[f1.J,f2.J],lowEvidenceReducedDouble:'held'});
+
+const pairs=redoxPairs(medRows);assert.equal(pairs.length,10);assert.equal(pairs.filter(q=>Number.isFinite(q.dx)&&Number.isFinite(q.dy)).length,7);assert.ok(pairs.filter(q=>Number.isFinite(q.dx)).every(q=>q.dx>0&&q.dy>0));console.log('14/14 paired site medians increase in reduced archived models; missing contrasts held.');

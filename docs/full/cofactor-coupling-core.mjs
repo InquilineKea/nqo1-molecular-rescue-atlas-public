@@ -35,3 +35,8 @@ export function factorial(rows,redox,seed){
  const r=names.map(g=>rows.find(q=>q.redox===redox&&q.seed===seed&&q.genotype===g)?.v??null);
  return {r,J:r.every(Number.isFinite)?r[3]-r[2]-r[1]+r[0]:null};
 }
+
+export function redoxPairs(rows){
+ const keys=[...new Set(rows.map(r=>r.genotype+'|'+r.seed))];
+ return keys.map(key=>{const [genotype,seed]=key.split('|'),ox=rows.find(r=>r.genotype===genotype&&r.seed===+seed&&r.redox==='oxidized'),red=rows.find(r=>r.genotype===genotype&&r.seed===+seed&&r.redox==='reduced'),delta=k=>Number.isFinite(ox?.[k])&&Number.isFinite(red?.[k])?red[k]-ox[k]:null;return {genotype,seed:+seed,ox,red,dx:delta('x'),dy:delta('y')}})
+}
