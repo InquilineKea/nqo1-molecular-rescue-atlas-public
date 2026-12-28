@@ -49,3 +49,6 @@ header.atlasNav nav button[hidden]{display:none}
 header.atlasNav nav button[aria-selected=true]{background:#23514e;border-color:#79e1cf;color:#e9fffc}
 @media(max-width:760px){header.atlasNav{grid-template-columns:1fr auto;gap:7px;padding:9px 11px}header.atlasNav .brand{grid-column:1;grid-row:1}header.atlasNav .private{grid-column:2;grid-row:1;font-size:.62rem}header.atlasNav .navGroups{grid-column:1/-1;grid-row:2}header.atlasNav nav{grid-row:3}header.atlasNav .brand .logo{width:34px;height:34px}.navGroups button{font-size:.76rem;padding:5px 8px}}
 .v10Launch{background:linear-gradient(125deg,#1d3d4c,#102637 60%)!important;border-color:#476b7e!important}.v10Launch p:not(.kicker){color:#b4d3df}.v10Cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}.v10Cards button{text-align:left;display:grid;gap:6px;padding:13px;background:#112c40;border:1px solid #3f6173;color:#c5f0e9;min-height:99px}.v10Cards small{font-size:.79rem;color:#acc9d8;line-height:1.4}.v10Cards b{font-size:1rem}
+.editionBar{white-space:nowrap;overflow-x:auto;scrollbar-width:none}.editionBar::-webkit-scrollbar{display:none}
+header.atlasNav .navGroups,.wbTabs{scrollbar-width:thin;scrollbar-color:#3f6478 transparent}
+@media(max-width:1400px){header.atlasNav{grid-template-columns:auto 1fr}header.atlasNav .private{display:none}}
