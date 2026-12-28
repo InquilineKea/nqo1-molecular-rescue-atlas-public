@@ -1,0 +1,23 @@
+.clab .clControls{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:15px 0}
+.clab .clControls label{display:flex;flex-direction:column;gap:6px;min-width:175px;max-width:100%;flex:1;font-size:.86rem;color:#a3c4d5}
+.clab .clControls select{width:100%}
+.clab .clControls button{min-height:39px}
+.clab .clGrid{display:grid;grid-template-columns:1.08fr 1fr;gap:14px;min-width:0}
+.clab .clGrid>div{min-width:0}
+.clab canvas{height:335px;display:block;width:100%;background:radial-gradient(ellipse at 45% 35%,#193447,#081727 78%);border:1px solid #2d5268;border-radius:12px}
+.clab canvas[id$="View"]{cursor:grab;touch-action:none}
+.clab .clTableWrap{overflow:auto;max-height:430px;margin:10px 0}
+.clab table{width:100%;min-width:540px}
+.clab table td,.clab table th{text-align:left;padding:7px 9px}
+.clab .clHeat{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:6px;margin:12px 0}
+.clab .clHeat button{min-height:56px;text-align:left;border:1px solid #41627b;background:#153348;display:grid;gap:3px;font-size:.78rem;padding:8px 10px}
+.clab .clHeat button.selected{outline:2px solid #fee2a3}
+.clab .clHeat b{font-size:.96rem;color:#f0f8fa}
+.clab .clHeat small{color:#aec9d7}
+.clab .clRead{background:#0d2637;border:1px solid #36586b;border-radius:10px;padding:11px 12px;margin:8px 0;color:#d7eaf2}
+.clab .clRead strong{color:#f6d99b}
+.clab .clRead p{margin:7px 0}
+.clab .clTags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.clab .clTag{font-size:.75rem;padding:4px 7px;border-radius:5px;background:#213d50;border:1px solid #3a6173;color:#bce5e6}
+.clab .source a{color:#94e2d6}
+@media(max-width:800px){.clab .clGrid{grid-template-columns:1fr}.clab canvas{height:315px}.clab .clControls label{min-width:145px}.clab .clHeat{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}

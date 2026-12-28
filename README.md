@@ -1,0 +1,22 @@
+# NQO1 Molecular Rescue Atlas — public edition
+A research visualization and reproducible analysis interface for the human NQO1 dimer, quinone/FAD geometry and exploratory suppressor-model dynamics.
+
+**Open the working public explorer:** https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/ (GitHub Pages)
+Or run it locally with Python 3: python3 -m http.server 8771 --directory docs
+
+## What's available
+- Six public experimental PDB deposits: 1DXO, 4CF6, 5EA2, 5FUQ, 8RFM, 8RFN. PDB coordinates were retrieved from RCSB; source IDs and file checksums are in docs/data/structures/index.json. The 1DXO A/C dimer exhibits FAD N5–DQN C2 distances 3.509 Å and 3.601 Å. These are crystal distances, not kinetics.
+- Actual NGL molecular graphics (vendored MIT-licensed NGL; included third-party notices), selectable chains/residues, surface and sticks, FAD focus, local PDB importer, software Cα projection fallback.
+- Matched-core audit (17 original exploratory simulations, 680 saved frames): per-replica derived, non-personal CTD displacement, RMSF, DCC, contact statistics, block bootstrap intervals, effective sample size and factorial interaction contrasts. Each row is a short modeled trajectory, not clinical data or experimental activity.
+- Original front-end module source in legacy-source/ with private resource links removed. The complete original research archive remains private. These legacy modules are not the public app entry point because they depend on private or unpublished assets.
+- Analysis source in reproducibility/. It works against an authorized local input atlas with the original expected directory structure. Set NQO1_ATLAS_ROOT and NQO1_TOPOLOGY_DIR when rerunning raw-trajectory analyses. The public release does not redistribute original molecular dynamics trajectories, proprietary system inputs, ligand campaigns, unverified force-field parameters, private Drive pointers, or personal genome or health data. Derived outputs are supplied for inspecting the analyses; independent reconstruction from raw inputs requires authorization to access them.
+
+## Most important findings
+- Oxidized P187S+H80R+E247Q has lower median CTD displacement than P187S in both archived velocity seeds, with 366 identical common alignment Cαs and 98 CTD Cαs.
+- This effect mostly resides on protomer A after separate local fits, not uniform reduction of within-run fluctuations. Oxidized factorial descriptor J is +0.281 and -0.176 Å in the two seeds.
+- The reduced double suppressor is absent from the archived production set. Do not treat missing simulation as zero effect. No binding, catalytic turnover, clinical efficacy, or free-energy conclusion follows from these short trajectories.
+- Archived candidate CHARMM/CGenFF cofactor topology is provisional; the 200 ps exploratory production samples are not equilibrium evidence. Actual model validation and independently initialized structures are necessary.
+
+## Tests
+node reproducibility/matched-core-audit-test.mjs
+Run docs/ locally and use the included browser test with a dedicated Chromium CDP session on port 9437. Browser-tested structure loading, exact public catalytic distances, P187S residue identification, 390px mobile layout, and the factorial table. A physical gaming-GPU benchmark was not performed.

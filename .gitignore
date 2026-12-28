@@ -1,0 +1,8 @@
+.env
+*.key
+*.pem
+*.chk
+*.npz
+*.xml
+__pycache__/
+private-data/

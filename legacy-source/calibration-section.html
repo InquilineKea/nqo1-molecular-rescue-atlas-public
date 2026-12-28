@@ -1,0 +1,27 @@
+<section id="calibration" class="page" hidden>
+  <div class="catHero calibHero"><div><p class="kicker">FROM STRUCTURAL HYPOTHESIS TO MEASURED FUNCTION</p><h1>Experimental calibration</h1><p>Recombinant enzyme kinetics, direct ligand binding, thermal shifts, FAD content and cellular proteostasis—separated by assay and condition, not compressed into one rescue score.</p></div><div class="calibStamp"><span>EMPIRICAL ANCHORS</span><strong>26</strong><small>assay panels · 5 primary papers</small><b>0 validated dose recommendations</b></div></div>
+  <div class="calibCards" id="calibHighlights"></div>
+  <div class="panel">
+    <div class="between"><div><p class="kicker">ASSAY EXPLORER</p><h2>What was actually measured?</h2></div><button id="calibExport">Export measurement table (CSV)</button></div>
+    <div class="motionLens calibControls"><label>Experiment family<select id="calibCat"><option value="">All assays</option><option>BPPSA</option><option>FAD</option><option>Inhibition</option><option>Suppressors</option></select></label><label>Readout<select id="calibDataset"></select></label><label>Scale<select id="calibScale"><option value="linear">Linear</option><option value="log">Log₁₀ (positive values only)</option></select></label></div>
+    <div id="calibAssay" class="calibAssay"></div>
+    <div id="calibPlot" class="calibPlot" role="img" aria-label="Measured values in a single selected assay, with published uncertainties"></div>
+    <div id="calibTable" class="calibTable"></div>
+    <div id="calibMethods"></div>
+  </div>
+  <div class="panel">
+    <p class="kicker">LINKED ARCHIVE · STRICT COMPARABILITY</p><h2>Does the computational atlas reproduce the experiment?</h2>
+    <div id="calibBridge" class="calibBridge"></div>
+    <div class="calibCallout"><strong>No numerical calibration curve is justified yet.</strong> Structural distances, damping proxies, contact indices and computed dStability scores are not the experimental endpoints. Identity-matching is necessary but insufficient: use the same construct, ligand state, assay, FAD saturation and independent measurement. A single direction-consistent comparator does not establish a predictor’s accuracy.</div>
+  </div>
+  <div class="panel">
+    <h2>What would create a real benchmark?</h2>
+    <div class="calibBench">
+      <div><h3>01 · Defined sample</h3><p>Specify genotype, oligomer, exact compound, solvent and cofactor state. Keep vehicle, WT, P187S, BPPSA and inhibitory comparator groups separate.</p></div>
+      <div><h3>02 · Split endpoints</h3><p>Measure FAD affinity/content, activity and inhibition, thermal shift and protein lifetime independently. Measure direct quinone reduction before interpreting any structural rescue.</p></div>
+      <div><h3>03 · Blind validation</h3><p>Prespecify model observables and acceptance bounds, then compare against independent assays on held-out candidates. Score sign and rank only for matched endpoints.</p></div>
+    </div>
+    <p class="source">Research-design guidance only. These experimental assays do not establish pharmacokinetics, safety, clinical benefit or an appropriate human exposure.</p>
+  </div>
+  <div class="panel"><h2>Primary-source ledger</h2><p class="source">Numeric labels transcribed from the cited tables/text or figure annotations. Missing values and upper bounds preserved. Figure-only unlabeled curves were not digitized.</p><div id="calibSources" class="calibSources"></div></div>
+</section>

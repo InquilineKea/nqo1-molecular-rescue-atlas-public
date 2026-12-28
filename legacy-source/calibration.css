@@ -1,0 +1,45 @@
+#calibration .calibHero{background:linear-gradient(115deg,#13364d 0%,#14283e 65%,#442b41 100%)}
+#calibration .calibStamp{min-width:min(265px,100%);padding:1.1rem;border:1px solid #ffffff30;border-radius:20px;background:#0b192ecc;display:flex;flex-direction:column;gap:.4rem;text-align:left}
+#calibration .calibStamp strong{font:600 3.3rem/1 system-ui;color:#83e9d9}
+#calibration .calibStamp span{letter-spacing:.12em;font-size:.65rem;color:#9bd5de}
+#calibration .calibStamp small{color:#c4d6e4}
+#calibration .calibStamp b{font-size:.75rem;color:#f7b998}
+#calibration .calibCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:12px;margin:14px 0}
+#calibration .calibCard{border:1px solid #ffffff22;border-radius:15px;background:#1a2c3f;text-align:left;color:inherit;padding:15px;cursor:pointer;min-height:133px}
+#calibration .calibCard:hover{border-color:#62d4cf}
+#calibration .calibCard b{display:block;color:#a6eed8;font-size:1.45rem;margin:.5rem 0}
+#calibration .calibCard small{color:#abbdca}
+#calibration .calibCard span{display:block;color:#b9d0e3;font-size:.72rem;letter-spacing:.08em}
+#calibration .calibAssay{margin:12px 0;display:flex;align-items:baseline;flex-wrap:wrap;gap:10px}
+#calibration .calibAssay h3{margin:0}
+#calibration .calibChip{font-size:.68rem;letter-spacing:.08em;border-radius:999px;padding:.35rem .65rem;background:#243c51;border:1px solid #527389;color:#b9dbed}
+#calibration .calibPlot{position:relative;padding:14px 10px;border:1px solid #ffffff19;border-radius:13px;background:#0e1f31;overflow:auto}
+#calibration .calibPlot svg{width:100%;height:auto;min-width:600px;display:block}
+#calibration .calibPlot svg text{fill:#d9e6f3;font-family:system-ui,sans-serif}
+#calibration .calibPlot .calibGridline{stroke:#738ca43b;stroke-width:1}
+#calibration .calibPlot .calibAxis{stroke:#819ab1;stroke-width:1.3}
+#calibration .calibPlot .calibErr{stroke:#f3ecdb;stroke-width:2}
+#calibration .calibTable{overflow:auto;margin-top:12px}
+#calibration .calibTable table{min-width:650px;width:100%;border-collapse:collapse}
+#calibration .calibTable td,#calibration .calibTable th{padding:8px;text-align:left;border-bottom:1px solid #f0f8ff16;font-size:.85rem}
+#calibration .calibTable th{font-size:.73rem;color:#98d5e0}
+#calibration .calibTable tbody tr:hover{background:#69cbd110}
+#calibration .calibCallout{padding:14px 16px;border-left:3px solid #f3ba7d;background:#deb96e0f;border-radius:7px;color:#e3d1b7;line-height:1.55;margin-top:16px}
+#calibration .calibMethods{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+#calibration .calibMethods>div,#calibration .calibBench>div{background:#13253a;border:1px solid #ffffff15;padding:14px;border-radius:12px}
+#calibration .calibBridge{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:12px}
+#calibration .calibBridge article{background:#15273a;border:1px solid #ffffff20;border-radius:14px;padding:15px;line-height:1.45;overflow-wrap:anywhere}
+#calibration .calibBridge h3{font-size:1.05rem;margin:.5rem 0}
+#calibration .calibBridge img{display:block;background:#ecf6f7;border-radius:8px;width:100%;max-width:180px;margin:.5rem auto}
+#calibration .calibBridge dt{color:#84ded7;font-size:.75rem;font-weight:700;text-transform:uppercase;margin-top:.5rem}
+#calibration .calibBridge dd{font-size:.86rem;margin:0 0 .4rem;color:#d2deea}
+#calibration .calibBridge .calibBad{color:#f7bb8a}
+#calibration .calibBridge .calibGood{color:#89e8b8}
+#calibration .calibBridge .calibMute{color:#b7c2d4}
+#calibration .calibBridge button{margin:4px 3px 0 0}
+#calibration .calibBench{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+#calibration .calibSources{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+#calibration .calibSources article{padding:14px;border:1px solid #ffffff20;border-radius:10px;background:#15273a}
+#calibration .calibSources h3{font-size:1rem;margin:.45rem 0}
+#calibration .calibSources a,#calibration .calibMethods a,#calibration .calibBridge a{color:#89deee}
+@media(max-width:640px){#calibration .calibMethods{grid-template-columns:1fr}#calibration .calibHero{flex-direction:column;gap:16px}#calibration .calibBridge{grid-template-columns:1fr}}

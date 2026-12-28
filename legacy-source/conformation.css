@@ -1,0 +1,38 @@
+#confspace .conf-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,1fr);gap:20px;align-items:center;background:linear-gradient(120deg,#182e43,#101c2d 70%,#25314a);border-color:#3a5269}
+#confspace .conf-hero h2{font-size:clamp(25px,3vw,43px);margin:.15em 0 .35em}
+#confspace .conf-stats{display:grid;grid-template-columns:repeat(2,minmax(100px,1fr));gap:8px}
+#confspace .conf-stat{padding:12px;background:#102033;border:1px solid #3b566b;border-radius:10px}
+#confspace .conf-stat b{display:block;font-size:24px;color:#83e8d8;font-variant-numeric:tabular-nums}
+#confspace .conf-stat small{color:#b4cbd9;font-size:13px}
+#confspace .conf-controls{display:grid;grid-template-columns:repeat(4,minmax(130px,1fr));gap:12px;margin:20px 0}
+#confspace .conf-controls label,#confspace .conf-linked label{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:14px;color:#c7dce6}
+#confspace select{width:100%;min-width:0;font-size:14px}
+#confspace .conf-landscape{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#confspace .conf-figure{min-width:0;background:radial-gradient(ellipse at 45% 13%,#20394b,#101d2e 70%);border:1px solid #324e65;border-radius:13px;padding:11px}
+#confspace .conf-figure h3{margin:0 0 7px;font-size:17px;color:#f3f9ff}
+#confspace .conf-figure .conf-subtitle{font-size:13px;color:#adcadc;display:flex;justify-content:space-between;gap:5px}
+#confspace svg{display:block;width:100%;height:auto;overflow:visible}
+#confspace svg .cf-point{cursor:pointer}
+#confspace svg .cf-point:hover{stroke:#fff;stroke-width:2}
+#confspace .conf-legend{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0;font-size:13px;color:#bad0dc}
+#confspace .conf-legend span{display:flex;gap:6px;align-items:center}
+#confspace .conf-legend i{display:inline-block;border-radius:50%;width:11px;height:11px}
+#confspace .seed1{background:#64e2d0}#confspace .seed2{background:#e3a6fa}#confspace .checkpoint{border:2px solid #f9d081;background:transparent}#confspace .selected{border:2px solid white;background:#64e2d0}
+#confspace .conf-scale{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#bcd5e2;font-size:13px;margin:13px 0}
+#confspace .conf-gradient{display:inline-flex;gap:2px}#confspace .conf-gradient i{width:22px;height:13px}
+#confspace .conf-meaning{border-left:3px solid #80e7d4;background:#183343;padding:10px 13px;font-size:14px;margin-top:10px;color:#d4edf3}
+#confspace .conf-linked{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(240px,1fr);gap:24px}
+#confspace .conf-inspect{background:#0d1a2a;border:1px solid #3a5269;border-radius:13px;margin:12px 0;padding:15px}
+#confspace .conf-inspect h3{font-size:20px;color:#f9d081;margin:0 0 10px}
+#confspace .conf-inspect dl{display:grid;grid-template-columns:1fr auto;gap:6px 12px;margin:12px 0;font-size:14px}
+#confspace .conf-inspect dt{color:#afc7d9}#confspace .conf-inspect dd{margin:0;color:#f8ffff;text-align:right}
+#confspace .conf-pill{display:inline-block;font-size:12px;padding:4px 8px;border-radius:999px;background:#243b4c;border:1px solid #416079;color:#dceef5}
+#confspace .conf-pill.yes{background:#275448;border-color:#55b6a0;color:#b5fae1}
+#confspace .conf-linked button{margin:3px}
+#confspace .conf-trace-title{margin:12px 0 4px;color:#d8e7ef;font-size:15px}
+#confspace .conf-table{overflow-x:auto}
+#confspace .conf-table table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+#confspace .conf-table th,#confspace .conf-table td{padding:9px 8px;text-align:left;border-bottom:1px solid #314c61;white-space:nowrap}
+#confspace .conf-table th{color:#9cc7d9}#confspace .conf-table td{color:#e4eff5}
+@media(max-width:850px){#confspace .conf-hero,#confspace .conf-linked{grid-template-columns:1fr}#confspace .conf-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){#confspace .conf-landscape{grid-template-columns:1fr}#confspace .conf-controls label{font-size:13px}#confspace .conf-figure{padding:8px}}

@@ -1,0 +1,44 @@
+<section class="page" id="suppressor" hidden>
+  <div class="supHero panel">
+    <div><p class="kicker">PAIRED MUTATIONAL FACTORIAL · ARCHIVED MOVE37 SUMMARY</p><h2>Two suppressors. One moving enzyme.</h2><p>Does the H80R × E247Q combination behave as the sum of its individual changes? Inspect the four matched P187S backgrounds, their full time traces, and the interaction contrast for each structural property. A suppressor label here identifies a modeled sequence, not established functional rescue.</p></div>
+    <div class="supEquation"><span>J = y₁₁ − y₁₀ − y₀₁ + y₀₀</span><small>Interaction in the original physical units</small></div>
+  </div>
+  <div id="supHeadline" class="supMetrics"></div>
+  <div class="panel">
+    <div class="between"><div><p class="kicker">CHOOSE THE MEASURE AND THE SAMPLING WINDOW</p><h2>Factorial epistasis, not an aggregate score</h2></div><button id="supExport">Export matched timepoints TSV</button></div>
+    <div class="controls">
+      <label>FAD redox state<select id="supRedox"><option value="oxidized">Oxidized · complete 2×2</option><option value="reduced">Reduced · incomplete 2×2</option></select></label>
+      <label>Structural readout<select id="supMetric"></select></label>
+      <label>Protomer statistic<select id="supChain"><option value="mean">A/B mean per dimer</option><option value="A">Chain A only</option><option value="B">Chain B only</option></select></label>
+      <label>Seed display<select id="supSeed"><option value="both">Both seeds side by side</option><option value="12217">Seed 12217</option><option value="84743">Seed 84743</option></select></label>
+      <label>Estimator<select id="supEstimator"><option value="mean">Mean over matched timepoints</option><option value="median">Median corner values</option><option value="frame">Single exact saved timepoint</option></select></label>
+      <label id="supStartLabel">Start time (ps)<select id="supStart"></select></label>
+      <label id="supEndLabel">End time (ps)<select id="supEnd"></select></label>
+      <label id="supTimeLabel" hidden>Exact time (ps)<select id="supTime"></select></label>
+    </div>
+    <div id="supDescription" class="source sup-desc"></div>
+    <div id="supSummary" class="supSummary" aria-live="polite"></div>
+    <div id="supCards" class="supCards"></div>
+    <div class="supLegend"><span><i style="background:#c8d1dd"></i>00 P187S</span><span><i style="background:#58d7c7"></i>10 +H80R</span><span><i style="background:#bea5ff"></i>01 +E247Q</span><span><i style="background:#ffbf77"></i>11 double</span><span class="supSigned">Signed deltas: positive = increase, not benefit. Negative = decrease, not harm.</span></div>
+    <details><summary>Reading the square and the estimator</summary><p>All corners retain P187S. 10 adds H80R, 01 adds E247Q, and 11 adds both. Starting at 00, the horizontal edge is H80R's change; the vertical edge is E247Q's change. The dashed additive expectation at 11 is y₁₀ + y₀₁ − y₀₀. J compares actual 11 to that expectation. J is also (effect of H80R with E247Q) minus (effect of H80R without E247Q). It can be nonzero even when both mutants move in the same direction. For means, J of mean corners equals the mean of pointwise J; for medians, those two estimands need not coincide. WT is a separate non-factorial comparison and does not enter J. No significance or uncertainty intervals are inferred from temporally correlated frames.</p></details>
+  </div>
+  <div class="panel">
+    <p class="kicker">UNAGGREGATED ARCHIVED TIME SERIES</p><h2>When do interactions emerge?</h2>
+    <div class="supTraces" id="supTraces"></div>
+    <p class="source">Every circle is one matched archived summary timepoint, not an interpolated coordinate. Lines connect samples only for readability. Same nominal time and seed are aligned by identity, not by matching similar-looking conformations. No trajectory equilibration or independence claim. WT dashed in gray; additive expectation dashed in gold. The highlighted window is the selected calculation interval.</p>
+  </div>
+  <div class="panel">
+    <p class="kicker">11 READOUTS · NATIVE PHYSICAL UNITS</p><h2>Where does the sign replicate?</h2>
+    <p>Each row uses the exact same settings (chain, time window, estimator) and keeps the two seeds separate. Select a row to inspect its factorial square and time traces. Replicated sign is a descriptive consistency check, <b>not</b> a statistical test or a mechanistic guarantee.</p>
+    <div id="supAtlas" class="supScroll"></div>
+  </div>
+  <div class="panel">
+    <p class="kicker">STRUCTURAL CONTEXT</p><h2>Local mutation versus distant readout</h2>
+    <div class="supRoutes">
+      <div><b>H80R</b><p>H80 lies in the E05-region neighborhood. The table measures changes elsewhere too, not just at the edited position.</p><button data-sup-nav="aa" data-sup-key="A:80">Inspect residue H80</button> <button data-sup-nav="allostery" data-sup-key="A:80">Perturb H80 in model</button></div>
+      <div><b>E247Q</b><p>E247 is a separate remote position. Check the CTD, K271 and entrance-loop observables without presuming rescue.</p><button data-sup-nav="aa" data-sup-key="A:247">Inspect residue E247</button> <button data-sup-nav="allostery" data-sup-key="A:247">Perturb E247 in model</button></div>
+      <div><b>Double suppressor</b><p>Explore actual archived alignments of prepared candidate structures. The morph comparison is a geometry model, not the same timepoint as this MD summary.</p><button data-sup-nav="morph" data-sup-key="double">Open structure morph</button> <button data-sup-nav="allostery" data-sup-key="A:187">Inspect P187S response</button></div>
+    </div>
+  </div>
+  <details class="panel"><summary>Sources, coverage and safeguards</summary><div id="supMethods"></div></details>
+<div class="panel"><p class="kicker">BRIDGE TO MEASURED BIOCHEMISTRY</p><h2>Different outputs can tell different stories</h2><div class="metrics"><div class="metric"><b>207 nM</b><span>P187S FAD affinity · fitted Kd</span></div><div class="metric"><b>18 nM</b><span>P187S + H80R</span></div><div class="metric"><b>103 nM</b><span>P187S + E247Q</span></div><div class="metric"><b>10 nM</b><span>P187S + both suppressors</span></div></div><p>In the 2017 biochemical study, both suppressors together improved measured FAD binding even though the archived entrance-loop RMSD proxy has an antagonistic interaction. This is not a contradiction: a structural model readout is not a measured binding constant. The H80R-only and double-suppressor data come from separate figure panels, so the display is not a verified experimental four-corner factorial.</p><button data-page="calibration">Explore the source measurements and assay conditions</button><p class="source"><a href="httpPRIVATE_INPUT_PATH" target="_blank" rel="noopener">Human Molecular Genetics, 2017 · Figures 4D and 5E/F</a></p></div></section>
