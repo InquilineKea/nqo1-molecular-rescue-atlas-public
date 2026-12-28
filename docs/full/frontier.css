@@ -1,0 +1,43 @@
+#frontier .frontHero{background:linear-gradient(115deg,#123442,#142237 62%,#253047);border-color:#416172}
+#frontier .frontHero h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.04;color:#e8fcf9;margin:8px 0}
+#frontier .frontMetrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:20px}
+#frontier .frontMetrics div{border:1px solid #435b6d;background:#0b1a28a8;padding:14px;border-radius:12px}
+#frontier .frontMetrics strong{display:block;font-size:25px;color:#90f1d8;line-height:1.1}
+#frontier .frontMetrics span{font-size:12px;color:#b3c3ce}
+#frontier .frontControls{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}
+#frontier label{display:grid;gap:4px;min-width:0;color:#b0c4cf;font-size:12px}
+#frontier select,#frontier input{max-width:100%;width:100%;color:#e6f2f7}
+#frontier label.check{display:flex;align-items:center;gap:8px}
+#frontier label.check input{width:auto}
+#frontier .frontPlotBox{position:relative;background:linear-gradient(180deg,#0c1826,#111e30);border:1px solid #304859;border-radius:12px;min-height:240px;overflow:hidden}
+#frontier #frPlot{width:100%;display:block;min-height:215px}
+#frontier .frontTooltip{position:absolute;max-width:240px;background:#182837;color:#fff;box-shadow:0 8px 28px #0009;border:1px solid #75acc4;border-radius:8px;pointer-events:none;padding:9px;font-size:12px;z-index:1;white-space:normal}
+#frontier .frontTooltip[hidden]{display:none}
+#frontier .frontNote,#frontier .frontKey{border-left:3px solid #69bcb0;padding:9px 12px;color:#d9ebea;background:#18323a;font-size:13px;line-height:1.5}
+#frontier .frLegend{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0;color:#cbd5dc;font-size:12px}
+#frontier .frLegend span{display:inline-flex;align-items:center;gap:5px}
+#frontier .frLegend i{width:11px;height:11px;border-radius:50%;display:inline-block}
+#frontier .frDetails{margin-top:13px;color:#aebfcb}
+#frontier .frontSplit{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin-bottom:16px}
+#frontier .frontSplit>div{min-width:0}
+#frontier table{font-size:12px}
+#frontier td,#frontier th{padding:8px}
+#frontier .frontField{display:grid;grid-template-columns:minmax(105px,1fr) minmax(90px,1fr);gap:6px;padding:7px 0;border-bottom:1px solid #2b3a49}
+#frontier .frontField b{font-weight:600;color:#d7e7ec;overflow-wrap:anywhere}
+#frontier .frontField small{display:block;color:#9aaebe;margin-top:2px;font-size:11px}
+#frontier .frontFlag,#frontier .frontPill{display:inline-block;margin:2px;padding:2px 6px;border-radius:20px;font-size:11px;border:1px solid #395367}
+#frontier .frontFlag{color:#fbc6a8;background:#472f2b;border-color:#80594f}
+#frontier .frontPill{color:#bdf3e6;background:#234638}
+#frontier .frontMissing{color:#8c9ca9;font-style:italic}
+#frontier .frontLink{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}
+#frontier .frontLink button{font-size:11px;padding:6px 8px}
+#frontier .frontID{font-size:12px;color:#9dc5d3;overflow-wrap:anywhere}
+#frontier .frontPage{display:flex;gap:5px}
+#frontier .frDot{cursor:pointer;outline:0}
+#frontier .frDot:focus{stroke:#fff;stroke-width:4}
+#frontier .frAxis{fill:#98b4c6;font-size:11px}
+#frontier .frLabel{fill:#d4e7ef;font-size:12px;font-weight:600}
+#frontier .frGrid{stroke:#253a4e;stroke-width:1}
+#frontier .frPlotTitle{fill:#a9c4d4;font-size:15px;font-weight:600}
+@media(max-width:850px){#frontier .frontSplit{grid-template-columns:1fr}#frontier .frontControls{grid-template-columns:repeat(2,minmax(120px,1fr))}}
+@media(max-width:450px){#frontier .frontControls{grid-template-columns:1fr}#frontier .frontMetrics{grid-template-columns:repeat(2,1fr)}}

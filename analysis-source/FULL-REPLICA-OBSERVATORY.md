@@ -1,0 +1,7 @@
+# Full native replica observatory
+
+All 17 complete original Move37 ZIPs (11.16 GB total) were sequentially downloaded to SimuBox, independently SHA256 and MD5 matched to Google Drive metadata, and processed without unpacking bulk files onto disk. Each has 70 checkpoint members and 40 all-atom production NPZ snapshots at 155–350 ps every 5 ps. All 680 NPZ frames matched the exact decoded same-step checkpoints at zero max coordinate discrepancy (with periodic image reconciliation). Source PDB SHA256 and exact particle order were validated. Temporary downloaded ZIP copies were removed only after derived artifacts were committed to disk; originals in Drive were untouched.
+
+Derived static assets store all protein/FAD heavy coordinates, each frame's actual FAD-adjacent water coordinates including hydrogens, per-frame RMSD/hydration/volume, per-residue RMSF, full directional Cα DCC matrices and across-seed comparisons. This is a finite 200 ps exploratory production record, not equilibrated free energy or a physical vibration spectrum. Native snapshot playback does not simulate intervening dynamics. Full raw trajectories remain in their original Drive archive, linked in each replica record; they are not copied to GitHub or the hosting site.
+
+The viewer is `dist/full-replicas.html`. Python reanalysis scripts in root accept an original ZIP and exact topology with `--id`, `--zip`, `--topology`. `archive_checksums.json` retains the matched source metadata. No new MD simulations or paid compute calls were submitted.

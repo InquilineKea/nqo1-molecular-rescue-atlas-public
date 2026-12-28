@@ -1,0 +1,1271 @@
+{
+  "schema": 1,
+  "sources": {
+    "bp": {
+      "title": "A small molecule chaperone rescues the stability and activity of a cancer-associated variant of NAD(P)H:quinone oxidoreductase 1 in vitro",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7027498/",
+      "doi": "10.1002/1873-3468.13636",
+      "year": 2019,
+      "identity": "BPPSA, neutral molecular graph confirmed by PDB 6FY4 (SKZKXVWQIHWABR-UHFFFAOYSA-N). Solution protonation not resolved."
+    },
+    "fad": {
+      "title": "Conformational dynamics is key to understanding loss-of-function of NQO1 cancer-associated polymorphisms and its correction by pharmacological ligands",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4738246/",
+      "doi": "10.1038/srep20331",
+      "year": 2016,
+      "identity": "Recombinant full-length human NQO1 WT, R139W and P187S; oxidized FAD and dicoumarol ligation."
+    },
+    "tm": {
+      "title": "Site-to-site interdomain communication may mediate different loss-of-function mechanisms in a cancer-associated NQO1 polymorphism",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5349528/",
+      "doi": "10.1038/srep44532",
+      "year": 2017,
+      "identity": "Human recombinant full-length and C-terminally truncated Δ50 constructs; no inference to personal dosage."
+    },
+    "sup": {
+      "title": "Enhanced vulnerability of human proteins towards disease-associated inactivation through divergent evolution",
+      "url": "https://academic.oup.com/hmg/article/26/18/3531/3930110",
+      "doi": "10.1093/hmg/ddx238",
+      "year": 2017,
+      "identity": "Canonical human residue numbering H80R, E247Q, P187S. Label values transcribed directly from Fig. 4 and Fig. 5; no plot-digitization."
+    },
+    "ki": {
+      "title": "Cancer-associated variants of human NQO1: impacts on inhibitor binding and cooperativity",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6732362/",
+      "doi": "10.1042/BSR20191874",
+      "year": 2019,
+      "identity": "Hexahistidine-tagged recombinant human WT/R139W/P187S from E. coli; inhibition vs thermal readouts distinct."
+    }
+  },
+  "datasets": [
+    {
+      "id": "bp_nadh_kcat",
+      "title": "BPPSA • NADH apparent turnover",
+      "category": "BPPSA",
+      "unit": "s⁻¹",
+      "source": "bp",
+      "locator": "Table 2",
+      "method": "Human WT and P187S recombinant protein, 50 mM HEPES/150 mM NaCl, pH 7.0, 25 °C; BPPSA 0.4 µM vs vehicle, FAD 0.6 µM (WT) or 4.2 µM (P187S). Varied NADH 1–10 mM, fixed 200 µM menadione; enzyme 2.5 nM WT/20 nM P187S.",
+      "interpretation": "P187S apparent turnover rose 2.57×; WT changed little. This is apparent kinetics at fixed menadione, not a universal turnover constant.",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 2550,
+          "error": 70,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + BPPSA",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 2580,
+          "error": 90,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 300,
+          "error": 20,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 770,
+          "error": 40,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SE, triplicates"
+    },
+    {
+      "id": "bp_nadh_km",
+      "title": "BPPSA • NADH apparent Kₘ",
+      "category": "BPPSA",
+      "unit": "mM",
+      "source": "bp",
+      "locator": "Table 2",
+      "method": "Human WT and P187S recombinant protein, 50 mM HEPES/150 mM NaCl, pH 7.0, 25 °C; BPPSA 0.4 µM vs vehicle, FAD 0.6 µM (WT) or 4.2 µM (P187S). Varied NADH 1–10 mM, fixed 200 µM menadione; enzyme 2.5 nM WT/20 nM P187S.",
+      "interpretation": "Apparent NADH Kₘ changes only modestly. Kₘ is not a dissociation constant.",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 2,
+          "error": 0.2,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + BPPSA",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 2,
+          "error": 0.5,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 5,
+          "error": 1,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 4,
+          "error": 0.5,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SE, triplicates"
+    },
+    {
+      "id": "bp_nadh_eff",
+      "title": "BPPSA • NADH apparent catalytic efficiency",
+      "category": "BPPSA",
+      "unit": "mM⁻¹ s⁻¹",
+      "source": "bp",
+      "locator": "Table 2",
+      "method": "Human WT and P187S recombinant protein, 50 mM HEPES/150 mM NaCl, pH 7.0, 25 °C; BPPSA 0.4 µM vs vehicle, FAD 0.6 µM (WT) or 4.2 µM (P187S). Varied NADH 1–10 mM, fixed 200 µM menadione; enzyme 2.5 nM WT/20 nM P187S.",
+      "interpretation": "Reported P187S efficiency 70 → 170 (2.43×).",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 1250,
+          "error": 110,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + BPPSA",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 1180,
+          "error": 140,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 70,
+          "error": 10,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 170,
+          "error": 20,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SE, triplicates"
+    },
+    {
+      "id": "bp_mena_kcat",
+      "title": "BPPSA • menadione turnover",
+      "category": "BPPSA",
+      "unit": "s⁻¹",
+      "source": "bp",
+      "locator": "Table 2",
+      "method": "Human WT and P187S recombinant protein, 50 mM HEPES/150 mM NaCl, pH 7.0, 25 °C; BPPSA 0.4 µM vs vehicle, FAD 0.6 µM (WT) or 4.2 µM (P187S). Varied menadione 2.5–40 µM WT/5–60 µM P187S, 10 mM NADH; coupled cytochrome C 45 µM, enzyme 1 nM WT/5 nM P187S.",
+      "interpretation": "P187S turnover 150 → 170 while WT remains 370; a different readout and substrate series from NADH variation.",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 370,
+          "error": 20,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + BPPSA",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 370,
+          "error": 23,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 150,
+          "error": 7,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 170,
+          "error": 4,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SE, triplicates"
+    },
+    {
+      "id": "bp_mena_km",
+      "title": "BPPSA • menadione Kₘ",
+      "category": "BPPSA",
+      "unit": "µM",
+      "source": "bp",
+      "locator": "Table 2",
+      "method": "Human WT and P187S recombinant protein, 50 mM HEPES/150 mM NaCl, pH 7.0, 25 °C; BPPSA 0.4 µM vs vehicle, FAD 0.6 µM (WT) or 4.2 µM (P187S). Varied menadione 2.5–40 µM WT/5–60 µM P187S, 10 mM NADH; coupled cytochrome C 45 µM, enzyme 1 nM WT/5 nM P187S.",
+      "interpretation": "P187S menadione Kₘ 16 → 6 µM.",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 5,
+          "error": 1,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + BPPSA",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 4,
+          "error": 1,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 16,
+          "error": 2,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 6,
+          "error": 1,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SE, triplicates"
+    },
+    {
+      "id": "bp_mena_eff",
+      "title": "BPPSA • menadione catalytic efficiency",
+      "category": "BPPSA",
+      "unit": "µM⁻¹ s⁻¹",
+      "source": "bp",
+      "locator": "Table 2",
+      "method": "Human WT and P187S recombinant protein, 50 mM HEPES/150 mM NaCl, pH 7.0, 25 °C; BPPSA 0.4 µM vs vehicle, FAD 0.6 µM (WT) or 4.2 µM (P187S). Varied menadione 2.5–40 µM WT/5–60 µM P187S, 10 mM NADH; coupled cytochrome C 45 µM, enzyme 1 nM WT/5 nM P187S.",
+      "interpretation": "P187S 9 → 30 (3.33×); WT 80 → 90, so even this rescue does not imply normalization.",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 80,
+          "error": 16,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + BPPSA",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 90,
+          "error": 20,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 9,
+          "error": 1,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 30,
+          "error": 4,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SE, triplicates"
+    },
+    {
+      "id": "bp_ic50",
+      "title": "BPPSA • acute inhibition IC₅₀",
+      "category": "BPPSA",
+      "unit": "µM",
+      "source": "bp",
+      "locator": "Fig. 7A",
+      "method": "25 °C; NADH 500 µM, menadione 200 µM; WT enzyme 10 nM, P187S 20 nM plus 4.2 µM FAD. BPPSA 0–316 µM; no prolonged preincubation.",
+      "interpretation": "An active-site chaperone also inhibits at higher assay concentrations. IC₅₀ is not Kd or Ki.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Acute inhibition",
+          "value": 8.6,
+          "error": 1.1,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Acute inhibition",
+          "value": 26.2,
+          "error": 1.2,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Reported ±"
+    },
+    {
+      "id": "bp_activation",
+      "title": "BPPSA • low-concentration activation",
+      "category": "BPPSA",
+      "unit": "% of P187S vehicle",
+      "source": "bp",
+      "locator": "Fig. 7B, Results",
+      "method": "Same 25 °C NADH/menadione assay with P187S + 4.2 µM FAD; BPPSA co-incubated ≥30 min, final 0.40 µM.",
+      "interpretation": "The reported +80% is a relative increase, not 80% of WT activity. WT increase described as minor without an exact number in text.",
+      "points": [
+        {
+          "label": "P187S vehicle",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 100,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 180,
+          "error": null,
+          "bound": null,
+          "note": "Normalized from reported 80% increase."
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "bp_kd",
+      "title": "BPPSA • direct binding Kd (ITC)",
+      "category": "BPPSA",
+      "unit": "µM",
+      "source": "bp",
+      "locator": "Fig. 3 / Table S2",
+      "method": "25 °C; HEPES 50 mM pH 7, DMSO 1%, authors titrated 380 µM NQO1 into 23 µM (WT) or 13 µM (P187S) BPPSA. Independent-site ITC fit.",
+      "interpretation": "BPPSA binds both genotypes; affinity weaker for P187S. Not a binding free-energy or docking-score calibration.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 7.95,
+          "error": 0.8,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 20,
+          "error": 0.41,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Reported ±, triplicates"
+    },
+    {
+      "id": "bp_tm",
+      "title": "BPPSA • thermal shift",
+      "category": "BPPSA",
+      "unit": "ΔTₘ °C",
+      "source": "bp",
+      "locator": "Results / Table S1",
+      "method": "ThermoFAD; 150 µM enzyme, BPPSA 2 mM, HEPES pH 7; 20–95 °C in 0.5 °C increments.",
+      "interpretation": "P187S shows a larger thermal shift at saturating BPPSA; this concentration differs from the kinetic activation assay.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "BPPSA",
+          "value": 1,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 2.5,
+          "error": null,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "bp_rg",
+      "title": "BPPSA • dimer compactness Rg",
+      "category": "BPPSA",
+      "unit": "nm",
+      "source": "bp",
+      "locator": "Fig. 5A, Results",
+      "method": "SAXS in the presence of FAD, 200 µM protein, 60-min exposure. Bound-ligand concentration not specified in SAXS methods.",
+      "interpretation": "P187S Rg approaches WT when BPPSA is present. WT + BPPSA was described as unchanged without an exact Rg in text.",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 2.6,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 3.04,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 2.69,
+          "error": null,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "bp_dmax",
+      "title": "BPPSA • dimer maximum extent Dmax",
+      "category": "BPPSA",
+      "unit": "nm",
+      "source": "bp",
+      "locator": "Fig. 5A, Results",
+      "method": "SAXS with FAD; 200 µM protein, 60-min exposure.",
+      "interpretation": "P187S Dmax decreases from 11 to 9 nm, compared with WT 8 nm.",
+      "points": [
+        {
+          "label": "WT control",
+          "genotype": "WT",
+          "condition": "Vehicle",
+          "value": 8,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S control",
+          "genotype": "P187S",
+          "condition": "Vehicle",
+          "value": 11,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + BPPSA",
+          "genotype": "P187S",
+          "condition": "BPPSA",
+          "value": 9,
+          "error": null,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "fad_kd",
+      "title": "FAD • affinity ITC binding sites",
+      "category": "FAD",
+      "unit": "nM",
+      "source": "fad",
+      "locator": "Table 1 (FAD results from prior 2014 study cited there)",
+      "method": "Sequential two-site fits for WT and R139W; one-class independent-site fit for P187S. FAD Kd averaged from two titrations. No error bars supplied.",
+      "interpretation": "Site 1 and site 2 are distinct fitted constants. P187S one-class constant cannot be treated as either WT site individually.",
+      "points": [
+        {
+          "label": "WT site 1",
+          "genotype": "WT",
+          "condition": "Site 1",
+          "value": 1,
+          "error": null,
+          "bound": "~",
+          "note": ""
+        },
+        {
+          "label": "WT site 2",
+          "genotype": "WT",
+          "condition": "Site 2",
+          "value": 60,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "R139W site 1",
+          "genotype": "R139W",
+          "condition": "Site 1",
+          "value": 3,
+          "error": null,
+          "bound": "~",
+          "note": ""
+        },
+        {
+          "label": "R139W site 2",
+          "genotype": "R139W",
+          "condition": "Site 2",
+          "value": 70,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S one-class",
+          "genotype": "P187S",
+          "condition": "One class",
+          "value": 400,
+          "error": null,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "dic_kd",
+      "title": "Dicoumarol • direct ITC Kd",
+      "category": "Inhibition",
+      "unit": "nM",
+      "source": "fad",
+      "locator": "Table 1",
+      "method": "5 µM NQO1 dimer, HEPES-KOH 50 mM pH 7.4; 250 µM dicoumarol titrant, single-set independent-site fit.",
+      "interpretation": "P187S has weaker dicoumarol binding; this is a direct binding measurement, not a catalytic inhibition constant.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Dicoumarol",
+          "value": 122,
+          "error": 37,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "R139W",
+          "genotype": "R139W",
+          "condition": "Dicoumarol",
+          "value": 56,
+          "error": 18,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Dicoumarol",
+          "value": 11000,
+          "error": 3000,
+          "bound": null,
+          "note": "11 ± 3 µM, converted to nM."
+        }
+      ],
+      "errorLabel": "Fit error, one titration"
+    },
+    {
+      "id": "dic_tm",
+      "title": "FAD + dicoumarol • half-denaturation Tₘ",
+      "category": "FAD",
+      "unit": "°C",
+      "source": "tm",
+      "locator": "Table 1 / Fig. 3",
+      "method": "4 µM NQO1 monomer; 50 mM K-phosphate pH 7.4; equilibrate 10 min at 20 °C, scan 2 °C/min; apo vs FAD 50 µM vs FAD + dicoumarol 50 µM each.",
+      "interpretation": "P187S +16.1 °C from apo to doubly ligated, but dicoumarol is a competitive inhibitor. Tₘ is not equilibrium ΔG. Δ50 truncations are separate constructs.",
+      "points": [
+        {
+          "label": "WT Apo",
+          "genotype": "WT",
+          "condition": "Apo",
+          "value": 50.4,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT FAD",
+          "genotype": "WT",
+          "condition": "FAD",
+          "value": 55.7,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT FAD + dicoumarol",
+          "genotype": "WT",
+          "condition": "FAD + dicoumarol",
+          "value": 63.7,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S Apo",
+          "genotype": "P187S",
+          "condition": "Apo",
+          "value": 42.6,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S FAD",
+          "genotype": "P187S",
+          "condition": "FAD",
+          "value": 49.9,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S FAD + dicoumarol",
+          "genotype": "P187S",
+          "condition": "FAD + dicoumarol",
+          "value": 58.7,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "Δ50-WT Apo",
+          "genotype": "Δ50-WT",
+          "condition": "Apo",
+          "value": 47.9,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "Δ50-WT FAD",
+          "genotype": "Δ50-WT",
+          "condition": "FAD",
+          "value": 54.5,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "Δ50-WT FAD + dicoumarol",
+          "genotype": "Δ50-WT",
+          "condition": "FAD + dicoumarol",
+          "value": 59.3,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "Δ50-P187S Apo",
+          "genotype": "Δ50-P187S",
+          "condition": "Apo",
+          "value": 39.5,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "Δ50-P187S FAD",
+          "genotype": "Δ50-P187S",
+          "condition": "FAD",
+          "value": 48.7,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "Δ50-P187S FAD + dicoumarol",
+          "genotype": "Δ50-P187S",
+          "condition": "FAD + dicoumarol",
+          "value": 56.3,
+          "error": null,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "dic_ki",
+      "title": "Dicoumarol • apparent inhibition constant",
+      "category": "Inhibition",
+      "unit": "nM",
+      "source": "ki",
+      "locator": "Table 1",
+      "method": "Dixon plots at 37 °C in HEPES-OH pH 7.3, DCPIP 70 µM and varying NAD(P)H; P187S pre-mixed with 10× excess FAD. WT/R139W values lack that footnote.",
+      "interpretation": "P187S value depends on excess FAD, unlike listed WT/R139W. Direction supports inhibition, but fold comparison across conditions is not controlled.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "No excess FAD specified",
+          "value": 1.15,
+          "error": 0.51,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "R139W",
+          "genotype": "R139W",
+          "condition": "No excess FAD specified",
+          "value": 2.98,
+          "error": 1.04,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + excess FAD",
+          "genotype": "P187S",
+          "condition": "Excess FAD",
+          "value": 10.95,
+          "error": 1.11,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Reported ±"
+    },
+    {
+      "id": "dic_hill",
+      "title": "Dicoumarol • Hill coefficient with excess FAD",
+      "category": "Inhibition",
+      "unit": "unitless",
+      "source": "ki",
+      "locator": "Table 1",
+      "method": "DCPIP 70 µM, NADH 300 µM; FAD 10× active sites; pooled from three Hill plots. WT row previously reported, included by authors.",
+      "interpretation": "All values below 1 support negative cooperativity under these conditions; Hill coefficient is not a binding-site count.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Excess FAD",
+          "value": 0.47,
+          "error": 0.09,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "R139W",
+          "genotype": "R139W",
+          "condition": "Excess FAD",
+          "value": 0.6,
+          "error": 0.04,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Excess FAD",
+          "value": 0.48,
+          "error": 0.02,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SD"
+    },
+    {
+      "id": "dic_dsf",
+      "title": "Dicoumarol • apparent DSF Kd",
+      "category": "Inhibition",
+      "unit": "nM",
+      "source": "ki",
+      "locator": "Table 1 / Fig. 4",
+      "method": "FAD fluorescence thermal-release shift; 2 µM WT/R139W or 15 µM P187S dimer, HEPES-OH pH 7.3, NaOH 0.65 mM.",
+      "interpretation": "The source explicitly cautions that these thermal-fit constants are not true equilibrium Kd values.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "DSF",
+          "value": 54,
+          "error": 4,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "R139W",
+          "genotype": "R139W",
+          "condition": "DSF",
+          "value": 66,
+          "error": 11,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "DSF",
+          "value": 1100,
+          "error": 280,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Reported ±"
+    },
+    {
+      "id": "nam_ki",
+      "title": "Nicotinamide (H4593) • apparent Ki",
+      "category": "Inhibition",
+      "unit": "mM",
+      "source": "ki",
+      "locator": "Table 1",
+      "method": "Dixon kinetic assay 37 °C, HEPES-OH pH 7.3, DCPIP 70 µM and NAD(P)H at ≥2 concentrations; nicotinamide 0–80 mM.",
+      "interpretation": "H4593 is nicotinamide, not a novel validated rescue. P187S inhibition constant was not determined; missing ≠ safe or ineffective.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Nicotinamide",
+          "value": 14.01,
+          "error": 4.34,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "R139W",
+          "genotype": "R139W",
+          "condition": "Nicotinamide",
+          "value": 13.55,
+          "error": 3.22,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Nicotinamide",
+          "value": null,
+          "error": null,
+          "bound": null,
+          "note": "Not determined"
+        }
+      ],
+      "errorLabel": "Reported ±"
+    },
+    {
+      "id": "nam_dsf",
+      "title": "Nicotinamide (H4593) • apparent DSF Kd",
+      "category": "Inhibition",
+      "unit": "mM",
+      "source": "ki",
+      "locator": "Table 1 / Fig. 4",
+      "method": "Thermal FAD release with inhibitor; source reports no detectable P187S thermal shift.",
+      "interpretation": "WT thermal stabilization and inhibition can coexist. No P187S fitted constant.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "DSF",
+          "value": 6,
+          "error": 0.9,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "R139W",
+          "genotype": "R139W",
+          "condition": "DSF",
+          "value": 18.2,
+          "error": 5.2,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "DSF",
+          "value": null,
+          "error": null,
+          "bound": null,
+          "note": "Not determined"
+        }
+      ],
+      "errorLabel": "Reported ±"
+    },
+    {
+      "id": "sup80_kd",
+      "title": "H80R • apo-state FAD affinity",
+      "category": "Suppressors",
+      "unit": "nM",
+      "source": "sup",
+      "locator": "Fig. 4D (printed labels)",
+      "method": "Intrinsic fluorescence FAD titration of apo-NQO1; two experimental series, best-fit values.",
+      "interpretation": "P187S Kd drops 207 → 18 nM with H80R (~11.5× lower Kd). WT H80R was reported only as <5 nM.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Base",
+          "value": 5,
+          "error": 3,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + H80R",
+          "genotype": "WT",
+          "condition": "H80R",
+          "value": 5,
+          "error": null,
+          "bound": "<",
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Base",
+          "value": 207,
+          "error": 27,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + H80R",
+          "genotype": "P187S",
+          "condition": "H80R",
+          "value": 18,
+          "error": 12,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Reported fit ±"
+    },
+    {
+      "id": "sup80_fad",
+      "title": "H80R • FAD fraction as purified",
+      "category": "Suppressors",
+      "unit": "% FAD bound",
+      "source": "sup",
+      "locator": "Fig. 4B (printed labels)",
+      "method": "Absorption spectra, averaged two independent purifications.",
+      "interpretation": "FAD content as purified is not a binding constant or intracellular occupancy. P187S 3 → 25%.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Base",
+          "value": 75,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + H80R",
+          "genotype": "WT",
+          "condition": "H80R",
+          "value": 91,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Base",
+          "value": 3,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + H80R",
+          "genotype": "P187S",
+          "condition": "H80R",
+          "value": 25,
+          "error": null,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "sup247_kd",
+      "title": "E247Q / H80R+E247Q • apo FAD affinity",
+      "category": "Suppressors",
+      "unit": "nM",
+      "source": "sup",
+      "locator": "Fig. 5E/F (printed labels)",
+      "method": "Intrinsic fluorescence FAD titration of apo-NQO1; two experimental series, best-fit labels.",
+      "interpretation": "P187S 207 → 103 nM with E247Q and 10 nM with both suppressors (~20.7× lower vs base). Figure 5 has no H80R-only data. Do not force an experimental factorial across panels without verified matching runs.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Base",
+          "value": 5,
+          "error": 3,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + E247Q",
+          "genotype": "WT",
+          "condition": "E247Q",
+          "value": 5,
+          "error": null,
+          "bound": "<",
+          "note": ""
+        },
+        {
+          "label": "WT + H80R+E247Q",
+          "genotype": "WT",
+          "condition": "Double suppressor",
+          "value": 5,
+          "error": null,
+          "bound": "<",
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Base",
+          "value": 207,
+          "error": 27,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + E247Q",
+          "genotype": "P187S",
+          "condition": "E247Q",
+          "value": 103,
+          "error": 12,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + H80R+E247Q",
+          "genotype": "P187S",
+          "condition": "Double suppressor",
+          "value": 10,
+          "error": 4,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Reported fit ±"
+    },
+    {
+      "id": "sup247_fad",
+      "title": "E247Q / H80R+E247Q • FAD fraction as purified",
+      "category": "Suppressors",
+      "unit": "% FAD bound",
+      "source": "sup",
+      "locator": "Fig. 5C (printed labels)",
+      "method": "Absorption spectra, averaged two independent purifications; different displayed baseline than Fig. 4B.",
+      "interpretation": "P187S 6 → 39 → 44%. Independent panel baseline 6% must not be combined with Fig. 4B baseline 3% to calculate experimental epistasis.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Base",
+          "value": 72,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + E247Q",
+          "genotype": "WT",
+          "condition": "E247Q",
+          "value": 76,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + H80R+E247Q",
+          "genotype": "WT",
+          "condition": "Double suppressor",
+          "value": 82,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Base",
+          "value": 6,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + E247Q",
+          "genotype": "P187S",
+          "condition": "E247Q",
+          "value": 39,
+          "error": null,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + H80R+E247Q",
+          "genotype": "P187S",
+          "condition": "Double suppressor",
+          "value": 44,
+          "error": null,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    },
+    {
+      "id": "sup_half",
+      "title": "H80R • protein half-life, cell-free",
+      "category": "Suppressors",
+      "unit": "h",
+      "source": "sup",
+      "locator": "Fig. 4I (printed labels)",
+      "method": "Rabbit reticulocyte pulse synthesis and chase; single-exponential fits, 3 independent experiments.",
+      "interpretation": "H80R substantially improves FAD loading yet has little effect on measured P187S degradation in this assay, so folding efficiency and degradation are distinct outcomes.",
+      "points": [
+        {
+          "label": "WT",
+          "genotype": "WT",
+          "condition": "Base",
+          "value": 2.4,
+          "error": 0.8,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "WT + H80R",
+          "genotype": "WT",
+          "condition": "H80R",
+          "value": 3.1,
+          "error": 1.1,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S",
+          "genotype": "P187S",
+          "condition": "Base",
+          "value": 1.4,
+          "error": 0.3,
+          "bound": null,
+          "note": ""
+        },
+        {
+          "label": "P187S + H80R",
+          "genotype": "P187S",
+          "condition": "H80R",
+          "value": 1.6,
+          "error": 0.1,
+          "bound": null,
+          "note": ""
+        }
+      ],
+      "errorLabel": "SD"
+    },
+    {
+      "id": "sup_cell",
+      "title": "H80R • protein abundance fold increase",
+      "category": "Suppressors",
+      "unit": "fold vs same genotype without H80R",
+      "source": "sup",
+      "locator": "Fig. 4G/H, Results",
+      "method": "Stable transfection of Caco-2 cells; exogenous NQO1 immunoblot normalized to β-actin; 3 independent series.",
+      "interpretation": "H80R increases exogenous P187S abundance ~3×; direct half-life is largely unchanged in a distinct cell-free assay.",
+      "points": [
+        {
+          "label": "WT + H80R",
+          "genotype": "WT",
+          "condition": "H80R",
+          "value": 1.4,
+          "error": null,
+          "bound": "~",
+          "note": ""
+        },
+        {
+          "label": "P187S + H80R",
+          "genotype": "P187S",
+          "condition": "H80R",
+          "value": 3,
+          "error": null,
+          "bound": "~",
+          "note": ""
+        }
+      ],
+      "errorLabel": "Not supplied"
+    }
+  ]
+}

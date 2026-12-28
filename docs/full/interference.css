@@ -1,0 +1,18 @@
+.ifxHero{background:radial-gradient(ellipse at 10% 0%,#193846aa,#102436 45%,#0b1a29)!important}
+.ifxOptions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:10px;margin:12px 0}
+.ifxOptions label{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:.86rem;color:#b8d1df}
+.ifxOptions select{width:100%;min-width:0}
+.ifxButtons{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0;color:#c1d0e0;font-size:.84rem}
+.ifxButtons label{display:flex;gap:5px;align-items:center}
+.ifxCompare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 8px}
+.ifxCompare>div{min-width:0}
+.ifxCompare h3{font-size:.97rem;color:#d6e8ef;margin:6px 0}
+.ifxCanvas{width:100%;height:clamp(300px,55vh,590px);border-radius:12px;border:1px solid #36576a;background:radial-gradient(ellipse,#173246,#071622 75%);touch-action:none;cursor:grab}
+.ifxLegend{display:flex;gap:13px;flex-wrap:wrap;color:#b6cddd;font-size:.8rem}
+.ifxLegend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:var(--ifxcol)}
+.ifxStats{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin-top:15px}
+.ifxMetric{display:grid;gap:6px;padding:10px 12px;background:#091c2b;border:1px solid #2b4a5d;border-radius:10px;align-content:center}
+.ifxMetric b{color:#d8f4ed;font-size:1.1rem}.ifxMetric span{color:#9ebdce;font-size:.76rem}
+.ifxTable{overflow:auto;max-height:390px}.ifxTable tbody button{font-size:.76rem;padding:5px 8px;white-space:nowrap}
+.ifxSel{background:#204960!important}.ifxBad{color:#ff8ea1;font-weight:700}.ifxWarn{color:#e9ba83}
+@media(max-width:800px){.ifxCompare{grid-template-columns:1fr}.ifxCanvas{height:370px}.ifxOptions{grid-template-columns:1fr}}

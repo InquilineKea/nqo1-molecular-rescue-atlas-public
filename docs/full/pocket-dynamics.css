@@ -1,0 +1,25 @@
+#pocketdynamics {--pd-teal:#67cbbb;--pd-panel:#10273a;--pd-line:#35576c}
+#pocketdynamics .pd-controls{background:linear-gradient(155deg,#162f43,#0b1e2e)}
+#pocketdynamics .pdBadge{font-size:.82rem;color:#d3e8f2;border:1px solid #49677d;border-radius:999px;padding:.3rem .6rem}
+#pocketdynamics .pdViewControls{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:.8rem 0}
+#pocketdynamics .pdViewControls input{flex:1;min-width:100px}
+#pocketdynamics .pdLegend{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0;font-size:.82rem;color:#adc8d8}
+#pocketdynamics .pdLegend i{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:4px}
+#pocketdynamics .pdCinema{position:relative;border:1px solid #3d6476;border-radius:15px;background:radial-gradient(ellipse at 50% 50%,#213c50,#071726 78%);overflow:hidden}
+#pocketdynamics #pdCanvas{display:block;width:100%;height:clamp(380px,60vh,620px);cursor:grab;touch-action:none}
+#pocketdynamics #pdCanvas:active{cursor:grabbing}
+#pocketdynamics .pdHud{position:absolute;bottom:12px;left:14px;right:14px;color:#abc6d5;font-size:.8rem;pointer-events:none;text-shadow:0 0 8px #061520}
+#pocketdynamics .pdMetrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:8px;margin:12px 0}
+#pocketdynamics .pdMetric{display:flex;flex-direction:column;gap:2px;padding:10px;border-radius:9px;background:#17364a;border:1px solid #35566d}
+#pocketdynamics .pdMetric b{color:#aae4dd;font-size:1.45rem;line-height:1.13;font-variant-numeric:tabular-nums}
+#pocketdynamics .pdMetric span{font-size:.8rem;color:#b2cbda}
+#pocketdynamics .pdLeadNote{border-left:3px solid #f99a95;background:#193247;padding:.5rem .8rem;margin:8px 0;color:#e7c1bc}
+#pocketdynamics #pdChart{width:100%;height:270px;display:block;background:#0a1d2b;border-radius:10px}
+#pocketdynamics .pdTableWrap{overflow:auto}
+#pocketdynamics table{min-width:500px}
+#pocketdynamics .pdTwoCols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#pocketdynamics .pdConnections{max-height:300px;overflow:auto;display:grid;gap:6px}
+#pocketdynamics .pdConnections button{background:#16394d;text-align:left;display:flex;justify-content:space-between;gap:1rem}
+#pocketdynamics .pdConnections button span{color:#98e1cf}
+#pocketdynamics .pdMethod{font-size:.9rem;color:#c0d4dc;margin:.6rem 0}
+@media(max-width:720px){#pocketdynamics .pdTwoCols{grid-template-columns:1fr}#pocketdynamics .pdViewControls input{width:120px}#pocketdynamics #pdCanvas{height:390px}}

@@ -1,0 +1,48 @@
+<section id="fingerprints" class="page" hidden>
+<div class="panel fpHero">
+ <div><p class="kicker">ATOM-RESOLVED GEOMETRY · ACTUAL ARCHIVE + SPARSE CHECKPOINTS</p>
+ <h2>Which part of the ligand contacts which part of the dimer?</h2>
+ <p>Follow every heavy atom of a saved molecule into the same archived pocket, and compare two different rigid transfers into actual recovered conformations. Track which residue neighbors become closer, farther away or vanish from the contact set. A short distance can also be a collision.</p></div>
+ <div id="fpTop" class="metrics"></div>
+</div>
+<div class="panel fpControls">
+ <div class="controls">
+ <label>Filter ligand / alias<input id="fpSearch" type="search" placeholder="RA608, E05, DE05…"></label>
+ <label>Exact archived ligand<select id="fpLead"></select></label>
+ <label>Receptor condition<select id="fpGroup"></select></label>
+ <label>Recovered time<select id="fpFrame"></select></label>
+ <label>Rigid placement<select id="fpMode"><option value="local">Local pocket-following</option><option value="global">Whole-dimer fixed</option></select></label>
+ </div>
+ <div class="controls"><label>Matrix color<select id="fpMetric"><option value="distance">Nearest atom distance (Å)</option><option value="archiveDelta">Checkpoint − archive (Å)</option><option value="transferDelta">Local − fixed transfer (Å)</option><option value="recurrence">Threshold recurrence (6 frames)</option></select></label>
+ <label>Near-neighbor cutoff <span id="fpCutoffLabel">4.5 Å</span><input id="fpCutoff" type="range" min="2.5" max="8" step=".1" value="4.5"></label>
+ <label>Column scope<select id="fpScope"><option value="all">All pocket-neighborhood residues + FAD</option><option value="near">Near in archive or selected checkpoint</option><option value="A">Chain A</option><option value="B">Chain B</option><option value="FAD">Both FAD sites</option></select></label>
+ <button id="fpFullExport">Export all placements (CSV)</button>
+ </div>
+ <div id="fpStats" class="metrics"></div>
+ <div id="fpLeadInfo" class="source"></div>
+</div>
+<div class="fpWorkspace">
+ <div class="panel fpAtomNav"><p class="kicker">NUMBERED SAVED HEAVY ATOMS</p><h3>Rotate the exact ligand</h3>
+ <canvas id="fpLigandCanvas" aria-label="Drag to rotate actual saved ligand; click a numbered atom to select it." tabindex="0"></canvas>
+ <div class="fpAtomButtons" id="fpAtoms"></div>
+ <p class="source">Color by element. Yellow ring = selected atom. Numbers use archived SDF order, shared with exact matched-pair comparisons. This view is the ligand geometry, not a relaxed structure.</p>
+ <button id="fpEnsembleLink">Inspect actual moving receptor + pose</button>
+ <button id="fpPocketLink">Explore its pocket geometry</button>
+ </div>
+ <div class="panel fpMatrixPanel"><p class="kicker">ATOM × RESIDUE FINGERPRINT</p>
+ <h3>Nearest heavy atom, every retained neighborhood</h3>
+ <p id="fpLegend" class="fpLegend"></p><div id="fpMatrix" class="fpMatrixScroll"></div><p class="source">Click a cell to isolate that ligand atom and residue. Union of residues that ever come within 8 Å in any of 49 placements, plus both FAD cofactors. A residue not in the union does not approach within 8 Å in these sampled placements.</p>
+ </div>
+</div>
+<div class="panel">
+ <div class="fpDetailHeader"><div><p class="kicker">TRACK THE SELECTED CELL</p><h3 id="fpCellTitle">Atom × residue</h3><p id="fpCellSub" class="source"></p></div><div id="fpCellStats" class="metrics"></div></div>
+ <div id="fpTimes" class="fpTimes"></div>
+ <p class="source">Each chart shows six discrete checkpoint times from one recovered seed. Connecting segments guide the eye only; they are not interpolated dynamics or measured residence probabilities. Click a point to load that actual placement.</p>
+</div>
+<div class="panel">
+ <div><p class="kicker">EXACT MATCHED-CHEMISTRY CONTEXT</p><h3>Does an analogous atom keep the same contact?</h3><p>When both archived compounds have poses in the same receptor frame, compare graph-mapped heavy atoms without pretending the analogous compound has experimentally measured occupancy.</p></div>
+ <div class="controls"><label>Exact mapped pair<select id="fpPair"></select></label><button id="fpPairLink">Open detailed matched pharmacophore explorer</button></div>
+ <div id="fpPairData"></div>
+</div>
+<details class="panel fpMethods"><summary>Source identity, calculation and limitations</summary><div id="fpMethodsText"></div></details>
+</section>

@@ -1,0 +1,35 @@
+<section id="frontier" class="page" hidden>
+  <div class="panel frontHero">
+    <p class="kicker">MULTIOBJECTIVE RESCUE · EVIDENCE TRADE-OFFS</p>
+    <h2>Rescue without inhibition</h2>
+    <p>A tightly bound ligand may block the enzyme instead of restoring it. Compare distinct geometric, proteostasis and chemistry proxies, never a single rescue score. Every point is an exact molecular state, not a compound-name merge.</p>
+    <div class="frontMetrics" id="frHeadline"></div>
+  </div>
+  <div class="panel frontWorkbench">
+    <div class="between"><div><p class="kicker">COMPARE ONLY COMMON AXES</p><h2>Trade-off map</h2></div><button id="frDownload" class="wide">Export current scope as CSV</button></div>
+    <div class="controls frontControls">
+      <label>Scope<select id="frScope"><option value="all">All exact chemical states</option><option value="poses" selected>Exact mapped poses</option><option value="low">LowMode shielding evidence</option><option value="tox">Raw ADMET-AI records</option><option value="archive">Archive-only states</option></select></label>
+      <label>Family / neighborhood<select id="frFamily"><option value="">All families</option></select></label>
+      <label>Search exact state<input id="frSearch" placeholder="RA608, CAT_DE_014, InChIKey…"></label>
+      <label>Checkpoint condition<select id="frCond"></select></label>
+      <label>Horizontal axis<select id="frX"></select></label>
+      <label>Vertical axis<select id="frY"></select></label>
+      <label>Color<select id="frColor"><option value="family">Pose neighborhood</option><option value="flag">Recorded model flags</option><option value="data">Evidence coverage</option></select></label>
+      <label class="check"><input id="frRange" type="checkbox" checked> Show sampled / repeat ranges</label>
+    </div>
+    <p class="frontNote" id="frInterpret"></p>
+    <div class="frontPlotBox"><svg id="frPlot" viewBox="0 0 820 460" tabindex="0" role="img" aria-label="Interactive two-objective scatterplot"></svg><div id="frTooltip" class="frontTooltip" hidden></div></div>
+    <div class="frLegend" id="frLegend"></div>
+    <div class="frontKey" id="frCommon"></div>
+    <details class="frDetails"><summary>What does a Pareto frontier mean here?</summary><p>For axes with declared comparable geometric direction, a point is dominated when another complete point is no worse on both and strictly better on at least one. Ties do not dominate. Missing values never enter the calculation. This is a two-axis, filtered-scope relationship—not a molecule ranking, dosing recommendation, validated affinity, cellular rescue or experimental result. Unverified ADMET model checkpoints, FAD proximity, unequal LowMode conformer sampling and distinct torsion scans are descriptive only; Pareto highlighting is disabled for those axes. Ranges show the archived samples or submissions, not confidence intervals.</p></details>
+  </div>
+  <div class="frontSplit">
+    <div class="panel"><div class="between"><div><p class="kicker">EXACT CHEMICAL STATE</p><h2 id="frDetailTitle">Select a lead</h2></div><select id="frSelect" aria-label="Select exact lead"></select></div><div id="frDetail"></div></div>
+    <div class="panel"><p class="kicker">COMPARE TWO LEADS</p><h2>Side-by-side evidence</h2><label>Compare with<select id="frCompare"></select></label><div id="frCompareDetail"></div></div>
+  </div>
+  <div class="panel">
+    <div class="between"><div><p class="kicker">EVIDENCE COVERAGE, NOT QUALITY SCORE</p><h2>Browse all states in scope</h2><p id="frCount"></p></div>
+    <div class="frontPage"><button id="frPrev">Previous</button><button id="frNext">Next</button></div></div>
+    <div class="tableWrap"><table><thead><tr><th>Exact state</th><th id="frXCol">X</th><th id="frYCol">Y</th><th>Relation</th><th>Model / evidence flags</th></tr></thead><tbody id="frRows"></tbody></table></div>
+  </div>
+</section>

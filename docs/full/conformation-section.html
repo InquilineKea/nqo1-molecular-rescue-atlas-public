@@ -1,0 +1,35 @@
+<section id="confspace" class="page" hidden>
+  <div class="conf-hero panel">
+    <div><p class="kicker">CONFORMATIONAL SPACE · ARCHIVED MOVE37 MD</p><h2>Where does NQO1 actually move?</h2><p>Explore the sampled geometry of its FAD entrance loops, core–CTD seam, lysine exposure and dimer interface. Compare real structural observables in two conditions using identical axes and bins.</p></div>
+    <div id="cfStats" class="conf-stats"></div>
+  </div>
+  <div class="panel">
+    <div class="between"><div><h2>Compare two conformational landscapes</h2><p>Every dot is an archived structural summary at an actual saved time. Rings mark the 24 recoverable atomic coordinate checkpoints.</p></div><button id="cfExport">Export displayed values (TSV)</button></div>
+    <div class="conf-controls">
+      <label>Condition 1<select id="cfA"></select></label>
+      <label>Condition 2<select id="cfB"></select></label>
+      <label>Horizontal observable<select id="cfX"></select></label>
+      <label>Vertical observable<select id="cfY"></select></label>
+      <label>Chain for symmetric observables<select id="cfChain"><option value="mean">Mean of A &amp; B</option><option value="A">Chain A</option><option value="B">Chain B</option></select></label>
+      <label>Display<select id="cfMode"><option value="occupancy">Empirical bin occupancy</option><option value="scatter">Saved summary points</option><option value="log">Negative log observed-bin share (unitless)</option></select></label>
+      <label>Bins per axis<select id="cfBins"><option>6</option><option selected>10</option><option>15</option></select></label>
+      <label>Saved time window<select id="cfWindow"><option value="all">155–350 ps · all 40 points per seed</option><option value="early">155–250 ps · early half</option><option value="late">255–350 ps · late half</option></select></label>
+    </div>
+    <div class="conf-legend"><span><i class="seed1"></i> seed 12217</span><span><i class="seed2"></i> seed 84743</span><span><i class="checkpoint"></i> exact checkpoint available</span><span><i class="selected"></i> selected summary</span></div>
+    <div class="conf-landscape" id="cfPlots"></div>
+    <div class="conf-scale" id="cfScale"></div>
+    <div class="conf-meaning" id="cfMeaning"></div>
+  </div>
+  <div class="panel conf-linked">
+    <div><p class="kicker">LINKED TIME SERIES</p><h2>Which sampled moments produced these clusters?</h2><p>Click a point in either landscape or a point along a trace. Lines merely join recorded summaries; no motion is synthesized between them.</p><div id="cfTraces"></div></div>
+    <div>
+      <p class="kicker">FRAME PROVENANCE</p><h2>Inspect a sample</h2><label>Choose an exact summary row<select id="cfFrame"></select></label>
+      <div id="cfInspection" class="conf-inspect"></div>
+      <button id="cfTrajectory">Open archived coordinate playback</button>
+      <button id="cfPocket">Open pocket cartography</button>
+      <p class="source">Both viewers contain the recovered coordinate checkpoints only. A numerical summary without a checkpoint cannot be reconstructed into atoms.</p>
+    </div>
+  </div>
+  <div class="panel"><h2>Conditions and seed dependence</h2><p>Medians are shown separately for each seed; chains are not independent replicates. Disagreement across the two seeds is visible rather than averaged away.</p><div class="conf-table" id="cfTable"></div></div>
+  <div class="panel"><details><summary>How to interpret the landscapes — and why these are not free energies</summary><p>We have only 40 saved summary observations per seed at 5 ps spacing, from 155 to 350 ps, and only two seeds per state. Within-seed time correlation and incomplete exploration invalidate equilibrium population and kinetic interpretations. The colored grid is a descriptive histogram of observed points on shared equal-width bins. In negative-log mode each occupied bin is labeled −ln(n<sub>bin</sub>/N<sub>condition</sub>); empty bins are unobserved, not infinite barriers. The log transform is unitless and is not −k<sub>B</sub>T ln P, a potential of mean force, a Boltzmann weight, or an estimate of activation energy. No reweighting, equilibration or stationary distribution has been established.</p><p>N5–entrance distance is a geometric opening proxy, not reaction flux. K271 terminal nitrogen solvent-accessible area is a local exposure proxy, not ubiquitination or degradation. The contact fractions are archived geometry-based fractions relative to the archived reference definition, not molecular binding constants. Chain means are computed before plotting to avoid treating chains as independent.</p><p>The trajectory archive retains actual coordinate frames at six distinct times for each WT/P187S redox state, all on seed 12217. These 24 points are a small subset of the summaries. Suppressor conditions retain summary values but not atomic coordinates here. See the <a id="cfSource" target="_blank" rel="noopener">original summary archive</a>.</p></details></div>
+</section>

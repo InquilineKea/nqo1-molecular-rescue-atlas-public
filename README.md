@@ -20,3 +20,11 @@ Or run it locally with Python 3: python3 -m http.server 8771 --directory docs
 ## Tests
 node reproducibility/matched-core-audit-test.mjs
 Run docs/ locally and use the included browser test with a dedicated Chromium CDP session on port 9437. Browser-tested structure loading, exact public catalytic distances, P187S residue identification, 390px mobile layout, and the factorial table. A physical gaming-GPU benchmark was not performed.
+
+## Full public research atlas
+
+[Open the complete explorer](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/), with all 17 recovered protein/FAD trajectory playbacks (680 production frames), time-resolved distances, quality and Ramachandran diagnostics, covariances, structural comparisons, pocket cartography, ligand fingerprints/pharmacophores, toxicology, redox and matched factorial analyses. The older lightweight landing page remains available.
+
+`docs/full/` is the version-20 static explorer and associated derived scientific assets. `analysis-source/` contains the archived analysis scripts; some require separately obtained original simulation inputs, and original absolute input paths or storage links are sanitized. To serve locally: `python3 -m http.server 8000 --directory docs`, then visit `http://localhost:8000/full/`. The full explorer is much larger than the lightweight landing, and downloads assets on demand. No private drive access is required for playback.
+
+Original source storage links are replaced by a scope/provenance note; raw solvated checkpoints and vendor-specific original project files are not included. Scientific model construct labels and extracted coordinates are retained. The short MD replicas, provisional parameters, fitted reference quinone placements, ligand screening and electronic descriptors are hypotheses, not validated therapeutic rescue or equilibrium free energies.
