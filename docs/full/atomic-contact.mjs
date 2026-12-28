@@ -159,7 +159,7 @@ try{
  $('rep').innerHTML=manifest.replicas.map(r=>'<option value="'+esc(r.key)+'">'+esc(label(r.archive))+'</option>').join('');$('rep').value='oxidized_P187S_5EA2_holo_12217';
  $('lead').innerHTML=leads.map(l=>'<option value="'+esc(l.key)+'">'+esc(l.id+' · '+(l.pose.site||'unassigned'))+'</option>').join('');$('lead').value=leads.find(l=>l.id==='RA608')?.key||leads[0].key;
  const query=new URLSearchParams(location.search);if(query.get('mode')==='pose')mode='pose';if(manifest.replicas.some(x=>x.key===query.get('rep')))$('rep').value=query.get('rep');if(leads.some(x=>x.id===query.get('lead')))$('lead').value=leads.find(x=>x.id===query.get('lead')).key;
- if(['C','D'].includes(query.get('site')))$('site').value=query.get('site');if(['ring','whole'].includes(query.get('region')))$('region').value=query.get('region');await init();await load();if(mode==='md'&&query.has('frame')&&Number.isFinite(+query.get('frame')))await setFrame(+query.get('frame'));
+ if(['C','D'].includes(query.get('site')))$('site').value=query.get('site');if(['ring','whole'].includes(query.get('region')))$('region').value=query.get('region');await init();await load();if(mode==='md'&&query.has('frame')&&Number.isFinite(+query.get('frame')))await setFrame(+query.get('frame'));if(mode==='md'&&query.has('residue')&&series?.by[frame]?.has(query.get('residue'))){lock(query.get('residue'));await draw();}
  for(const [id,m] of [['mdMode','md'],['poseMode','pose']])$(id).onclick=()=>{if(!recording&&mode!==m){mode=m;load()}};
  for(const k of ['rep','lead','site','region'])$(k).onchange=()=>{if(!recording)load()};
  $('frame').oninput=()=>{if(!recording){stop();setFrame(+$('frame').value)}};
