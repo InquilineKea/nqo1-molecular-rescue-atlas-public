@@ -175,7 +175,7 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
   }
   container.dataset.renderer=RENDERER_VERSION;
   const status=message=>onStatus?.(message);
-  let protein=null,ligandComponents=[],overlayComponents=[],chosen=null,baseRep=null,surfaceRep=null,selectedRep=null,selectionLabel=null;
+  let protein=null,ligandComponents=[],overlayComponents=[],chosen=null,baseRep=null,surfaceRep=null,selectedRep=null,selectionLabel=null,pocketRep=null,pocketKeys=[],pocketStyle='line',cartoonOpacity=1,cartoonScale=null;
   let lastScene=null,pSig='',lSig=[],representation='cartoon',colorMode='chain',surfaceOpacity=0,overlayData=[],residueColors={},chainMap=new Map(),ssByKey=new Map(),disposed=false,requestToken=0,loadQueue=Promise.resolve(),selectedKey=null;
   let cameraListeners=new Set();
   let ignoreCameraEvents=false;
@@ -205,15 +205,33 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
   const removeComp=c=>{if(c)try{stage.removeComponent(c)}catch{}};
   const removeRep=r=>{if(r)try{r.dispose()}catch{}};
   function newStyles(){
-    removeRep(baseRep);removeRep(surfaceRep);removeRep(selectedRep);removeRep(selectionLabel);
+    removeRep(baseRep);removeRep(surfaceRep);removeRep(selectedRep);removeRep(selectionLabel);removeRep(pocketRep);pocketRep=null;
     baseRep=surfaceRep=selectedRep=selectionLabel=null;
     if(!protein)return;
     const name=representation==='surface'?'cartoon':representation;
-    baseRep=protein.addRepresentation(name,{sele:'protein',colorScheme:colorScheme(),quality:name==='cartoon'?detail.cartoonQuality:detail.atomQuality,subdiv:detail.subdiv,radialSegments:detail.radialSegments,sphereDetail:detail.sphereDetail,disableImpostor:false,opacity:representation==='surface'?.72:1,radiusScale:name==='cartoon'?(colorMode==='cinema'?1.05:.86):1,aspectRatio:colorMode==='cinema'?2.0:1.5,scale:1.0,smoothSheet:true,wireframe:false,multipleBond:'symmetric'});
+    baseRep=protein.addRepresentation(name,{sele:'protein',colorScheme:colorScheme(),quality:name==='cartoon'?detail.cartoonQuality:detail.atomQuality,subdiv:detail.subdiv,radialSegments:detail.radialSegments,sphereDetail:detail.sphereDetail,disableImpostor:false,opacity:representation==='surface'?.72:name==='cartoon'?cartoonOpacity:1,radiusScale:name==='cartoon'?(cartoonScale??(colorMode==='cinema'?1.05:.86)):1,aspectRatio:colorMode==='cinema'?2.0:1.5,scale:1.0,smoothSheet:true,wireframe:false,multipleBond:'symmetric'});
     if(representation==='surface'||surfaceOpacity>0){
       surfaceRep=protein.addRepresentation('surface',{sele:'protein',colorScheme:colorScheme(),surfaceType:'sas',probeRadius:1.4,smooth:detail.surfaceSmooth,scaleFactor:detail.surfaceScale,useWorker:false,disablePicking:true,opacity:surfaceOpacity>0?surfaceOpacity:.40,opaqueBack:false,side:'double',quality:detail.nglQuality});
     }
+    refreshPocket();
     if(selectedKey)highlight(selectedKey,false);
+  }
+  function refreshPocket(){
+    removeRep(pocketRep);pocketRep=null;
+    if(!protein||!pocketKeys.length||pocketStyle==='off')return;
+    const sele=pocketKeys.map(k=>{const [ch,n]=k.split(':');return n+':'+ch}).join(' OR ');
+    const style=pocketStyle==='licorice'?'licorice':'line';
+    pocketRep=protein.addRepresentation(style,{sele,colorScheme:'element',opacity:style==='line'?.82:.88,linewidth:1.6,radiusScale:.68,quality:detail.atomQuality,radialSegments:detail.radialSegments,disableImpostor:false,multipleBond:'off'});
+  }
+  function setCartoonStyle({opacity=1,width=null}={}){
+    cartoonOpacity=clamped(+opacity,0,1);cartoonScale=width==null?null:clamped(+width,.1,2);
+    if(representation==='cartoon')baseRep?.setParameters({opacity:cartoonOpacity,radiusScale:cartoonScale??(colorMode==='cinema'?1.05:.86)});
+    stage.viewer.requestRender();
+  }
+  function setPocketResidues(keys=[],style='line'){
+    const safe=[...new Set(keys)].filter(k=>/^[A-Za-z]:-?\d+$/.test(k)).sort(),next=['line','licorice','off'].includes(style)?style:'line';
+    if(next===pocketStyle&&safe.join('|')===pocketKeys.join('|'))return;
+    pocketKeys=safe;pocketStyle=next;refreshPocket();stage.viewer.requestRender();
   }
   function ligandStyle(lig,i){const v=lig.displayColor||(colorMode==='cinema'?(/FAD/i.test(lig.name)?'#29c889':/NAD|DQN/i.test(lig.name)?'#f9bf54':i%2?'#24b8f7':'#ff8f32'):null);return v?{colorScheme:'uniform',colorValue:col(v)}:{colorScheme:'element'}}
   function setColorMode(mode){
@@ -359,7 +377,7 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
     if(protein&&signature===pSig&&protein.structure.atomCount===scene.atoms.length){
       protein.structure.updatePosition(positions(scene.atoms),true);return;
     }
-    removeComp(protein);protein=null;selectedRep=selectionLabel=baseRep=surfaceRep=null;
+    removeComp(protein);protein=null;selectedRep=selectionLabel=baseRep=surfaceRep=pocketRep=null;
     if(!scene.atoms?.length){pSig='';return}
     protein=await stage.loadFile(new Blob([encodeProteinPdb(scene)],{type:'text/plain'}),{ext:'pdb',defaultRepresentation:false,firstModelOnly:true});
     if(disposed){removeComp(protein);protein=null;return}
@@ -378,7 +396,7 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
       if(!lig?.atoms?.length)continue;
       const c=await stage.loadFile(new Blob([encodeLigandPdb(lig)],{type:'text/plain'}),{ext:'pdb',defaultRepresentation:false,inferBonds:lig.bonds?.length?'none':'all',firstModelOnly:true});
       if(disposed){removeComp(c);return}
-      c.addRepresentation('ball+stick',{...ligandStyle(lig,ligandComponents.length),radiusScale:lig.displayRadius||1.5,aspectRatio:1.8,quality:detail.atomQuality,sphereDetail:detail.sphereDetail,radialSegments:detail.radialSegments,disableImpostor:false,multipleBond:lig.displayColor||lig.atoms.some(a=>a.length<5)?'off':'symmetric',opacity:1.0});
+      c.addRepresentation('ball+stick',{...ligandStyle(lig,ligandComponents.length),radiusScale:lig.displayRadius||1.5,aspectRatio:1.8,quality:detail.atomQuality,sphereDetail:detail.sphereDetail,radialSegments:detail.radialSegments,disableImpostor:false,multipleBond:lig.displaySingleBonds||lig.displayColor||lig.atoms.some(a=>a.length<5)?'off':'symmetric',opacity:1.0});
       ligandComponents.push({component:c,lig});
     }
     lSig=signatures;
@@ -512,7 +530,7 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
     setRepresentation(name){const next=normalizeRepresentation(name);if(next===representation)return;representation=next;newStyles();adaptSampling();stage.viewer.requestRender()},
     setColorMode,
     setResidueColors(map){residueColors=map||{};setColorMode('custom')},
-    setSurface,setOverlay,
+    setSurface,setOverlay,setPocketResidues,setCartoonStyle,
     selectResidue(key,options={}){return highlight(key,options===false?false:options.focus!==false)},
     setFocusResidue(key){return highlight(key,true)},
     focus,facePocket,reset,setClip,getCamera,setCamera,

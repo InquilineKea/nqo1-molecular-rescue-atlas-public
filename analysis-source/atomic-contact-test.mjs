@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';
+import {nativeScene,staticScene,nearestContacts,frameContacts,contactStats,fixedPairTrace,ringNames,distance,targetOf} from '../docs/full/atomic-contact-core.mjs';
+const dir=new URL('../docs/full/data/',import.meta.url),load=f=>JSON.parse(fs.readFileSync(new URL(f,dir),'utf8'));
+const idx=load('full-replicas/index.json'),ccd=load('atomic-fad-connectivity.json');assert.equal(idx.replicas.length,17);
+let frames=0,sites=0;
+for(const r of idx.replicas){const m=load('full-replicas/'+r.key+'.json');const b=fs.readFileSync(new URL('full-replicas/'+m.coordinates.split('/').at(-1),dir));const raw=new Float32Array(b.buffer,b.byteOffset,b.length/4);
+ assert.equal(raw.length,m.nAtoms*40*3);assert.equal(m.atoms.length,m.nAtoms);
+ for(let f=0;f<40;f++){const s=nativeScene(m,raw,f,ccd);assert.equal(s.time_ps,155+5*f);assert.equal(s.atoms.length,m.nAtoms-106);assert.equal(s.ligands.length,2);for(const l of s.ligands){assert.equal(l.atoms.length,53);assert.equal(l.bonds.length,58);assert.equal(l.atoms.filter(a=>ringNames.has(a[4])).length,18);const j=m.atoms.findIndex(a=>a.isFad&&a.chain===l.site&&a.name==='N5');assert.deepEqual(l.atoms.find(a=>a[4]==='N5').slice(0,3),Array.from(raw.slice((f*m.nAtoms+j)*3,(f*m.nAtoms+j)*3+3)));sites++}frames++}
+ for(const site of ['C','D']){const ss=[0,19,39].map(f=>nativeScene(m,raw,f,ccd)),series=frameContacts(ss,site,true),row=series.rows[0][0],fixed=fixedPairTrace(ss,site,row),stats=contactStats(series,row.key,4.5);assert.equal(stats.n,3);assert.equal(stats.inside,stats.values.filter(d=>d<=4.5).length);assert.equal(fixed[0],row.d);const s=ss[0],target=targetOf(s,site,true);const independent=Math.min(...s.atoms.filter(a=>a[4]+':'+a[5]===row.key).flatMap(a=>target.indices.map(i=>Math.hypot(a[0]-target.ligand.atoms[i][0],a[1]-target.ligand.atoms[i][1],a[2]-target.ligand.atoms[i][2]))));assert(Math.abs(independent-row.d)<1e-10)}
+}
+const leads=load('leads.json').filter(l=>l.pose?.atoms?.length&&l.pose?.bonds?.length),base=load('aa-archive.json'),ref=load('structure-archive.json');assert.equal(leads.length,56);
+for(const lead of leads){const s=staticScene(base,ref,lead);const target=targetOf(s,'lead').ligand;assert.deepEqual(target.atoms.map(a=>a.slice(0,4)),lead.pose.atoms.map(a=>a.slice(0,4)));assert.deepEqual(target.bonds,lead.pose.bonds);const rows=nearestContacts(s,'lead');assert(Math.abs(rows[0].d-lead.pose.min_protein_A)<.01,lead.id+' '+rows[0].d+' '+lead.pose.min_protein_A)}
+console.log({frames,sites,poseRecords:leads.length,ccdBonds:ccd.bonds.length,exactN5Identity:true,contactStatsVerified:true});
