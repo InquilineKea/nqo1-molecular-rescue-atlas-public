@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import {valueAt,footprint,metric,summary,pearson,spearman,lagged,factorial,median,redoxPairs,median} from '../docs/full/cofactor-coupling-core.mjs';
+import {valueAt,footprint,metric,summary,pearson,spearman,lagged,factorial,median,redoxPairs} from '../docs/full/cofactor-coupling-core.mjs';
 const base=new URL('../docs/full/data/',import.meta.url),read=f=>fs.readFileSync(new URL(f,base)),json=f=>JSON.parse(read(f)),sha=b=>crypto.createHash('sha256').update(b).digest('hex'),array=b=>new Float32Array(b.buffer,b.byteOffset,b.length/4);
 const idx=json('cofactor-coupling/index.json');assert.equal(idx.replicas.length,17);assert.deepEqual(idx.shape,[2,2,40,549]);assert.equal(idx.ringNames.length,18);
 let checks=0,frames=0,samples=0,medRows=[];
