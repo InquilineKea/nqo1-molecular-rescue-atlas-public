@@ -143,7 +143,7 @@ const chainCols=[0x48afd0,0xcb91da,0x6bd2ad,0xf4ba66,0x8ca3f4,0xef889a];
 function proteinSig(scene){
   return (scene.atoms||[]).map(a=>a.slice(3,8).join(':')).join('|')+';ss='+metadataResidues(scene).map(r=>r.chain+':'+r.n+':'+r.ss).join('|');
 }
-function ligandSig(l){return String(l.name)+';'+(l.atoms||[]).map(a=>a.slice(3).join(':')).join('|')+';'+JSON.stringify(l.bonds||[])}
+function ligandSig(l){return String(l.name)+';'+String(l.displayColor||'')+';'+(l.atoms||[]).map(a=>a.slice(3).join(':')).join('|')+';'+JSON.stringify(l.bonds||[])}
 function positions(a){return Float32Array.from(a.flatMap(x=>xyz(x)))}
 function moleculeCenter(a){let v=[0,0,0];if(!a?.length)return v;for(const x of a){v[0]+=+x[0];v[1]+=+x[1];v[2]+=+x[2]}return v.map(x=>x/a.length)}
 function normalizeRepresentation(name){
@@ -196,6 +196,7 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
     this.atomColor=function(a){
       const ch=a.chainname||a.chainid||'A',key=ch+':'+a.resno;
       if(colorMode==='custom'||colorMode==='residue'||colorMode==='track')return col(residueColors[key],defaultChain(ch));
+      if(colorMode==='cinema')return ch===(lastScene?.chains?.[0]||'A')?0x7794bd:0x526f98;
       if(colorMode==='secondary'||colorMode==='ss')return ({H:0x65c6b1,G:0x65c6b1,I:0x65c6b1,E:0xf1ce79,B:0xf1ce79,L:0x8293b2})[ssByKey.get(key)]||0x8293b2;
       return defaultChain(ch);
     };
@@ -208,16 +209,18 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
     baseRep=surfaceRep=selectedRep=selectionLabel=null;
     if(!protein)return;
     const name=representation==='surface'?'cartoon':representation;
-    baseRep=protein.addRepresentation(name,{sele:'protein',colorScheme:colorScheme(),quality:name==='cartoon'?detail.cartoonQuality:detail.atomQuality,subdiv:detail.subdiv,radialSegments:detail.radialSegments,sphereDetail:detail.sphereDetail,disableImpostor:false,opacity:representation==='surface'?.72:1,radiusScale:name==='cartoon'?.86:1,aspectRatio:1.5,scale:1.0,smoothSheet:true,wireframe:false,multipleBond:'symmetric'});
+    baseRep=protein.addRepresentation(name,{sele:'protein',colorScheme:colorScheme(),quality:name==='cartoon'?detail.cartoonQuality:detail.atomQuality,subdiv:detail.subdiv,radialSegments:detail.radialSegments,sphereDetail:detail.sphereDetail,disableImpostor:false,opacity:representation==='surface'?.72:1,radiusScale:name==='cartoon'?(colorMode==='cinema'?1.05:.86):1,aspectRatio:colorMode==='cinema'?2.0:1.5,scale:1.0,smoothSheet:true,wireframe:false,multipleBond:'symmetric'});
     if(representation==='surface'||surfaceOpacity>0){
       surfaceRep=protein.addRepresentation('surface',{sele:'protein',colorScheme:colorScheme(),surfaceType:'sas',probeRadius:1.4,smooth:detail.surfaceSmooth,scaleFactor:detail.surfaceScale,useWorker:false,disablePicking:true,opacity:surfaceOpacity>0?surfaceOpacity:.40,opaqueBack:false,side:'double',quality:detail.nglQuality});
     }
     if(selectedKey)highlight(selectedKey,false);
   }
+  function ligandStyle(lig,i){const v=lig.displayColor||(colorMode==='cinema'?(/FAD/i.test(lig.name)?'#29c889':/NAD|DQN/i.test(lig.name)?'#f9bf54':i%2?'#24b8f7':'#ff8f32'):null);return v?{colorScheme:'uniform',colorValue:col(v)}:{colorScheme:'element'}}
   function setColorMode(mode){
-    colorMode=String(mode||'chain').toLowerCase();
-    baseRep?.setParameters({colorScheme:colorScheme()});
-    surfaceRep?.setParameters({colorScheme:colorScheme()});
+    const old=colorMode;colorMode=String(mode||'chain').toLowerCase();
+    if((old==='cinema')!==(colorMode==='cinema'))newStyles();
+    else{baseRep?.setParameters({colorScheme:colorScheme()});surfaceRep?.setParameters({colorScheme:colorScheme()});}
+    ligandComponents.forEach(({component,lig},i)=>component.eachRepresentation(r=>r.setParameters(ligandStyle(lig,i))));
     stage.viewer.requestRender();
   }
   function highlight(key,fly=true){
@@ -250,8 +253,21 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
     stage.viewerControls.distance(distance);
     return true;
   }
+  function facePocket(center,proteinCenter,radius=12){
+    if(!finite3(center)||!finite3(proteinCenter))return false;
+    focus(center,radius);
+    let orientation=getCamera();if(!orientation)return false;
+    const unit=v=>{let n=Math.hypot(...v);return n>1e-8?v.map(x=>x/n):[0,0,1]},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+    const z=unit(center.map((x,i)=>x-proteinCenter[i])), y0=Math.abs(z[1])>.95?[1,0,0]:[0,1,0],x=unit(cross(y0,z)),y=unit(cross(z,x));
+    // NGL orientation is camera-scale rotation with translation; preserve center and distance.
+    const scale=Math.hypot(orientation[0],orientation[1],orientation[2])||1;
+    const next=[x[0]*scale,y[0]*scale,z[0]*scale,0,x[1]*scale,y[1]*scale,z[1]*scale,0,x[2]*scale,y[2]*scale,z[2]*scale,0,...orientation.slice(12,16)];
+    if(setCamera(next)){focus(center,radius);return true}return false;
+  }
   function getCamera(){
     if(disposed)return null;
+    // NGL changes quaternion before updating its matrix on the next draw.
+    stage.viewer.rotationGroup?.updateMatrix?.();
     return Array.from(stage.viewerControls.getOrientation().elements);
   }
   function setCamera(state){
@@ -362,7 +378,7 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
       if(!lig?.atoms?.length)continue;
       const c=await stage.loadFile(new Blob([encodeLigandPdb(lig)],{type:'text/plain'}),{ext:'pdb',defaultRepresentation:false,inferBonds:lig.bonds?.length?'none':'all',firstModelOnly:true});
       if(disposed){removeComp(c);return}
-      c.addRepresentation('ball+stick',{colorScheme:'element',radiusScale:1.5,aspectRatio:1.8,quality:detail.atomQuality,sphereDetail:detail.sphereDetail,radialSegments:detail.radialSegments,disableImpostor:false,multipleBond:'symmetric',opacity:1.0});
+      c.addRepresentation('ball+stick',{...ligandStyle(lig,ligandComponents.length),radiusScale:lig.displayRadius||1.5,aspectRatio:1.8,quality:detail.atomQuality,sphereDetail:detail.sphereDetail,radialSegments:detail.radialSegments,disableImpostor:false,multipleBond:lig.displayColor||lig.atoms.some(a=>a.length<5)?'off':'symmetric',opacity:1.0});
       ligandComponents.push({component:c,lig});
     }
     lSig=signatures;
@@ -499,7 +515,7 @@ export async function createStructureViewport(container,{onPick,onStatus,onCamer
     setSurface,setOverlay,
     selectResidue(key,options={}){return highlight(key,options===false?false:options.focus!==false)},
     setFocusResidue(key){return highlight(key,true)},
-    focus,reset,setClip,getCamera,setCamera,
+    focus,facePocket,reset,setClip,getCamera,setCamera,
     subscribeCamera(fn){cameraListeners.add(fn);return ()=>cameraListeners.delete(fn)},
     resize,
     dispose(){disposed=true;requestToken++;clearTimeout(refreshTimer);clearTimeout(samplingTimer);nativeCanvas?.removeEventListener('webglcontextlost',lost);ro?.disconnect();cameraListeners.clear();NGL.ColormakerRegistry.removeScheme(schemeId);stage.dispose();delete container.dataset.renderer}
