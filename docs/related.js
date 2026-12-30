@@ -17,8 +17,8 @@
     "The quinones NQO1 reduces, drawn and tabulated."
   ],
   [
-    "https://inquilinekea.github.io/da-detox-qc/",
-    "Quinone Catchers",
+    "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/",
+    "Dopamine Quinone Detoxification Atlas",
     "What can intercept those quinones when NQO1 is not doing it."
   ],
   [
