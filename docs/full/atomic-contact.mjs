@@ -1,6 +1,6 @@
 import {createStructureViewport} from './workbench-renderer.mjs';
 import {createSoftwareViewport} from './workbench-software.mjs';
-import {nativeScene,staticScene,frameContacts,targetOf,contactStats,fixedPairTrace,center,distance,dashLine,key} from './atomic-contact-core.mjs';
+import {nativeScene,staticScene,frameContacts,nearestContacts,targetOf,contactStats,fixedPairTrace,center,distance,dashLine,key} from './atomic-contact-core.mjs';
 const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),fmt=(x,n=2)=>Number.isFinite(x)?x.toFixed(n):'—';
 const get=async(path,bin=false)=>{const r=await fetch('data/'+path);if(!r.ok)throw Error('Missing '+path+' ('+r.status+')');return bin?r.arrayBuffer():r.json()};
 let manifest,ccd,leads,base,reference,view,software=false,mode='md',repCache=null,scenes=[],series,site='C',region=true,frame=0,selected=null,colors={},currentScene,playing=false,loading=false,recording=false,spinning=false,timer=null,generation=0,renderGeneration=0,renderQueue=Promise.resolve(),nativeMeta=null,activeLead=null;
@@ -61,12 +61,58 @@ function ensureChoice(){if(!selected){const r=series.rows[frame][0];if(r)lock(r.
 function overlays(){
  const s=scenes[frame],cut=+$('cutoff').value,{ligand}=targetNow(),out=[];
  if(!$('lines').checked)return out;
- const rows=currentRows().filter(r=>r.d<=cut&&r.key!==selected?.key).slice(0,5);
- for(const r of rows){let a=s.atoms[r.pi],b=ligand.atoms[r.li];out.push(...dashLine(a,b,r.polar?'#80e5dc':'#9aa6a0',r.key+' '+fmt(r.d)+' Å',.035))}
+ const rows=visibleRows().filter(r=>r.key!==selected?.key).slice(0,12);
+ for(const r of rows){let a=s.atoms[r.pi],b=ligand.atoms[r.li];out.push(...dashLine(a,b,catColors[category(s,r)],r.key+' '+fmt(r.d)+' Å',.035))}
  if(selected){let a=s.atoms[selected.pi],b=ligand.atoms[selected.li],d=distance(a,b);out.push(...dashLine(a,b,'#ffe281',selected.key+' '+fmt(d)+' Å',.065));const p=[0,1,2].map(i=>(a[i]+b[i])/2);out.push({kind:'text',position:p, label:fmt(d)+' Å',size:.6,color:'#ffe281'});}
  return out;
 }
-function updatePocket(){if(!series||!view)return;const keys=currentRows().map(r=>r.key);view.setPocketResidues?.(keys,$('sideStyle').value)}
+function updatePocket(){if(!series||!view)return;const keys=[...new Set([...visibleRows().map(r=>r.key),...(selected?[selected.key]:[])])];view.setPocketResidues?.(keys,$('sideStyle').value)}
+
+// Live inspector derived from the same current coordinate arrays, never predicted labels.
+let comparisonCache=null;
+function category(s,r){
+ const target=targetOf(s,site,region).ligand;
+ const a=String(s.atoms[r.pi][3]).toUpperCase(),b=String(target.atoms[r.li][3]).toUpperCase();
+ return closestOverlap(s,r)>.6?'overlap':r.polar?'polar':a==='C'&&b==='C'?'nonpolar':'other';
+}
+const catColors={overlap:'#ef8b81',polar:'#7ce0e5',nonpolar:'#b5d977',other:'#a4aebe'};
+const catTitles={overlap:'Possible steric overlap',polar:'Polar heavy-atom proximity',nonpolar:'Carbon–carbon proximity',other:'Other heavy-atom proximity'};
+function visibleRows(){
+ const s=scenes[frame],chain=$('chainFilter').value,cl=$('classFilter').value,cut=+$('cutoff').value;
+ return series.rows[frame].filter(r=>r.d<=cut&&(chain==='all'||r.key.startsWith(chain+':'))&&(cl==='all'||category(s,r)===cl));
+}
+function renderInspector(){
+ const s=scenes[frame],t=targetNow().ligand,cut=+$('cutoff').value,near=series.rows[frame].filter(r=>r.d<=cut),rows=visibleRows();
+ $('chainFootprint').innerHTML=['A','B'].map((ch,i)=>'<button data-ch="'+ch+'" aria-pressed="'+($('chainFilter').value===ch)+'"><i style="background:'+['#e3d650','#73d35b'][i]+'"></i><strong>Chain '+ch+'</strong><b>'+near.filter(r=>r.key.startsWith(ch+':')).length+'</b><small>residues ≤ '+fmt(cut,2)+' Å</small></button>').join('');
+ $('chainFootprint').querySelectorAll('button').forEach(b=>b.onclick=()=>{$('chainFilter').value=$('chainFilter').value===b.dataset.ch?'all':b.dataset.ch;draw()});
+ const rs=rows.slice(0,12),cx=170,cy=172,rad=115;
+ let html='<circle cx="170" cy="172" r="67" fill="#142e3c" stroke="#76bcbb" stroke-dasharray="3 4"/><circle cx="170" cy="172" r="39" fill="#203d4b" stroke="#7ac9c3"/><text x="170" y="167" text-anchor="middle" font-size="12" fill="#fff">'+esc(t.name)+'</text><text x="170" y="184" text-anchor="middle" font-size="10" fill="#c6dde0">target</text>';
+ rs.forEach((r,i)=>{const theta=2*Math.PI*i/rs.length-Math.PI/2,x=cx+rad*Math.cos(theta),y=cy+rad*Math.sin(theta),cat=category(s,r),color=catColors[cat],sel=r.key===selected?.key;
+ const xp=cx+70*Math.cos(theta),yp=cy+70*Math.sin(theta);
+ html+='<g tabindex="0" role="button" aria-label="'+esc(r.key+' '+r.res+' '+fmt(r.d)+' Å')+'" data-r="'+esc(r.key)+'"><title>'+esc(fmtPair(s,r)+' · '+catTitles[cat])+'</title><line x1="'+xp+'" y1="'+yp+'" x2="'+x+'" y2="'+y+'" stroke="'+(sel?'#ffe281':color)+'" stroke-width="'+(sel?3:1.4)+'" stroke-dasharray="4 3"/><rect x="'+(x-31)+'" y="'+(y-15)+'" width="62" height="30" rx="8" fill="#14232d" stroke="'+(sel?'#ffe281':color)+'" stroke-width="'+(sel?2.8:1.3)+'"/><text text-anchor="middle" x="'+x+'" y="'+(y-2)+'" font-size="10" fill="#f2f8f9">'+esc(r.key+' '+r.res)+'</text><text text-anchor="middle" x="'+x+'" y="'+(y+10)+'" font-size="9" fill="'+color+'">'+fmt(r.d)+' Å</text></g>';
+ });
+ html+='<text x="170" y="325" text-anchor="middle" font-size="10" fill="#a9c0ca">'+rs.length+' displayed · '+rows.length+' matching residues</text>';
+ if(!rs.length)html+='<text x="170" y="270" text-anchor="middle" fill="#cbe3ea" font-size="12">No contacts match these filters.</text>';
+ $('radial').innerHTML=html;
+ const choose=k=>{stop();lock(k);draw()};
+ $('radial').querySelectorAll('[data-r]').forEach(g=>{g.onclick=()=>choose(g.dataset.r);g.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();choose(g.dataset.r)}}});
+ const r=series.by[frame].get(selected?.key);
+ if(r){const a=s.atoms[selected.pi],b=t.atoms[selected.li],d=distance(a,b),c=category(s,r);
+ $('focusDetail').innerHTML='<div class="ac-focuscard"><div class="ac-kicker">LOCKED ATOM PAIR</div><strong>'+esc(selected.key+' '+a[6])+'</strong><p>'+esc(a[7]+' ↔ '+name(b,selected.li))+' · <b>'+fmt(d)+' Å</b></p><small>Nearest pair now: '+esc(catTitles[c])+' ('+fmt(r.d)+' Å). Locked distance can differ as the frame changes.</small></div>';}
+ renderComparison();
+}
+function renderComparison(){
+ $('poseCompare').hidden=mode!=='pose';
+ if(mode!=='pose')return;
+ const other=leads.find(l=>l.key===$('compareLead').value);if(!other)return;
+ if(!comparisonCache||comparisonCache.key!==other.key){const rs=nearestContacts(staticScene(base,reference,other),'lead');comparisonCache={key:other.key,rows:new Map(rs.map(r=>[r.key,r]))}}
+ const cut=+$('cutoff').value,rs=series.rows[frame].map(a=>({a,b:comparisonCache.rows.get(a.key)})).filter(x=>x.b&&(x.a.d<=cut||x.b.d<=cut));
+ const both=rs.filter(x=>x.a.d<=cut&&x.b.d<=cut).length;
+ $('compareSummary').innerHTML=[[both,'Shared contact residues'],[rs.filter(x=>x.a.d<=cut&&x.b.d>cut).length,'Current only'],[rs.filter(x=>x.a.d>cut&&x.b.d<=cut).length,'Comparison only'],[rs.length?fmt(both/rs.length*100,1)+'%':'—','Contact set Jaccard overlap']].map(([n,t])=>'<article><b>'+n+'</b><span>'+t+'</span></article>').join('');
+ $('compareRows').innerHTML=rs.sort((x,y)=>Math.abs(y.b.d-y.a.d)-Math.abs(x.b.d-x.a.d)).map(({a,b})=>'<tr><td><button data-r="'+esc(a.key)+'">'+esc(a.key+' '+a.res)+'</button></td><td>'+fmt(a.d)+'</td><td>'+fmt(b.d)+'</td><td>'+fmt(b.d-a.d)+'</td><td>'+(a.d<=cut?(b.d<=cut?'Both':'Current only'):'Comparison only')+'</td></tr>').join('');
+ $('compareRows').querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{stop();lock(b.dataset.r);draw();$('studio').scrollIntoView({behavior:'smooth'})});
+}
+
 function metricCards(){
  const cut=+$('cutoff').value,s=scenes[frame],rows=series.rows[frame],near=rows.filter(r=>r.d<=cut),both=near.filter(r=>r.polar),target=targetNow().ligand,vals=mode==='md'?[[s.time_ps+' ps','Actual saved timestamp'],[target.atoms.length+' atoms','FAD heavy atoms with named connectivity'],[near.length,'Residues ≤ '+fmt(cut,2)+' Å now'],[both.length,'Nearest pairs both N/O/S (not H-bonds)']]:[[activeLead.pose.site||'—','Archived docking region'],[target.atoms.length+' atoms','Mapped heavy atoms'],[near.length,'Residues ≤ '+fmt(cut,2)+' Å'],[fmt(Math.min(...s.ligands.filter(l=>l.site!=='lead').flatMap(l=>l.atoms.flatMap(a=>target.atoms.map(b=>distance(a,b))))))+' Å','Closest native flavin distance']];
  $('metrics').innerHTML=vals.map(([v,t])=>'<article><b>'+esc(v)+'</b><span>'+esc(t)+'</span></article>').join('');
@@ -85,7 +131,7 @@ function draw(focus=false){
    if(token!==renderGeneration)return;
    view.setColorMode('custom');view.setRepresentation('cartoon');view.setSurface?.($('surface').checked?.13:false);view.setClip?.(+$('clip').value);updatePocket();
    if(focus)focusRegion(false);
-   metricCards();renderTable();renderTrace();markHeat();inform(software?'Software coordinate projection · WebGL unavailable; real coordinates and contact distances preserved.':'NGL WebGL · '+(mode==='md'?'actual archived heavy-atom checkpoint · no interpolation':'static archived docking pose · no ligand trajectory'));
+   metricCards();renderInspector();renderTable();renderTrace();markHeat();inform(software?'Software coordinate projection · WebGL unavailable; real coordinates and contact distances preserved.':'NGL WebGL · '+(mode==='md'?'actual archived heavy-atom checkpoint · no interpolation':'static archived docking pose · no ligand trajectory'));
   }catch(e){fail(e);if(!software){await init(true);await view.loadScene(scene);focusRegion(false)}}
  });
  return renderQueue;
@@ -106,7 +152,7 @@ function focusRegion(full){
  if(view.facePocket)view.facePocket(c,pocketCamera(s,atoms,c),rad);else view.focus(c,rad);
 }
 function renderTable(){
- const s=scenes[frame],rows=currentRows(),cut=+$('cutoff').value;
+ const s=scenes[frame],rows=currentRows().filter(r=>r.key===selected?.key||($('chainFilter').value==='all'||r.key.startsWith($('chainFilter').value+':'))&&($('classFilter').value==='all'||category(s,r)===$('classFilter').value)),cut=+$('cutoff').value;
  $('contacts').innerHTML=rows.map(r=>{let st=r.stat,p=st.inside/st.n,match=r.key===selected?.key;return '<tr class="'+(match?'sel':'')+'"><td><button data-key="'+esc(r.key)+'">'+esc(r.key+' '+r.res)+'</button></td><td>'+esc(fmtPair(s,r))+(r.polar?'<small>polar heavy-atom pair</small>':'')+'</td><td>'+fmt(r.d)+(r.d<=cut?'':'<small>outside</small>')+(closestOverlap(s,r)>.6?'<small class="ac-overlap">overlap flag</small>':'')+'</td><td>'+fmt(st.min,1)+'–'+fmt(st.max,1)+'</td><td>'+(mode==='md'?st.inside+'/'+st.n+'<span class="ac-occ"><i style="width:'+Math.round(100*p)+'%"></i></span>':(r.d<=cut?'within':'outside'))+'</td></tr>'}).join('')||'<tr><td colspan="5">No residues within threshold.</td></tr>';
  $('contacts').querySelectorAll('button[data-key]').forEach(b=>b.onclick=()=>{stop();lock(b.dataset.key);draw()});
 }
@@ -158,9 +204,9 @@ try{
  [manifest,ccd,leads,base,reference]=await Promise.all([get('full-replicas/index.json'),get('atomic-fad-connectivity.json'),get('leads.json'),get('aa-archive.json'),get('structure-archive.json')]);leads=leads.filter(l=>l.pose?.atoms?.length&&l.pose?.bonds?.length);
  $('rep').innerHTML=manifest.replicas.map(r=>'<option value="'+esc(r.key)+'">'+esc(label(r.archive))+'</option>').join('');$('rep').value='oxidized_P187S_5EA2_holo_12217';
  $('lead').innerHTML=leads.map(l=>'<option value="'+esc(l.key)+'">'+esc(l.id+' · '+(l.pose.site||'unassigned'))+'</option>').join('');$('lead').value=leads.find(l=>l.id==='RA608')?.key||leads[0].key;
- const query=new URLSearchParams(location.search);if(query.get('mode')==='pose')mode='pose';if(manifest.replicas.some(x=>x.key===query.get('rep')))$('rep').value=query.get('rep');if(leads.some(x=>x.id===query.get('lead')))$('lead').value=leads.find(x=>x.id===query.get('lead')).key;
- if(['C','D'].includes(query.get('site')))$('site').value=query.get('site');if(['ring','whole'].includes(query.get('region')))$('region').value=query.get('region');await init();await load();if(mode==='md'&&query.has('frame')&&Number.isFinite(+query.get('frame')))await setFrame(+query.get('frame'));if(mode==='md'&&query.has('residue')&&series?.by[frame]?.has(query.get('residue'))){lock(query.get('residue'));await draw();}
- for(const [id,m] of [['mdMode','md'],['poseMode','pose']])$(id).onclick=()=>{if(!recording&&mode!==m){mode=m;load()}};
+ $('compareLead').innerHTML=$('lead').innerHTML;$('compareLead').value=leads.find(l=>l.key!==$('lead').value)?.key||$('lead').value;const query=new URLSearchParams(location.search);if(query.get('mode')==='pose')mode='pose';if(manifest.replicas.some(x=>x.key===query.get('rep')))$('rep').value=query.get('rep');if(leads.some(x=>x.id===query.get('lead')))$('lead').value=leads.find(x=>x.id===query.get('lead')).key;
+ if(['C','D'].includes(query.get('site')))$('site').value=query.get('site');if(['ring','whole'].includes(query.get('region')))$('region').value=query.get('region');await init();await load();if(mode==='md'&&query.has('frame')&&Number.isFinite(+query.get('frame')))await setFrame(+query.get('frame'));if(query.has('residue')&&series?.by[frame]?.has(query.get('residue'))){lock(query.get('residue'));await draw();}
+ $('compareLead').onchange=renderComparison;for(const id of ['chainFilter','classFilter'])$(id).onchange=()=>draw();$('focusResidue').onclick=()=>{if(!selected)return;const s=scenes[frame],a=s.atoms[selected.pi],b=targetNow().ligand.atoms[selected.li];view.focus(center([a,b]),7)};$('sharePose').onclick=async()=>{const q=new URL(location.href);q.search='';q.searchParams.set('mode',mode);if(mode==='md'){q.searchParams.set('rep',$('rep').value);q.searchParams.set('site',site);q.searchParams.set('region',region?'ring':'whole');q.searchParams.set('frame',frame)}else q.searchParams.set('lead',activeLead.id);if(selected)q.searchParams.set('residue',selected.key);try{await navigator.clipboard.writeText(q.href);inform('Selected-view link copied.')}catch{window.prompt('Copy selected-view link',q.href)}};for(const [id,m] of [['mdMode','md'],['poseMode','pose']])$(id).onclick=()=>{if(!recording&&mode!==m){mode=m;load()}};
  for(const k of ['rep','lead','site','region'])$(k).onchange=()=>{if(!recording)load()};
  $('frame').oninput=()=>{if(!recording){stop();setFrame(+$('frame').value)}};
  $('prev').onclick=()=>{if(!recording){stop();setFrame(frame-1)}};$('next').onclick=()=>{if(!recording){stop();setFrame(frame+1)}};$('play').onclick=play;
