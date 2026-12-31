@@ -21,6 +21,10 @@ Or run it locally with Python 3: python3 -m http.server 8771 --directory docs
 node reproducibility/matched-core-audit-test.mjs
 Run docs/ locally and use the included browser test with a dedicated Chromium CDP session on port 9437. Browser-tested structure loading, exact public catalytic distances, P187S residue identification, 390px mobile layout, and the factorial table. A physical gaming-GPU benchmark was not performed.
 
+## Binder campaign inspection station
+
+[Open the detailed campaign station](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/binder-campaign.html). Explore 277 candidate identities, 56 exact archived poses, 65 isolated conformers, nearest atom contacts, FAD clearance, parent/analogue records, and conditional elastic-network results. Separate native control playback exposes 24 recovered protein/FAD checkpoints and their actual nearby solvent shell; these are not ligand-bound simulations. The original public dataset is reused without additional docking, synthesis claims or experimental efficacy assertions.
+
 ## Full public research atlas
 
 [Open the complete explorer](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/), with all 17 recovered protein/FAD trajectory playbacks (680 production frames), time-resolved distances, quality and Ramachandran diagnostics, covariances, structural comparisons, pocket cartography, ligand fingerprints/pharmacophores, toxicology, redox and matched factorial analyses. The older lightweight landing page remains available.
