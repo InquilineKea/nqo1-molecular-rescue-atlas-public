@@ -1,0 +1,915 @@
+{
+  "model": "vitrify-0-20261215",
+  "date": "2026-12-31",
+  "alternate_pockets": [
+    {
+      "id": "RA10_AM03",
+      "model": "1DXO",
+      "eligible": true,
+      "Eint_kcal_mol": -16.66901579929181,
+      "isolated_Hmatched_relative_to_R2_reference_kcal_mol": 9.11276401035155,
+      "round2_archived_pose_strain_kcal_mol": 7.715256032511334,
+      "round2_isolated_pose_reference_eV": -22894.979783,
+      "complex_max_force_eV_A": 2.736174758784424,
+      "complex_rms_force_eV_A": 0.8344016959925921,
+      "interaction_force_ligand_rms_eV_A": 0.15448906552988564,
+      "interaction_force_all_rms_eV_A": 0.11690652364012813,
+      "full_protein_min_A": 3.0258473599873037,
+      "contact_coverage": "8/16",
+      "min_HH_A": 2.136867472506796,
+      "cofactor_distances": [
+        {
+          "label": "FAD A:301",
+          "min_heavy": {
+            "distance_A": 26.210516702544552,
+            "elements": [
+              "O",
+              "N"
+            ],
+            "subset_indices": [
+              7,
+              25
+            ]
+          }
+        },
+        {
+          "label": "DQN A:302",
+          "min_heavy": {
+            "distance_A": 29.634955982302525,
+            "elements": [
+              "O",
+              "C"
+            ],
+            "subset_indices": [
+              7,
+              5
+            ]
+          }
+        },
+        {
+          "label": "FAD B:301",
+          "min_heavy": {
+            "distance_A": 17.83370600080726,
+            "elements": [
+              "C",
+              "O"
+            ],
+            "subset_indices": [
+              9,
+              27
+            ]
+          }
+        },
+        {
+          "label": "DQN B:302",
+          "min_heavy": {
+            "distance_A": 15.875054906290668,
+            "elements": [
+              "C",
+              "C"
+            ],
+            "subset_indices": [
+              9,
+              5
+            ]
+          }
+        }
+      ],
+      "interaction_force_vector_definition": "F_complex - concatenate(F_ligand,F_receptor) at same coordinates in eV/A"
+    },
+    {
+      "id": "CAT_RA_075",
+      "model": "1DXO",
+      "eligible": true,
+      "Eint_kcal_mol": -3.976411111863627,
+      "isolated_Hmatched_relative_to_R2_reference_kcal_mol": 8.325038830187435,
+      "round2_archived_pose_strain_kcal_mol": 6.956666455475726,
+      "round2_isolated_pose_reference_eV": -27095.955099,
+      "complex_max_force_eV_A": 2.7937910798384693,
+      "complex_rms_force_eV_A": 0.8292130787595399,
+      "interaction_force_ligand_rms_eV_A": 0.10111384670059244,
+      "interaction_force_all_rms_eV_A": 0.08709018290434634,
+      "full_protein_min_A": 2.710096773998044,
+      "contact_coverage": "10/22",
+      "min_HH_A": 2.115635120968497,
+      "cofactor_distances": [
+        {
+          "label": "FAD A:301",
+          "min_heavy": {
+            "distance_A": 26.757546076345488,
+            "elements": [
+              "O",
+              "N"
+            ],
+            "subset_indices": [
+              23,
+              25
+            ]
+          }
+        },
+        {
+          "label": "DQN A:302",
+          "min_heavy": {
+            "distance_A": 30.161210450149095,
+            "elements": [
+              "O",
+              "C"
+            ],
+            "subset_indices": [
+              23,
+              5
+            ]
+          }
+        },
+        {
+          "label": "FAD B:301",
+          "min_heavy": {
+            "distance_A": 17.87885236256549,
+            "elements": [
+              "C",
+              "O"
+            ],
+            "subset_indices": [
+              19,
+              27
+            ]
+          }
+        },
+        {
+          "label": "DQN B:302",
+          "min_heavy": {
+            "distance_A": 15.847990688287489,
+            "elements": [
+              "C",
+              "C"
+            ],
+            "subset_indices": [
+              19,
+              5
+            ]
+          }
+        }
+      ],
+      "interaction_force_vector_definition": "F_complex - concatenate(F_ligand,F_receptor) at same coordinates in eV/A"
+    },
+    {
+      "id": "CAT_RA_047",
+      "model": "1DXO",
+      "eligible": true,
+      "Eint_kcal_mol": -10.179361897693656,
+      "isolated_Hmatched_relative_to_R2_reference_kcal_mol": 10.639522764334002,
+      "round2_archived_pose_strain_kcal_mol": 9.406689304902052,
+      "round2_isolated_pose_reference_eV": -37589.685155,
+      "complex_max_force_eV_A": 2.5101055099405682,
+      "complex_rms_force_eV_A": 0.9069473194750757,
+      "interaction_force_ligand_rms_eV_A": 0.10841133653705225,
+      "interaction_force_all_rms_eV_A": 0.09132381028625557,
+      "full_protein_min_A": 3.034579410473624,
+      "contact_coverage": "10/17",
+      "min_HH_A": 2.239033874280481,
+      "cofactor_distances": [
+        {
+          "label": "FAD A:301",
+          "min_heavy": {
+            "distance_A": 26.688884697051243,
+            "elements": [
+              "C",
+              "N"
+            ],
+            "subset_indices": [
+              21,
+              25
+            ]
+          }
+        },
+        {
+          "label": "DQN A:302",
+          "min_heavy": {
+            "distance_A": 30.098383760913737,
+            "elements": [
+              "C",
+              "C"
+            ],
+            "subset_indices": [
+              21,
+              5
+            ]
+          }
+        },
+        {
+          "label": "FAD B:301",
+          "min_heavy": {
+            "distance_A": 18.240250964896838,
+            "elements": [
+              "C",
+              "O"
+            ],
+            "subset_indices": [
+              0,
+              27
+            ]
+          }
+        },
+        {
+          "label": "DQN B:302",
+          "min_heavy": {
+            "distance_A": 16.01403025637746,
+            "elements": [
+              "C",
+              "C"
+            ],
+            "subset_indices": [
+              0,
+              5
+            ]
+          }
+        }
+      ],
+      "interaction_force_vector_definition": "F_complex - concatenate(F_ligand,F_receptor) at same coordinates in eV/A"
+    },
+    {
+      "id": "RA10_AM03",
+      "model": "8RFM",
+      "eligible": true,
+      "Eint_kcal_mol": -18.036397579917836,
+      "isolated_Hmatched_relative_to_R2_reference_kcal_mol": 8.895509310189327,
+      "round2_archived_pose_strain_kcal_mol": 7.715256032511334,
+      "round2_isolated_pose_reference_eV": -22894.979783,
+      "complex_max_force_eV_A": 2.4717180597839232,
+      "complex_rms_force_eV_A": 0.7716395537960468,
+      "interaction_force_ligand_rms_eV_A": 0.15650639578814213,
+      "interaction_force_all_rms_eV_A": 0.11854636799201894,
+      "full_protein_min_A": 3.0677051537794586,
+      "contact_coverage": "10/19",
+      "min_HH_A": 2.143100945908396,
+      "cofactor_distances": [
+        {
+          "label": "FAD A:301",
+          "min_heavy": {
+            "distance_A": 26.229616263673922,
+            "elements": [
+              "O",
+              "O"
+            ],
+            "subset_indices": [
+              7,
+              46
+            ]
+          }
+        },
+        {
+          "label": "NAD A:302",
+          "min_heavy": {
+            "distance_A": 17.18315695980046,
+            "elements": [
+              "C",
+              "N"
+            ],
+            "subset_indices": [
+              9,
+              40
+            ]
+          }
+        },
+        {
+          "label": "FAD B:301",
+          "min_heavy": {
+            "distance_A": 17.500285342273926,
+            "elements": [
+              "C",
+              "O"
+            ],
+            "subset_indices": [
+              9,
+              27
+            ]
+          }
+        }
+      ],
+      "interaction_force_vector_definition": "F_complex - concatenate(F_ligand,F_receptor) at same coordinates in eV/A"
+    },
+    {
+      "id": "CAT_RA_075",
+      "model": "8RFM",
+      "eligible": false,
+      "reason": "full receptor omitted-atom collision: Arg273 CB at 2.419 \u00c5",
+      "full_protein_min_A": 2.4192091060498933,
+      "contact_coverage": "11/25"
+    },
+    {
+      "id": "CAT_RA_047",
+      "model": "8RFM",
+      "eligible": true,
+      "Eint_kcal_mol": -9.836021235092321,
+      "isolated_Hmatched_relative_to_R2_reference_kcal_mol": 10.577790242045852,
+      "round2_archived_pose_strain_kcal_mol": 9.406689304902052,
+      "round2_isolated_pose_reference_eV": -37589.685155,
+      "complex_max_force_eV_A": 2.4687573882368437,
+      "complex_rms_force_eV_A": 0.8443607792646755,
+      "interaction_force_ligand_rms_eV_A": 0.11806386299372047,
+      "interaction_force_all_rms_eV_A": 0.09730193029170423,
+      "full_protein_min_A": 2.9631943629590767,
+      "contact_coverage": "11/21",
+      "min_HH_A": 2.200757474656212,
+      "cofactor_distances": [
+        {
+          "label": "FAD A:301",
+          "min_heavy": {
+            "distance_A": 26.762842130811077,
+            "elements": [
+              "C",
+              "O"
+            ],
+            "subset_indices": [
+              21,
+              46
+            ]
+          }
+        },
+        {
+          "label": "NAD A:302",
+          "min_heavy": {
+            "distance_A": 17.298082389890663,
+            "elements": [
+              "C",
+              "N"
+            ],
+            "subset_indices": [
+              0,
+              40
+            ]
+          }
+        },
+        {
+          "label": "FAD B:301",
+          "min_heavy": {
+            "distance_A": 17.9095129796089,
+            "elements": [
+              "C",
+              "O"
+            ],
+            "subset_indices": [
+              0,
+              27
+            ]
+          }
+        }
+      ],
+      "interaction_force_vector_definition": "F_complex - concatenate(F_ligand,F_receptor) at same coordinates in eV/A"
+    }
+  ],
+  "hydration": [
+    {
+      "id": "CAT_RA_047",
+      "receptor_control": "artificial-terminal-Arg273",
+      "receptor_model": "terminal-zwitterion-sensitivity",
+      "water_geometry": "nonbridging_ligand_hydration",
+      "dry_Eint_kcal_mol": -12.062431077549139,
+      "wet_Eint_kcal_mol": -18.589416679751565,
+      "wet_minus_dry_kcal_mol": -6.526985602202427,
+      "nonadditive_3body_kcal_mol": -0.11608030552275404,
+      "direct_LW_kcal_mol": -6.410905296679673,
+      "direct_RW_kcal_mol": -1.2518770771785348,
+      "insertion_LRW_kcal_mol": -7.778862679380962,
+      "wet_complex_max_force_eV_A": 3.0212527554143827,
+      "water_max_force_eV_A": 0.7769334592273652,
+      "water_net_force_eV_A": 0.1317278368379288,
+      "water_O_to_full_receptor_A": 3.6990817383228314,
+      "water_O_to_ligand_A": 2.85,
+      "water_O_to_Arg139_A": 6.332717500027914,
+      "water_O_full_closest": "A:183:NE2",
+      "water_hypothesis": {
+        "O": [
+          -9.803708965522056,
+          -16.51427906694757,
+          -3.5120625000000003
+        ],
+        "H1": [
+          -9.372227063136894,
+          -17.118396848392408,
+          -2.90783
+        ],
+        "H2": [
+          -9.91174340599067,
+          -15.70767426921457,
+          -3.0081288734709295
+        ],
+        "bridge_type": "nonbridging_ligand_hydration",
+        "ligand_contact_atom_1based": 14,
+        "receptor_contact": "no second H bond asserted",
+        "water_O_to_ligand_A": 2.85,
+        "water_O_to_receptor_A": 3.6990817383228314,
+        "water_H_to_ligand_A": 1.8927999999999996,
+        "score_geometry_only": -0.06786226074842484,
+        "O_closest_full_receptor": {
+          "label": "A:183:NE2",
+          "distance_A": 3.6990817383228314
+        },
+        "O_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 6.332717500027914
+        },
+        "O_closest_ligand": {
+          "label": "14:N",
+          "distance_A": 2.8500000000000005
+        },
+        "O_min_clearance_A": 0.17000000000000037,
+        "H1_closest_full_receptor": {
+          "label": "A:183:NE2",
+          "distance_A": 3.4072468720911564
+        },
+        "H1_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 5.909154692980087
+        },
+        "H1_closest_ligand": {
+          "label": "14:N",
+          "distance_A": 1.8927999999999996
+        },
+        "H1_min_clearance_A": 0.22279999999999966,
+        "H2_closest_full_receptor": {
+          "label": "A:183:NE2",
+          "distance_A": 3.9696146142778255
+        },
+        "H2_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 6.138251781651151
+        },
+        "H2_closest_ligand": {
+          "label": "14:N",
+          "distance_A": 3.2256495713764695
+        },
+        "H2_min_clearance_A": 1.4993082778912419,
+        "FAD_min_distances_A": {
+          "FAD site 1": 23.862315291994012,
+          "FAD site 2": 31.702647222427355
+        }
+      }
+    },
+    {
+      "id": "CAT_RA_075",
+      "receptor_control": "artificial-terminal-Arg273",
+      "receptor_model": "terminal-zwitterion-sensitivity",
+      "water_geometry": "nonbridging_ligand_hydration",
+      "dry_Eint_kcal_mol": -15.977645075853808,
+      "wet_Eint_kcal_mol": -24.436168902846624,
+      "wet_minus_dry_kcal_mol": -8.458523826992817,
+      "nonadditive_3body_kcal_mol": -0.365566192449567,
+      "direct_LW_kcal_mol": -8.09295763454325,
+      "direct_RW_kcal_mol": -3.416104607063103,
+      "insertion_LRW_kcal_mol": -11.87462843405592,
+      "wet_complex_max_force_eV_A": 2.955492942967383,
+      "water_max_force_eV_A": 0.949106843956991,
+      "water_net_force_eV_A": 0.24421604698708885,
+      "water_O_to_full_receptor_A": 3.1268758951802553,
+      "water_O_to_ligand_A": 2.85,
+      "water_O_to_Arg139_A": 8.305281896079062,
+      "water_O_full_closest": "A:184:N",
+      "water_hypothesis": {
+        "O": [
+          -4.569074560864255,
+          -23.103237085946738,
+          -3.4741874999999998
+        ],
+        "H1": [
+          -5.501060045194338,
+          -22.886527984659644,
+          -3.4482633333333332
+        ],
+        "H2": [
+          -4.361491513958997,
+          -23.157496711605635,
+          -4.407031008666317
+        ],
+        "bridge_type": "nonbridging_ligand_hydration",
+        "ligand_contact_atom_1based": 24,
+        "receptor_contact": "no second H bond asserted",
+        "water_O_to_ligand_A": 2.85,
+        "water_O_to_receptor_A": 3.4302065383641827,
+        "water_H_to_ligand_A": 1.8927999999999996,
+        "score_geometry_only": -0.025082065795001184,
+        "O_closest_full_receptor": {
+          "label": "A:184:N",
+          "distance_A": 3.1268758951802553
+        },
+        "O_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.305281896079062
+        },
+        "O_closest_ligand": {
+          "label": "44:H",
+          "distance_A": 2.3657451340782916
+        },
+        "O_min_clearance_A": 0.16999999999999948,
+        "H1_closest_full_receptor": {
+          "label": "A:221:O",
+          "distance_A": 3.134918789682291
+        },
+        "H1_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.199404891632788
+        },
+        "H1_closest_ligand": {
+          "label": "24:O",
+          "distance_A": 1.8927999999999996
+        },
+        "H1_min_clearance_A": 0.16387771260093453,
+        "H2_closest_full_receptor": {
+          "label": "A:184:N",
+          "distance_A": 2.691893357382134
+        },
+        "H2_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.651554749225365
+        },
+        "H2_closest_ligand": {
+          "label": "44:H",
+          "distance_A": 3.1317564465878016
+        },
+        "H2_min_clearance_A": 1.021893357382134,
+        "FAD_min_distances_A": {
+          "FAD site 1": 18.297546470436313,
+          "FAD site 2": 23.87114599871567
+        }
+      }
+    },
+    {
+      "id": "RA10_AM03",
+      "receptor_control": "artificial-terminal-Arg273",
+      "receptor_model": "terminal-zwitterion-sensitivity",
+      "water_geometry": "double-donor geometric bridge",
+      "dry_Eint_kcal_mol": -19.443900789671808,
+      "wet_Eint_kcal_mol": -24.175553351845256,
+      "wet_minus_dry_kcal_mol": -4.731652562173447,
+      "nonadditive_3body_kcal_mol": 1.118998717245971,
+      "direct_LW_kcal_mol": -5.850651279419418,
+      "direct_RW_kcal_mol": -7.86951059009051,
+      "insertion_LRW_kcal_mol": -12.601163152263958,
+      "wet_complex_max_force_eV_A": 3.037985356578599,
+      "water_max_force_eV_A": 0.6539971301664863,
+      "water_net_force_eV_A": 0.10085391475793097,
+      "water_O_to_full_receptor_A": 2.85,
+      "water_O_to_ligand_A": 2.85,
+      "water_O_to_Arg139_A": 9.105681807268942,
+      "water_O_full_closest": "A:221:O",
+      "water_hypothesis": {
+        "O": [
+          -4.402475196593444,
+          -23.540468147880155,
+          -4.667175989765889
+        ],
+        "H1": [
+          -4.802526677842417,
+          -22.883257372155995,
+          -4.097733588268994
+        ],
+        "H2": [
+          -5.129411762100202,
+          -24.10585059847541,
+          -4.9282080841300555
+        ],
+        "ligand_acceptor_atom_1based": 8,
+        "receptor_acceptor": "A:221:O",
+        "water_O_to_ligand_A": 2.85,
+        "water_O_to_receptor_A": 2.85,
+        "water_H_to_acceptors_A": [
+          1.8971228602537618,
+          1.897122860253763
+        ],
+        "donor_H_angles_deg": [
+          173.31952661712916,
+          173.31952661712916
+        ],
+        "acceptor_open_angle_deg": 95.61743548148563,
+        "score_geometry_only": 0.14365129037028762,
+        "O_closest_full_receptor": {
+          "label": "A:221:O",
+          "distance_A": 2.85
+        },
+        "O_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 9.105681807268942
+        },
+        "O_closest_ligand": {
+          "label": "8:O",
+          "distance_A": 2.849999999999999
+        },
+        "O_min_clearance_A": 0.16999999999999904,
+        "H1_closest_full_receptor": {
+          "label": "A:184:N",
+          "distance_A": 3.078753626806881
+        },
+        "H1_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.310369246716313
+        },
+        "H1_closest_ligand": {
+          "label": "8:O",
+          "distance_A": 1.8971228602537618
+        },
+        "H1_min_clearance_A": 0.22712286025376183,
+        "H2_closest_full_receptor": {
+          "label": "A:221:O",
+          "distance_A": 1.897122860253763
+        },
+        "H2_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 9.778599261196735
+        },
+        "H2_closest_ligand": {
+          "label": "26:H",
+          "distance_A": 2.6492026304200014
+        },
+        "H2_min_clearance_A": 0.22712286025376316,
+        "FAD_min_distances_A": {
+          "FAD site 1": 18.901321091253138,
+          "FAD site 2": 23.6220686248503
+        }
+      }
+    },
+    {
+      "id": "CAT_RA_047",
+      "receptor_control": "hydration-strict",
+      "receptor_model": "backbone-contact-control (84 atoms), excludes artificial archive terminus Arg273",
+      "water_geometry": "nonbridging_ligand_hydration",
+      "dry_Eint_kcal_mol": -13.232275827437903,
+      "wet_Eint_kcal_mol": -20.184302821846618,
+      "wet_minus_dry_kcal_mol": -6.9520269944087145,
+      "nonadditive_3body_kcal_mol": -0.5411305649563773,
+      "direct_LW_kcal_mol": -6.410896429452338,
+      "direct_RW_kcal_mol": -1.2456762134843269,
+      "insertion_LRW_kcal_mol": -8.197703207893042,
+      "wet_complex_max_force_eV_A": 3.0184474351445973,
+      "water_max_force_eV_A": 0.7929429799638811,
+      "water_net_force_eV_A": 0.12650608974274713,
+      "water_O_to_full_receptor_A": 3.6990817383228314,
+      "water_O_to_ligand_A": 2.85,
+      "water_O_to_Arg139_A": 6.332717500027914,
+      "water_O_full_closest": "A:183:NE2",
+      "water_hypothesis": {
+        "O": [
+          -9.803708965522056,
+          -16.51427906694757,
+          -3.5120625000000003
+        ],
+        "H1": [
+          -9.372227063136894,
+          -17.118396848392408,
+          -2.90783
+        ],
+        "H2": [
+          -9.91174340599067,
+          -15.70767426921457,
+          -3.0081288734709295
+        ],
+        "bridge_type": "nonbridging_ligand_hydration",
+        "ligand_contact_atom_1based": 14,
+        "receptor_contact": "no second H bond asserted",
+        "water_O_to_ligand_A": 2.85,
+        "water_O_to_receptor_A": 3.6990817383228314,
+        "water_H_to_ligand_A": 1.8927999999999996,
+        "score_geometry_only": -0.06786226074842484,
+        "O_closest_full_receptor": {
+          "label": "A:183:NE2",
+          "distance_A": 3.6990817383228314
+        },
+        "O_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 6.332717500027914
+        },
+        "O_closest_ligand": {
+          "label": "14:N",
+          "distance_A": 2.8500000000000005
+        },
+        "O_min_clearance_A": 0.17000000000000037,
+        "H1_closest_full_receptor": {
+          "label": "A:183:NE2",
+          "distance_A": 3.4072468720911564
+        },
+        "H1_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 5.909154692980087
+        },
+        "H1_closest_ligand": {
+          "label": "14:N",
+          "distance_A": 1.8927999999999996
+        },
+        "H1_min_clearance_A": 0.22279999999999966,
+        "H2_closest_full_receptor": {
+          "label": "A:183:NE2",
+          "distance_A": 3.9696146142778255
+        },
+        "H2_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 6.138251781651151
+        },
+        "H2_closest_ligand": {
+          "label": "14:N",
+          "distance_A": 3.2256495713764695
+        },
+        "H2_min_clearance_A": 1.4993082778912419,
+        "FAD_min_distances_A": {
+          "FAD site 1": 23.862315291994012,
+          "FAD site 2": 31.702647222427355
+        },
+        "strict_min_clearance_A": {
+          "O1": 0.17000000009206495,
+          "H2": 0.22279999757136637,
+          "H3": 1.4993082827688353
+        }
+      }
+    },
+    {
+      "id": "CAT_RA_075",
+      "receptor_control": "hydration-strict",
+      "receptor_model": "backbone-contact-control (84 atoms), excludes artificial archive terminus Arg273",
+      "water_geometry": "nonbridging_ligand_hydration",
+      "dry_Eint_kcal_mol": -12.545618005331638,
+      "wet_Eint_kcal_mol": -20.59976330930911,
+      "wet_minus_dry_kcal_mol": -8.054145303977474,
+      "nonadditive_3body_kcal_mol": 0.03881922715949003,
+      "direct_LW_kcal_mol": -8.092964531136964,
+      "direct_RW_kcal_mol": -3.620534640126714,
+      "insertion_LRW_kcal_mol": -11.674679944104188,
+      "wet_complex_max_force_eV_A": 2.9571599299642215,
+      "water_max_force_eV_A": 0.9379787555318084,
+      "water_net_force_eV_A": 0.24809492337006817,
+      "water_O_to_full_receptor_A": 3.1268758951802553,
+      "water_O_to_ligand_A": 2.85,
+      "water_O_to_Arg139_A": 8.305281896079062,
+      "water_O_full_closest": "A:184:N",
+      "water_hypothesis": {
+        "O": [
+          -4.569074560864255,
+          -23.103237085946738,
+          -3.4741874999999998
+        ],
+        "H1": [
+          -5.501060045194338,
+          -22.886527984659644,
+          -3.4482633333333332
+        ],
+        "H2": [
+          -4.361491513958997,
+          -23.157496711605635,
+          -4.407031008666317
+        ],
+        "bridge_type": "nonbridging_ligand_hydration",
+        "ligand_contact_atom_1based": 24,
+        "receptor_contact": "no second H bond asserted",
+        "water_O_to_ligand_A": 2.85,
+        "water_O_to_receptor_A": 3.4302065383641827,
+        "water_H_to_ligand_A": 1.8927999999999996,
+        "score_geometry_only": -0.025082065795001184,
+        "O_closest_full_receptor": {
+          "label": "A:184:N",
+          "distance_A": 3.1268758951802553
+        },
+        "O_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.305281896079062
+        },
+        "O_closest_ligand": {
+          "label": "44:H",
+          "distance_A": 2.3657451340782916
+        },
+        "O_min_clearance_A": 0.16999999999999948,
+        "H1_closest_full_receptor": {
+          "label": "A:221:O",
+          "distance_A": 3.134918789682291
+        },
+        "H1_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.199404891632788
+        },
+        "H1_closest_ligand": {
+          "label": "24:O",
+          "distance_A": 1.8927999999999996
+        },
+        "H1_min_clearance_A": 0.16387771260093453,
+        "H2_closest_full_receptor": {
+          "label": "A:184:N",
+          "distance_A": 2.691893357382134
+        },
+        "H2_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.651554749225365
+        },
+        "H2_closest_ligand": {
+          "label": "44:H",
+          "distance_A": 3.1317564465878016
+        },
+        "H2_min_clearance_A": 1.021893357382134,
+        "FAD_min_distances_A": {
+          "FAD site 1": 18.297546470436313,
+          "FAD site 2": 23.87114599871567
+        },
+        "strict_min_clearance_A": {
+          "O1": 0.17000000175914343,
+          "H2": 0.1638777067647912,
+          "H3": 1.0218933529663694
+        }
+      }
+    },
+    {
+      "id": "RA10_AM03",
+      "receptor_control": "hydration-strict",
+      "receptor_model": "backbone-contact-control (84 atoms), excludes artificial archive terminus Arg273",
+      "water_geometry": "double-donor geometric bridge",
+      "dry_Eint_kcal_mol": -20.34552926891228,
+      "wet_Eint_kcal_mol": -25.36089399958288,
+      "wet_minus_dry_kcal_mol": -5.015364730670602,
+      "nonadditive_3body_kcal_mol": 0.8352801448108849,
+      "direct_LW_kcal_mol": -5.850644875481487,
+      "direct_RW_kcal_mol": -8.33388261734723,
+      "insertion_LRW_kcal_mol": -13.349247348017832,
+      "wet_complex_max_force_eV_A": 3.0405241632052524,
+      "water_max_force_eV_A": 0.6535591065565531,
+      "water_net_force_eV_A": 0.09867175655171032,
+      "water_O_to_full_receptor_A": 2.85,
+      "water_O_to_ligand_A": 2.85,
+      "water_O_to_Arg139_A": 9.105681807268942,
+      "water_O_full_closest": "A:221:O",
+      "water_hypothesis": {
+        "O": [
+          -4.402475196593444,
+          -23.540468147880155,
+          -4.667175989765889
+        ],
+        "H1": [
+          -4.802526677842417,
+          -22.883257372155995,
+          -4.097733588268994
+        ],
+        "H2": [
+          -5.129411762100202,
+          -24.10585059847541,
+          -4.9282080841300555
+        ],
+        "ligand_acceptor_atom_1based": 8,
+        "receptor_acceptor": "A:221:O",
+        "water_O_to_ligand_A": 2.85,
+        "water_O_to_receptor_A": 2.85,
+        "water_H_to_acceptors_A": [
+          1.8971228602537618,
+          1.897122860253763
+        ],
+        "donor_H_angles_deg": [
+          173.31952661712916,
+          173.31952661712916
+        ],
+        "acceptor_open_angle_deg": 95.61743548148563,
+        "score_geometry_only": 0.14365129037028762,
+        "O_closest_full_receptor": {
+          "label": "A:221:O",
+          "distance_A": 2.85
+        },
+        "O_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 9.105681807268942
+        },
+        "O_closest_ligand": {
+          "label": "8:O",
+          "distance_A": 2.849999999999999
+        },
+        "O_min_clearance_A": 0.16999999999999904,
+        "H1_closest_full_receptor": {
+          "label": "A:184:N",
+          "distance_A": 3.078753626806881
+        },
+        "H1_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 8.310369246716313
+        },
+        "H1_closest_ligand": {
+          "label": "8:O",
+          "distance_A": 1.8971228602537618
+        },
+        "H1_min_clearance_A": 0.22712286025376183,
+        "H2_closest_full_receptor": {
+          "label": "A:221:O",
+          "distance_A": 1.897122860253763
+        },
+        "H2_closest_Arg139": {
+          "label": "A:139:O",
+          "distance_A": 9.778599261196735
+        },
+        "H2_closest_ligand": {
+          "label": "26:H",
+          "distance_A": 2.6492026304200014
+        },
+        "H2_min_clearance_A": 0.22712286025376316,
+        "FAD_min_distances_A": {
+          "FAD site 1": 18.901321091253138,
+          "FAD site 2": 23.6220686248503
+        },
+        "strict_min_clearance_A": {
+          "O1": 0.16999999604420113,
+          "H2": 0.22712285876941274,
+          "H3": 0.2271228620529413
+        }
+      }
+    }
+  ],
+  "round2_reference": "../vitrify-round2/summary.json"
+}

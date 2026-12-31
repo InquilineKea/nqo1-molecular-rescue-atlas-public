@@ -1,0 +1,31 @@
+{
+  "title": "Round3 NQO1 alternate receptor snapshots and hydration matched energy cycles",
+  "files": {
+    "alternate-pockets.csv": {
+      "sha256": "3a43e7b03fd7981a93eaac11b69d32ac0d5e8236d3fb9686e682886158d20488",
+      "bytes": 970
+    },
+    "alternate-pockets.json": {
+      "sha256": "560acbeb394bc008d5bf77f65a67d00cfde2877ca35ceeade6cd3ccc8de6f348",
+      "bytes": 744979
+    },
+    "hydration-cycles.csv": {
+      "sha256": "3d5fe21f6505329b1ed3e12613cbcce48efad9a7bb3eb73b46da92333a71d1c1",
+      "bytes": 1621
+    },
+    "hydration-cycles.json": {
+      "sha256": "46dcd123806a1f88fa818ef65409c08b7eb193a6c30d011109bf361956691c5c",
+      "bytes": 591194
+    },
+    "summary.json": {
+      "sha256": "14b42121943798a516ca931dd6066b1696792883984b5aee43308f2f885e9c93",
+      "bytes": 28380
+    }
+  },
+  "entries": {
+    "alternate_receptor_states": 6,
+    "eligible_alternate_receptor_states": 5,
+    "water_cycles": 6
+  },
+  "privacy_note": "Provider job identifiers/session details and local file paths omitted; exact scientific energy/force arrays, all tested XYZ, model and calculation metadata retained."
+}
