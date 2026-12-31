@@ -1,0 +1,704 @@
+{
+  "date": "2026-12-31",
+  "model": "vitrify-0-20261215",
+  "reference_dft": "ωB97M-V/def2-TZVPD",
+  "strain": [
+    {
+      "id": "CAT_RA_075",
+      "family": "RA",
+      "formula": "C21H20N2O",
+      "atoms": 44,
+      "strain": 6.956666455475726,
+      "dft": 6.522121802041002,
+      "reference": "sampled search minimum",
+      "panel": "pilot",
+      "Hfixed_converged": true
+    },
+    {
+      "id": "DE05",
+      "family": "DE",
+      "formula": "C10H11ClFNO2",
+      "atoms": 26,
+      "strain": 7.529190127161024,
+      "dft": 6.801390669399516,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.00578898761575776,
+      "relaxed_pose_excess": 0.06650762015653622,
+      "search_completed": "after the starts: every low conformer was found many times among them, so no generations were needed"
+    },
+    {
+      "id": "RA10_AM03",
+      "family": "RA",
+      "formula": "C15H18N2O2",
+      "atoms": 37,
+      "strain": 7.715256032511334,
+      "dft": 6.7348091782491,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.007593101848855416,
+      "relaxed_pose_excess": 0.7366202415193466,
+      "search_completed": "converged after 3 generations: the last three found nothing new within 3 kcal/mol of the best"
+    },
+    {
+      "id": "DE22",
+      "family": "DE",
+      "formula": "C15H11ClFN3O3",
+      "atoms": 34,
+      "strain": 8.26728985855318,
+      "dft": 7.445946369615556,
+      "reference": "free_pose",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.009680773601879689,
+      "relaxed_pose_excess": 0.0,
+      "search_completed": "after the starts: every low conformer was found many times among them, so no generations were needed"
+    },
+    {
+      "id": "RA608",
+      "family": "RA",
+      "formula": "C12H16N2O2",
+      "atoms": 32,
+      "strain": 9.017628765871372,
+      "dft": 8.045366006311037,
+      "reference": "sampled search minimum",
+      "panel": "pilot",
+      "Hfixed_converged": true
+    },
+    {
+      "id": "CAT_RA_047",
+      "family": "RA",
+      "formula": "C18H12BrN5",
+      "atoms": 36,
+      "strain": 9.406689304902052,
+      "dft": 7.077938452345998,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.006981285820624046,
+      "relaxed_pose_excess": 0.10622167939936461,
+      "search_completed": "after the starts: every low conformer was found many times among them, so no generations were needed"
+    },
+    {
+      "id": "Glue_08",
+      "family": "Glue",
+      "formula": "C18H17FN4O",
+      "atoms": 41,
+      "strain": 11.891273194998654,
+      "dft": 10.878908504944269,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.005073599553892056,
+      "relaxed_pose_excess": 3.8158768041404745,
+      "search_completed": "converged after 3 generations: the last three found nothing new within 3 kcal/mol of the best"
+    },
+    {
+      "id": "RA10_B44",
+      "family": "RA",
+      "formula": "C20H21N3O2",
+      "atoms": 46,
+      "strain": 12.643586294463576,
+      "dft": 11.036696196013425,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.009017981778571873,
+      "relaxed_pose_excess": 2.4619571816846073,
+      "search_completed": "converged after 4 generations: the last three found nothing new within 3 kcal/mol of the best"
+    },
+    {
+      "id": "CAT_RA_070",
+      "family": "RA",
+      "formula": "C19H24N6",
+      "atoms": 49,
+      "strain": 13.623271687117056,
+      "dft": 12.211239046413281,
+      "reference": "sampled search minimum",
+      "panel": "pilot",
+      "Hfixed_converged": true
+    },
+    {
+      "id": "RA10_B20",
+      "family": "RA",
+      "formula": "C18H21N3O3",
+      "atoms": 45,
+      "strain": 13.75670913205522,
+      "dft": 12.870556096410956,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.00791101319350662,
+      "relaxed_pose_excess": 2.8817943489328637,
+      "search_completed": "converged after 4 generations: the last three found nothing new within 3 kcal/mol of the best"
+    },
+    {
+      "id": "CAT_DE_014",
+      "family": "DE",
+      "formula": "C21H21N5OS",
+      "atoms": 49,
+      "strain": 14.850308829149219,
+      "dft": 13.472104851316553,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.006941630891228001,
+      "relaxed_pose_excess": 0.11379059289319657,
+      "search_completed": "converged after 5 generations: the last three found nothing new within 3 kcal/mol of the best"
+    },
+    {
+      "id": "CAT_RA_045",
+      "family": "RA",
+      "formula": "C20H18N4O2",
+      "atoms": 44,
+      "strain": 17.844563862950086,
+      "dft": 15.591886874091255,
+      "reference": "sampled search minimum",
+      "panel": "pilot",
+      "Hfixed_converged": true
+    },
+    {
+      "id": "CAT_DE_010",
+      "family": "DE",
+      "formula": "C21H22N4O3",
+      "atoms": 50,
+      "strain": 23.593712576015264,
+      "dft": 21.11654279843394,
+      "reference": "search_lowest",
+      "panel": "extension",
+      "Hfixed_converged": true,
+      "Hfixed_force_ev_a": 0.0025415640532623312,
+      "relaxed_pose_excess": 1.132156119094871,
+      "search_completed": "converged after 4 generations: the last three found nothing new within 3 kcal/mol of the best"
+    }
+  ],
+  "ra": [
+    {
+      "id": "CAT_RA_070",
+      "cluster": "backbone-contact-control",
+      "eligible": true,
+      "fixed": -12.136611858134334,
+      "Hrelax": -12.238934602265026,
+      "converged": true
+    },
+    {
+      "id": "CAT_RA_045",
+      "cluster": "backbone-contact-control",
+      "eligible": true,
+      "fixed": -12.348299112373146,
+      "Hrelax": -11.84359988327591,
+      "converged": true
+    },
+    {
+      "id": "RA608",
+      "cluster": "backbone-contact-control",
+      "eligible": true,
+      "fixed": -10.187570868826018,
+      "Hrelax": -10.312081888173433,
+      "converged": true
+    },
+    {
+      "id": "CAT_RA_075",
+      "cluster": "backbone-contact-control",
+      "eligible": true,
+      "fixed": -12.624916151484221,
+      "Hrelax": -13.721241370211015,
+      "converged": true
+    },
+    {
+      "id": "CAT_RA_070",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": true,
+      "fixed": -11.783189444566416,
+      "Hrelax": -12.172730821065983,
+      "converged": true
+    },
+    {
+      "id": "CAT_RA_045",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": true,
+      "fixed": -23.354348147566284,
+      "Hrelax": -24.187761514193433,
+      "converged": true
+    },
+    {
+      "id": "RA608",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": true,
+      "fixed": -9.586037257419635,
+      "Hrelax": -9.936628528926006,
+      "converged": true
+    },
+    {
+      "id": "CAT_RA_075",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": true,
+      "fixed": -16.040229286643545,
+      "Hrelax": -17.5235539621196,
+      "converged": true
+    },
+    {
+      "id": "RA10_B44",
+      "cluster": "backbone-contact-control",
+      "eligible": true,
+      "fixed": -12.462056281395427,
+      "Hrelax": -13.13544092133763,
+      "converged": true,
+      "min_heavy_A": 2.882266295816541,
+      "min_HH_A": 2.0662259988254097
+    },
+    {
+      "id": "CAT_RA_047",
+      "cluster": "backbone-contact-control",
+      "eligible": true,
+      "fixed": -13.912979874005732,
+      "Hrelax": -13.8520706023515,
+      "converged": true,
+      "min_heavy_A": 3.0624018351614146,
+      "min_HH_A": 2.154483296288015
+    },
+    {
+      "id": "RA10_AM03",
+      "cluster": "backbone-contact-control",
+      "eligible": true,
+      "fixed": -20.474542114039615,
+      "Hrelax": -20.2535524629686,
+      "converged": true,
+      "min_heavy_A": 3.2060820326373434,
+      "min_HH_A": 2.4064744533709157
+    },
+    {
+      "id": "RA10_B44",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": true,
+      "fixed": -25.651177733577775,
+      "Hrelax": -27.97066432003331,
+      "converged": true,
+      "min_heavy_A": 2.882266295816541,
+      "min_HH_A": 2.0662259988254097
+    },
+    {
+      "id": "CAT_RA_047",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": true,
+      "fixed": -12.717700527631576,
+      "Hrelax": -12.680740130010243,
+      "converged": true,
+      "min_heavy_A": 3.0624018351614146,
+      "min_HH_A": 2.154483296288015
+    },
+    {
+      "id": "RA10_AM03",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": true,
+      "fixed": -19.578996869407955,
+      "Hrelax": -19.615826835768875,
+      "converged": true,
+      "min_heavy_A": 3.2060820326373434,
+      "min_HH_A": 2.4064744533709157
+    },
+    {
+      "id": "RA10_B20",
+      "cluster": "backbone-contact-control",
+      "eligible": false,
+      "fixed": null,
+      "Hrelax": null,
+      "min_heavy_A": 2.882938778399568,
+      "min_HH_A": 1.7304758841572205,
+      "reason": "initial severe H–H clash; excluded from matched fixed batch"
+    },
+    {
+      "id": "RA10_B20",
+      "cluster": "terminal-zwitterion-sensitivity",
+      "eligible": false,
+      "fixed": null,
+      "Hrelax": null,
+      "min_heavy_A": 2.882938778399568,
+      "min_HH_A": 1.7304758841572205,
+      "reason": "initial severe H–H clash; excluded from matched fixed batch"
+    }
+  ],
+  "torsions": [
+    {
+      "id": "CAT_RA_045",
+      "atoms_0based": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "range_kcal_mol": 0.49,
+      "duplicate_endpoint_gap_kcal_mol": -4.737414883699938e-05,
+      "valid_points": 13,
+      "reported_converged": 13
+    },
+    {
+      "id": "CAT_RA_045",
+      "atoms_0based": [
+        2,
+        7,
+        8,
+        9
+      ],
+      "range_kcal_mol": 11.92,
+      "duplicate_endpoint_gap_kcal_mol": 1.5307511562489673e-05,
+      "valid_points": 13,
+      "reported_converged": 13
+    },
+    {
+      "id": "CAT_RA_070",
+      "atoms_0based": [
+        10,
+        14,
+        15,
+        16
+      ],
+      "range_kcal_mol": 3.442,
+      "duplicate_endpoint_gap_kcal_mol": -1.8642247842212956,
+      "valid_points": 13,
+      "reported_converged": 13
+    },
+    {
+      "id": "CAT_RA_070",
+      "atoms_0based": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "range_kcal_mol": 4.251,
+      "duplicate_endpoint_gap_kcal_mol": -0.020730209635180023,
+      "valid_points": 13,
+      "reported_converged": 13
+    },
+    {
+      "id": "CAT_RA_075",
+      "atoms_0based": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "range_kcal_mol": 7.26,
+      "duplicate_endpoint_gap_kcal_mol": -0.000732433341423363,
+      "valid_points": 13,
+      "reported_converged": 13
+    },
+    {
+      "id": "RA608",
+      "atoms_0based": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "range_kcal_mol": 11.268,
+      "duplicate_endpoint_gap_kcal_mol": 0.43843783753316024,
+      "valid_points": 13,
+      "reported_converged": 13
+    }
+  ],
+  "grids": {
+    "CAT_RA_045": {
+      "held_angles": [
+        -180,
+        -90,
+        0,
+        90,
+        180
+      ],
+      "scanned_angles": [
+        -180,
+        -90,
+        0,
+        90,
+        180
+      ],
+      "raw_relative_kcal_mol": [
+        [
+          0.28861546329000914,
+          4.743791124816876,
+          12.204036634503527,
+          4.726066685175416,
+          0.28764183590601505
+        ],
+        [
+          90.1048446717497,
+          94.8374322804235,
+          101.64193968411176,
+          94.6980532742509,
+          90.10580301888761
+        ],
+        [
+          0.0,
+          4.463920889619745,
+          11.90170760195463,
+          4.482366477378553,
+          5.012141859106924e-05
+        ],
+        [
+          0.2902307697330349,
+          4.770260956144093,
+          12.224297285258848,
+          4.741615355293406,
+          0.2880108095781598
+        ],
+        [
+          0.2877420095308252,
+          4.743829818895322,
+          12.204712164117263,
+          4.725514365245143,
+          0.2878490338381664
+        ]
+      ],
+      "valid": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "nonadditivity_kcal_mol": [
+        [
+          -0.013713569258888114,
+          -0.022458797351767146,
+          0.0,
+          -0.05862882475203435,
+          -0.014737318061472493
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0323589135711817,
+          -0.016249616779870024,
+          0.0,
+          -0.06334080538936604,
+          -0.03462899514464901
+        ],
+        [
+          -0.01526255263180687,
+          -0.023095632887056183,
+          0.0,
+          -0.05985667429604291,
+          -0.015205649743057492
+        ]
+      ],
+      "valid_energy_range": 12.224297285258848,
+      "raw_energy_range": 101.64193968411176,
+      "valid_nonadd_min": -0.06334080538936604,
+      "valid_nonadd_max": 0.0,
+      "valid_points": 20,
+      "raw_points": 25,
+      "periodic_duplicate_endpoint_caution": "−180°/+180° are duplicate coordinates; kept for closure check, not independent samples."
+    },
+    "CAT_RA_070": {
+      "held_angles": [
+        -180,
+        -90,
+        0,
+        90,
+        180
+      ],
+      "scanned_angles": [
+        -180,
+        -90,
+        0,
+        90,
+        180
+      ],
+      "raw_relative_kcal_mol": [
+        [
+          0.5022366383865228,
+          2.8956624196694984,
+          0.00023788074145403672,
+          1.603086302759761,
+          0.5004985667293036
+        ],
+        [
+          2.453833840932535,
+          4.481294873799641,
+          1.9322259278350906,
+          3.0117581110661478,
+          2.4533318893202605
+        ],
+        [
+          0.863970259245633,
+          5.019349654323103,
+          0.587293176262524,
+          1.344072392542491,
+          0.8643848301962636
+        ],
+        [
+          4.545373482823243,
+          5.396143260147613,
+          2.9737782277048774,
+          3.170671067869974,
+          4.543941584551958
+        ],
+        [
+          0.5015118168959354,
+          2.8949685230217814,
+          0.0,
+          1.604548343564378,
+          0.5014987206567391
+        ]
+      ],
+      "valid": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "nonadditivity_kcal_mol": [
+        [
+          0.22532167466195974,
+          -1.5366319391325352,
+          0.0,
+          0.8460692057383401,
+          0.22316903205410998
+        ],
+        [
+          0.24493083011433547,
+          -1.882987532096029,
+          0.0,
+          0.32275296695109024,
+          0.24401430755143028
+        ],
+        [
+          0.0,
+          -4.440892098500626e-16,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.2949181721352567,
+          -2.0096914456178436,
+          0.0,
+          -0.5598863761148702,
+          1.2930717029133412
+        ],
+        [
+          0.22483473391282638,
+          -1.537087955038798,
+          0.0,
+          0.847769127284411,
+          0.22440706672299948
+        ]
+      ],
+      "valid_energy_range": 5.396143260147613,
+      "raw_energy_range": 5.396143260147613,
+      "valid_nonadd_min": -2.0096914456178436,
+      "valid_nonadd_max": 1.2949181721352567,
+      "valid_points": 25,
+      "raw_points": 25,
+      "periodic_duplicate_endpoint_caution": "−180°/+180° are duplicate coordinates; kept for closure check, not independent samples."
+    }
+  },
+  "hydration": {
+    "fixed_dry_interaction": 1.9020971504831357,
+    "relaxed_dry_interaction": 1.965907136223607,
+    "maximum_final_water_O_separation_A": 0.01848560634656028,
+    "starts": [
+      {
+        "label": "bridge",
+        "fixed_insertion": 4.066969455663398,
+        "relaxed_insertion": -11.488736741940999,
+        "final_O_Gly181_A": 2.8672510521133323,
+        "final_O_N13_A": 3.1126511275510786,
+        "converged": true
+      },
+      {
+        "label": "Gly181-only start",
+        "fixed_insertion": -0.9077281277834421,
+        "relaxed_insertion": -11.492731588946345,
+        "final_O_Gly181_A": 2.870287266170758,
+        "final_O_N13_A": 3.1082162644098617,
+        "converged": true
+      },
+      {
+        "label": "ligand N13-only start",
+        "fixed_insertion": 1.758909478973972,
+        "relaxed_insertion": -11.49081854606359,
+        "final_O_Gly181_A": 2.8657439693517635,
+        "final_O_N13_A": 3.11087729971402,
+        "converged": true
+      }
+    ]
+  }
+}

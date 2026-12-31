@@ -1,0 +1,43 @@
+{
+  "schema": "NQO1-Vitrify-round2-public-v1",
+  "date": "2026-12-31",
+  "source_catalogue": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/data/leads.json",
+  "source_catalogue_sha256": "df8ecf190401730d33da4acd24f3f25ae37de0881ac05b5576caedb040a5a61b",
+  "models": {
+    "Vitrify": "vitrify-0-20261215",
+    "DFT": "ωB97M-V/def2-TZVPD"
+  },
+  "exact_input_provenance": [
+    "Initial four results are the already-public pilot; additional nine exact pose/H-relaxed/free/conformer and DFT data recovered from completed calculations.",
+    "RA cluster receptor exact heavy coordinates preserve archived matched receptor from aa-archive; cap fragments and omitted contacts recorded in cluster manifests.",
+    "Torsions and 2D grids saved as exact XYZ and energies with zero-based audited dihedrals; no reconstruction of omitted data.",
+    "Hydration strict input manifest carries exact dry and +water geometry, per-file hashes, charge and cap identity."
+  ],
+  "privacy": "Service job identifiers, credentials, private local paths and transfer URLs removed. Numerical values, geometry strings, force arrays when present, model names and scientific metadata preserved. No unavailable output reconstructed.",
+  "datasets": {
+    "hydration.json": {
+      "sha256": "652f04d3ecdfefdfdd35978f6cefb9846a0c26f6df4795708ff5a4e3309262b1",
+      "bytes": 66563
+    },
+    "ra-clusters.json": {
+      "sha256": "0da9814d29fd22b4b9d13050f23d1b7fbc3a72d529772353fe052895562129a6",
+      "bytes": 304434
+    },
+    "strain-summary.csv": {
+      "sha256": "e0ff3508d8a1048499982a320f6f85aab46156b4cf5135912f20e2928e593013",
+      "bytes": 1295
+    },
+    "strain.json": {
+      "sha256": "d4bee81759b6ccdefb9932c2e0f03870afd87fa76c525292a84afebd8571f708",
+      "bytes": 438487
+    },
+    "summary.json": {
+      "sha256": "317a5c9337eae7ceedbc8d8f78710eee82b555edeb5bffea25a68822642bd222",
+      "bytes": 17794
+    },
+    "torsion.json": {
+      "sha256": "5389037fca93d68bd7b696df539c33962d9e2ea1ab5ce17edd1e00e969961bbc",
+      "bytes": 330823
+    }
+  }
+}
