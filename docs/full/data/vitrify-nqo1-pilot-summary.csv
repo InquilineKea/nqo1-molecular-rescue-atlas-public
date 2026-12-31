@@ -1,0 +1,5 @@
+id,formula,atoms,Vitrify_pose_strain_kcal_mol,DFT_pose_strain_kcal_mol,Vitrify_archive_unbound_strain_kcal_mol,Vitrify_relaxed_pose_excess_kcal_mol,Vitrify_relaxed_unbound_excess_kcal_mol,aligned_pose_heavy_RMSD_A
+CAT_RA_070,C19H24N6,49,13.623272,12.211239,16.674323,1.064307,2.563270,1.133013
+CAT_RA_045,C20H18N4O2,44,17.844564,15.591887,6.842396,4.359583,1.534404,0.667449
+RA608,C12H16N2O2,32,9.017629,8.045366,3.563791,0.700927,1.407338,0.500809
+CAT_RA_075,C21H20N2O,44,6.956666,6.522122,6.936589,1.939639,4.717475,0.149167
