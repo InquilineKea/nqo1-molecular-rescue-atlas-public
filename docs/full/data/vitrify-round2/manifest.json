@@ -15,9 +15,13 @@
   ],
   "privacy": "Service job identifiers, credentials, private local paths and transfer URLs removed. Numerical values, geometry strings, force arrays when present, model names and scientific metadata preserved. No unavailable output reconstructed.",
   "datasets": {
+    "de-clusters.json": {
+      "sha256": "4012cff73fb6e8a32ced4294f4539a0393d5c5774254ee454bdd9c10de22cc3c",
+      "bytes": 217389
+    },
     "hydration.json": {
-      "sha256": "652f04d3ecdfefdfdd35978f6cefb9846a0c26f6df4795708ff5a4e3309262b1",
-      "bytes": 66563
+      "sha256": "79136a7bd664c605f843965f0b8abc76235c85e3588eb147a281cd237fccee88",
+      "bytes": 67724
     },
     "ra-clusters.json": {
       "sha256": "0da9814d29fd22b4b9d13050f23d1b7fbc3a72d529772353fe052895562129a6",
@@ -32,12 +36,13 @@
       "bytes": 438487
     },
     "summary.json": {
-      "sha256": "317a5c9337eae7ceedbc8d8f78710eee82b555edeb5bffea25a68822642bd222",
-      "bytes": 17794
+      "sha256": "7b676967033fb52a58c06547e8181279955f76ccbcce07c48405c98e7f064aa4",
+      "bytes": 20257
     },
     "torsion.json": {
       "sha256": "5389037fca93d68bd7b696df539c33962d9e2ea1ab5ce17edd1e00e969961bbc",
       "bytes": 330823
     }
-  }
+  },
+  "source_provenance_extra": "Four DE fixed matched energy contrasts with identical archived component geometries; common fragment receptor input record, manifest and free-reference energies included. Full receptor post-relax hydration steric audit appended."
 }

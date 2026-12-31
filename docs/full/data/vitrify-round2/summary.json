@@ -681,7 +681,11 @@
         "relaxed_insertion": -11.488736741940999,
         "final_O_Gly181_A": 2.8672510521133323,
         "final_O_N13_A": 3.1126511275510786,
-        "converged": true
+        "converged": true,
+        "final_full_receptor_O_nearest_A": 1.4578771216549755,
+        "nearest_full_receptor_atom": "A:139:ARG:CB",
+        "final_full_receptor_H_nearest_A": 1.0335366303426312,
+        "full_receptor_steric_gate": "FAILED — final O overlaps omitted Arg139 Cβ"
       },
       {
         "label": "Gly181-only start",
@@ -689,7 +693,11 @@
         "relaxed_insertion": -11.492731588946345,
         "final_O_Gly181_A": 2.870287266170758,
         "final_O_N13_A": 3.1082162644098617,
-        "converged": true
+        "converged": true,
+        "final_full_receptor_O_nearest_A": 1.4627262581706801,
+        "nearest_full_receptor_atom": "A:139:ARG:CB",
+        "final_full_receptor_H_nearest_A": 1.0423716160477505,
+        "full_receptor_steric_gate": "FAILED — final O overlaps omitted Arg139 Cβ"
       },
       {
         "label": "ligand N13-only start",
@@ -697,8 +705,58 @@
         "relaxed_insertion": -11.49081854606359,
         "final_O_Gly181_A": 2.8657439693517635,
         "final_O_N13_A": 3.11087729971402,
-        "converged": true
+        "converged": true,
+        "final_full_receptor_O_nearest_A": 1.4562332827799267,
+        "nearest_full_receptor_atom": "A:139:ARG:CB",
+        "final_full_receptor_H_nearest_A": 1.0280469712075413,
+        "full_receptor_steric_gate": "FAILED — final O overlaps omitted Arg139 Cβ"
       }
     ]
-  }
+  },
+  "de": [
+    {
+      "id": "CAT_DE_014",
+      "fixed_interaction": -36.806010444339115,
+      "isolated_as_is_pose_deformation_vs_free_reference": 17.507958945971097,
+      "net_electronic_diagnostic": -19.298051498368018,
+      "eligible": true,
+      "initial_min_contact_A": 2.066530549993926,
+      "initial_min_contact_elements": "H-O",
+      "coverage_4A": 0.6111111111111112,
+      "reference": "search_lowest"
+    },
+    {
+      "id": "CAT_DE_010",
+      "fixed_interaction": -46.32684994998833,
+      "isolated_as_is_pose_deformation_vs_free_reference": 25.569846388788847,
+      "net_electronic_diagnostic": -20.75700356119948,
+      "eligible": false,
+      "initial_min_contact_A": 1.578147728836503,
+      "initial_min_contact_elements": "H-H",
+      "coverage_4A": 0.8666666666666667,
+      "reference": "search_lowest"
+    },
+    {
+      "id": "DE22",
+      "fixed_interaction": -38.58917212483453,
+      "isolated_as_is_pose_deformation_vs_free_reference": 8.808115877452671,
+      "net_electronic_diagnostic": -29.781056247381866,
+      "eligible": true,
+      "initial_min_contact_A": 2.1948850391741077,
+      "initial_min_contact_elements": "H-H",
+      "coverage_4A": 0.9615384615384616,
+      "reference": "free_pose"
+    },
+    {
+      "id": "DE05",
+      "fixed_interaction": -42.95543755478557,
+      "isolated_as_is_pose_deformation_vs_free_reference": 8.344032615108901,
+      "net_electronic_diagnostic": -34.61140493967667,
+      "eligible": true,
+      "initial_min_contact_A": 2.1533320828305595,
+      "initial_min_contact_elements": "H-H",
+      "coverage_4A": 0.8823529411764706,
+      "reference": "search_lowest"
+    }
+  ]
 }

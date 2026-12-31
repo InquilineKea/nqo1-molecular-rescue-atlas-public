@@ -11,7 +11,11 @@
         "relaxed_insertion": -11.488736741940999,
         "final_O_Gly181_A": 2.8672510521133323,
         "final_O_N13_A": 3.1126511275510786,
-        "converged": true
+        "converged": true,
+        "final_full_receptor_O_nearest_A": 1.4578771216549755,
+        "nearest_full_receptor_atom": "A:139:ARG:CB",
+        "final_full_receptor_H_nearest_A": 1.0335366303426312,
+        "full_receptor_steric_gate": "FAILED — final O overlaps omitted Arg139 Cβ"
       },
       {
         "label": "Gly181-only start",
@@ -19,7 +23,11 @@
         "relaxed_insertion": -11.492731588946345,
         "final_O_Gly181_A": 2.870287266170758,
         "final_O_N13_A": 3.1082162644098617,
-        "converged": true
+        "converged": true,
+        "final_full_receptor_O_nearest_A": 1.4627262581706801,
+        "nearest_full_receptor_atom": "A:139:ARG:CB",
+        "final_full_receptor_H_nearest_A": 1.0423716160477505,
+        "full_receptor_steric_gate": "FAILED — final O overlaps omitted Arg139 Cβ"
       },
       {
         "label": "ligand N13-only start",
@@ -27,7 +35,11 @@
         "relaxed_insertion": -11.49081854606359,
         "final_O_Gly181_A": 2.8657439693517635,
         "final_O_N13_A": 3.11087729971402,
-        "converged": true
+        "converged": true,
+        "final_full_receptor_O_nearest_A": 1.4562332827799267,
+        "nearest_full_receptor_atom": "A:139:ARG:CB",
+        "final_full_receptor_H_nearest_A": 1.0280469712075413,
+        "full_receptor_steric_gate": "FAILED — final O overlaps omitted Arg139 Cβ"
       }
     ]
   },
@@ -2015,6 +2027,7 @@
     "Neutral N-methylacetamide replacing the Gly181 C=O / Phe182 amide region; no other protein, no FAD, no bulk water.",
     "Gly181 oxygen and ligand N13 both acceptors; direct N–O proximity is not a conventional donor–acceptor hydrogen bond.",
     "Compare E(wet)−E(dry)−E(water) at same method; H+water relaxation allows water to move and changes H geometry. Gas-phase potential energy, not hydration or binding free energy.",
-    "Three initial conditions lead to same final water basin; three starts do not constitute independent water occupancy measurements."
+    "Three initial conditions lead to same final water basin; three starts do not constitute independent water occupancy measurements.",
+    "CRITICAL: after relaxation the final water oxygen overlaps omitted archive Arg139 Cβ (1.456–1.463 Å); water H-to-receptor nearest ~1.03–1.04 Å. Local favorable basin is not physically admissible in the intact archived pocket. Do not advance hydration interpretation without inclusion of the omitted receptor environment and matched steric gates."
   ]
 }
