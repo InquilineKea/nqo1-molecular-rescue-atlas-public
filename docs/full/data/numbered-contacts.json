@@ -1,0 +1,894 @@
+[
+  {
+    "label": "FAD",
+    "source": "1DXO A:301",
+    "evidence": "Crystal",
+    "color": "#f9c74f",
+    "contacts": [
+      {
+        "chain": "A",
+        "pdb_residue": 11,
+        "mature_residue": 11,
+        "name": "HIS",
+        "distance_A": 2.656
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 15,
+        "mature_residue": 15,
+        "name": "THR",
+        "distance_A": 3.352
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 16,
+        "mature_residue": 16,
+        "name": "SER",
+        "distance_A": 3.485
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 17,
+        "mature_residue": 17,
+        "name": "PHE",
+        "distance_A": 2.796
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 18,
+        "mature_residue": 18,
+        "name": "ASN",
+        "distance_A": 2.777
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 20,
+        "mature_residue": 20,
+        "name": "ALA",
+        "distance_A": 3.291
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 102,
+        "mature_residue": 102,
+        "name": "PRO",
+        "distance_A": 3.149
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 103,
+        "mature_residue": 103,
+        "name": "LEU",
+        "distance_A": 3.038
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 104,
+        "mature_residue": 104,
+        "name": "GLN",
+        "distance_A": 3.241
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 105,
+        "mature_residue": 105,
+        "name": "TRP",
+        "distance_A": 2.873
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 106,
+        "mature_residue": 106,
+        "name": "PHE",
+        "distance_A": 2.964
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 147,
+        "mature_residue": 147,
+        "name": "THR",
+        "distance_A": 2.82
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 148,
+        "mature_residue": 148,
+        "name": "THR",
+        "distance_A": 3.396
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 149,
+        "mature_residue": 149,
+        "name": "GLY",
+        "distance_A": 3.127
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 150,
+        "mature_residue": 150,
+        "name": "GLY",
+        "distance_A": 2.98
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 155,
+        "mature_residue": 155,
+        "name": "TYR",
+        "distance_A": 2.698
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 192,
+        "mature_residue": 192,
+        "name": "ILE",
+        "distance_A": 3.324
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 200,
+        "mature_residue": 200,
+        "name": "ARG",
+        "distance_A": 3.195
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 204,
+        "mature_residue": 204,
+        "name": "LEU",
+        "distance_A": 3.345
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 64,
+        "mature_residue": 64,
+        "name": "ASN",
+        "distance_A": 3.896
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 66,
+        "mature_residue": 66,
+        "name": "GLN",
+        "distance_A": 3.284
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 67,
+        "mature_residue": 67,
+        "name": "TYR",
+        "distance_A": 3.671
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 68,
+        "mature_residue": 68,
+        "name": "PRO",
+        "distance_A": 3.683
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 117,
+        "mature_residue": 117,
+        "name": "GLU",
+        "distance_A": 3.86
+      }
+    ]
+  },
+  {
+    "label": "NAD(H)",
+    "source": "8RFM C:302",
+    "evidence": "Crystal NAD(H), not NADPH",
+    "color": "#51c8ff",
+    "contacts": [
+      {
+        "chain": "C",
+        "pdb_residue": 69,
+        "mature_residue": 68,
+        "name": "PRO",
+        "distance_A": 3.705
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 127,
+        "mature_residue": 126,
+        "name": "TYR",
+        "distance_A": 3.048
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 129,
+        "mature_residue": 128,
+        "name": "TYR",
+        "distance_A": 3.072
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 179,
+        "mature_residue": 178,
+        "name": "PHE",
+        "distance_A": 3.523
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 233,
+        "mature_residue": 232,
+        "name": "PHE",
+        "distance_A": 3.056
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 234,
+        "mature_residue": 233,
+        "name": "GLN",
+        "distance_A": 3.548
+      },
+      {
+        "chain": "D",
+        "pdb_residue": 150,
+        "mature_residue": 149,
+        "name": "GLY",
+        "distance_A": 3.803
+      },
+      {
+        "chain": "D",
+        "pdb_residue": 162,
+        "mature_residue": 161,
+        "name": "HIS",
+        "distance_A": 3.452
+      },
+      {
+        "chain": "D",
+        "pdb_residue": 195,
+        "mature_residue": 194,
+        "name": "HIS",
+        "distance_A": 2.847
+      }
+    ]
+  },
+  {
+    "label": "Duroquinone",
+    "source": "1DXO A:302",
+    "evidence": "Crystal",
+    "color": "#f58bbe",
+    "contacts": [
+      {
+        "chain": "A",
+        "pdb_residue": 105,
+        "mature_residue": 105,
+        "name": "TRP",
+        "distance_A": 3.467
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 149,
+        "mature_residue": 149,
+        "name": "GLY",
+        "distance_A": 3.615
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 150,
+        "mature_residue": 150,
+        "name": "GLY",
+        "distance_A": 3.973
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 68,
+        "mature_residue": 68,
+        "name": "PRO",
+        "distance_A": 3.893
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 126,
+        "mature_residue": 126,
+        "name": "TYR",
+        "distance_A": 2.503
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 128,
+        "mature_residue": 128,
+        "name": "TYR",
+        "distance_A": 3.106
+      },
+      {
+        "chain": "C",
+        "pdb_residue": 178,
+        "mature_residue": 178,
+        "name": "PHE",
+        "distance_A": 3.312
+      }
+    ]
+  },
+  {
+    "label": "CAT_RA_070",
+    "source": "iteration10_top10_and_parents.sdf",
+    "evidence": "Archived docking pose; RA site",
+    "color": "#61e2a0",
+    "contacts": [
+      {
+        "chain": "A",
+        "pdb_residue": 181,
+        "mature_residue": 181,
+        "name": "GLY",
+        "distance_A": 2.98
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 178,
+        "mature_residue": 178,
+        "name": "HIS",
+        "distance_A": 3.28
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 139,
+        "mature_residue": 139,
+        "name": "ARG",
+        "distance_A": 3.35
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 134,
+        "mature_residue": 134,
+        "name": "ASP",
+        "distance_A": 3.41
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 223,
+        "mature_residue": 223,
+        "name": "PHE",
+        "distance_A": 3.48
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 225,
+        "mature_residue": 225,
+        "name": "PRO",
+        "distance_A": 3.55
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 222,
+        "mature_residue": 222,
+        "name": "TYR",
+        "distance_A": 3.75
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 183,
+        "mature_residue": 183,
+        "name": "GLN",
+        "distance_A": 3.78
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 221,
+        "mature_residue": 221,
+        "name": "LEU",
+        "distance_A": 3.81
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 227,
+        "mature_residue": 227,
+        "name": "SER",
+        "distance_A": 3.98
+      }
+    ],
+    "min_FAD_A": 18.79
+  },
+  {
+    "label": "CAT_RA_075",
+    "source": "iteration10_top10_and_parents.sdf",
+    "evidence": "Archived docking pose; RA site",
+    "color": "#61e2a0",
+    "contacts": [
+      {
+        "chain": "A",
+        "pdb_residue": 273,
+        "mature_residue": 273,
+        "name": "ARG",
+        "distance_A": 3.1
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 178,
+        "mature_residue": 178,
+        "name": "HIS",
+        "distance_A": 3.15
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 134,
+        "mature_residue": 134,
+        "name": "ASP",
+        "distance_A": 3.16
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 181,
+        "mature_residue": 181,
+        "name": "GLY",
+        "distance_A": 3.21
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 220,
+        "mature_residue": 220,
+        "name": "PRO",
+        "distance_A": 3.3
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 221,
+        "mature_residue": 221,
+        "name": "LEU",
+        "distance_A": 3.33
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 222,
+        "mature_residue": 222,
+        "name": "TYR",
+        "distance_A": 3.4
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 139,
+        "mature_residue": 139,
+        "name": "ARG",
+        "distance_A": 3.69
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 219,
+        "mature_residue": 219,
+        "name": "THR",
+        "distance_A": 3.72
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 183,
+        "mature_residue": 183,
+        "name": "GLN",
+        "distance_A": 3.92
+      }
+    ],
+    "min_FAD_A": 18.69
+  },
+  {
+    "label": "CAT_DE_014",
+    "source": "iteration10_top10_and_parents.sdf",
+    "evidence": "Archived docking pose; DE site",
+    "color": "#61e2a0",
+    "contacts": [
+      {
+        "chain": "B",
+        "pdb_residue": 266,
+        "mature_residue": 266,
+        "name": "THR",
+        "distance_A": 2.99
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 271,
+        "mature_residue": 271,
+        "name": "LYS",
+        "distance_A": 3.01
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 253,
+        "mature_residue": 253,
+        "name": "GLY",
+        "distance_A": 3.19
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 273,
+        "mature_residue": 273,
+        "name": "ARG",
+        "distance_A": 3.34
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 252,
+        "mature_residue": 252,
+        "name": "PHE",
+        "distance_A": 3.41
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 265,
+        "mature_residue": 265,
+        "name": "PRO",
+        "distance_A": 3.49
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 254,
+        "mature_residue": 254,
+        "name": "LEU",
+        "distance_A": 3.59
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 268,
+        "mature_residue": 268,
+        "name": "ASN",
+        "distance_A": 3.61
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 251,
+        "mature_residue": 251,
+        "name": "LYS",
+        "distance_A": 3.66
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 250,
+        "mature_residue": 250,
+        "name": "LYS",
+        "distance_A": 3.69
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 222,
+        "mature_residue": 222,
+        "name": "TYR",
+        "distance_A": 3.76
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 267,
+        "mature_residue": 267,
+        "name": "ASP",
+        "distance_A": 3.88
+      }
+    ],
+    "min_FAD_A": 22.04
+  },
+  {
+    "label": "DE22",
+    "source": "iteration10_top10_and_parents.sdf",
+    "evidence": "Archived docking pose; DE site",
+    "color": "#61e2a0",
+    "contacts": [
+      {
+        "chain": "B",
+        "pdb_residue": 273,
+        "mature_residue": 273,
+        "name": "ARG",
+        "distance_A": 3.01
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 222,
+        "mature_residue": 222,
+        "name": "TYR",
+        "distance_A": 3.13
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 246,
+        "mature_residue": 246,
+        "name": "GLU",
+        "distance_A": 3.23
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 268,
+        "mature_residue": 268,
+        "name": "ASN",
+        "distance_A": 3.33
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 250,
+        "mature_residue": 250,
+        "name": "LYS",
+        "distance_A": 3.34
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 228,
+        "mature_residue": 228,
+        "name": "LEU",
+        "distance_A": 3.35
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 265,
+        "mature_residue": 265,
+        "name": "PRO",
+        "distance_A": 3.41
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 271,
+        "mature_residue": 271,
+        "name": "LYS",
+        "distance_A": 3.46
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 254,
+        "mature_residue": 254,
+        "name": "LEU",
+        "distance_A": 3.54
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 247,
+        "mature_residue": 247,
+        "name": "GLU",
+        "distance_A": 3.69
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 272,
+        "mature_residue": 272,
+        "name": "ALA",
+        "distance_A": 3.88
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 266,
+        "mature_residue": 266,
+        "name": "THR",
+        "distance_A": 3.95
+      }
+    ],
+    "min_FAD_A": 22.91
+  },
+  {
+    "label": "RA608",
+    "source": "iteration10_top10_and_parents.sdf",
+    "evidence": "Archived docking pose; RA site",
+    "color": "#61e2a0",
+    "contacts": [
+      {
+        "chain": "A",
+        "pdb_residue": 223,
+        "mature_residue": 223,
+        "name": "PHE",
+        "distance_A": 3.17
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 134,
+        "mature_residue": 134,
+        "name": "ASP",
+        "distance_A": 3.26
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 181,
+        "mature_residue": 181,
+        "name": "GLY",
+        "distance_A": 3.35
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 178,
+        "mature_residue": 178,
+        "name": "HIS",
+        "distance_A": 3.45
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 221,
+        "mature_residue": 221,
+        "name": "LEU",
+        "distance_A": 3.63
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 183,
+        "mature_residue": 183,
+        "name": "GLN",
+        "distance_A": 3.71
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 222,
+        "mature_residue": 222,
+        "name": "TYR",
+        "distance_A": 3.86
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 225,
+        "mature_residue": 225,
+        "name": "PRO",
+        "distance_A": 3.9
+      }
+    ],
+    "min_FAD_A": 19.04
+  },
+  {
+    "label": "Glue_08",
+    "source": "iteration10_top10_and_parents.sdf",
+    "evidence": "Archived docking pose; CS site",
+    "color": "#61e2a0",
+    "contacts": [
+      {
+        "chain": "A",
+        "pdb_residue": 264,
+        "mature_residue": 264,
+        "name": "ILE",
+        "distance_A": 2.63
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 191,
+        "mature_residue": 191,
+        "name": "TYR",
+        "distance_A": 2.86
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 266,
+        "mature_residue": 266,
+        "name": "THR",
+        "distance_A": 2.95
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 164,
+        "mature_residue": 164,
+        "name": "ASP",
+        "distance_A": 3.12
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 259,
+        "mature_residue": 259,
+        "name": "HIS",
+        "distance_A": 3.2
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 153,
+        "mature_residue": 153,
+        "name": "GLY",
+        "distance_A": 3.27
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 157,
+        "mature_residue": 157,
+        "name": "SER",
+        "distance_A": 3.28
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 158,
+        "mature_residue": 158,
+        "name": "LEU",
+        "distance_A": 3.33
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 270,
+        "mature_residue": 270,
+        "name": "ILE",
+        "distance_A": 3.33
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 267,
+        "mature_residue": 267,
+        "name": "ASP",
+        "distance_A": 3.38
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 261,
+        "mature_residue": 261,
+        "name": "GLY",
+        "distance_A": 3.52
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 166,
+        "mature_residue": 166,
+        "name": "ASN",
+        "distance_A": 3.58
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 156,
+        "mature_residue": 156,
+        "name": "TYR",
+        "distance_A": 3.79
+      },
+      {
+        "chain": "A",
+        "pdb_residue": 265,
+        "mature_residue": 265,
+        "name": "PRO",
+        "distance_A": 3.86
+      }
+    ],
+    "min_FAD_A": 11.68
+  },
+  {
+    "label": "DE05",
+    "source": "iteration10_top10_and_parents.sdf",
+    "evidence": "Archived docking pose; DE site",
+    "color": "#61e2a0",
+    "contacts": [
+      {
+        "chain": "B",
+        "pdb_residue": 254,
+        "mature_residue": 254,
+        "name": "LEU",
+        "distance_A": 3.21
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 253,
+        "mature_residue": 253,
+        "name": "GLY",
+        "distance_A": 3.24
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 266,
+        "mature_residue": 266,
+        "name": "THR",
+        "distance_A": 3.35
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 265,
+        "mature_residue": 265,
+        "name": "PRO",
+        "distance_A": 3.43
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 271,
+        "mature_residue": 271,
+        "name": "LYS",
+        "distance_A": 3.44
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 250,
+        "mature_residue": 250,
+        "name": "LYS",
+        "distance_A": 3.51
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 268,
+        "mature_residue": 268,
+        "name": "ASN",
+        "distance_A": 3.56
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 222,
+        "mature_residue": 222,
+        "name": "TYR",
+        "distance_A": 3.58
+      },
+      {
+        "chain": "B",
+        "pdb_residue": 273,
+        "mature_residue": 273,
+        "name": "ARG",
+        "distance_A": 3.63
+      }
+    ],
+    "min_FAD_A": 23.25
+  }
+]
