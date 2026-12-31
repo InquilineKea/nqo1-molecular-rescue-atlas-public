@@ -1138,7 +1138,7 @@
         },
         "caveats": [
           "Neutral fragments, not assigned native residue protonation; His178 ND1-H is one selected neutral tautomer.",
-          "Asp134 and Arg139 side chain charges deliberately excluded. Native C-terminal Arg273 carboxylate / guanidinium absent, important especially CAT_RA_045/075; cannot estimate total binding or rank leads from model alone.",
+          "Asp134 and Arg139 side chain charges deliberately excluded. Artificial archive-terminal Arg273 carboxylate / guanidinium (Lys274 missing) absent, important especially CAT_RA_045/075; cannot estimate total binding or rank leads from model alone.",
           "MMFF H optimization only on individual fragments, preserved exact heavy coordinates. No relaxation or explicit solvent/protein dielectric.",
           "A minimum H-H distance below 2.0 A flags possible clash (not binding). Inspect atom pair before any energy job.",
           "Use fixed-geometry electronic interaction energy Ecomplex-Ereceptor-Eligand under identical settings; compare only same receptor set. BSSE/counterpoise and solvation unresolved."
@@ -2313,8 +2313,8 @@
           }
         },
         "caveats": [
-          "Neutral fragments aside from explicit Arg273 zwitterionic microstate (+1 guanidinium, -1 terminal carboxylate), net charge 0, not measured protonation. His178 ND1-H is one selected neutral tautomer.",
-          "Asp134 and Arg139 side chain charges deliberately excluded. Terminal Arg273 included as explicit hypothetical zwitterion, to test sensitivity relative to the contact-only control. No claim of receptor or microstate completeness.",
+          "Neutral fragments aside from explicit artificial archive-terminal Arg273 zwitterionic fragment (native Lys274 missing) (+1 guanidinium, -1 terminal carboxylate), net charge 0, not measured protonation. His178 ND1-H is one selected neutral tautomer.",
+          "Asp134 and Arg139 side chain charges deliberately excluded. Artificial archive-terminal Arg273 (missing native Lys274) included as explicit hypothetical zwitterion, to test sensitivity relative to the contact-only control. No claim of receptor or microstate completeness.",
           "MMFF H optimization only on individual fragments, preserved exact heavy coordinates. No relaxation or explicit solvent/protein dielectric.",
           "A minimum H-H distance below 2.0 A flags possible clash (not binding). Inspect atom pair before any energy job.",
           "Use fixed-geometry electronic interaction energy Ecomplex-Ereceptor-Eligand under identical settings; compare only same receptor set. BSSE/counterpoise and solvation unresolved."
@@ -3570,5 +3570,6 @@
     "Terminal zwitterion adds charged groups and atoms simultaneously: sensitivity is not proof of native electrostatic stabilization.",
     "RA10_B20 excluded from clean matched interaction batch due initial ~1.73 Å H–H clash; not a rejection of ligand.",
     "Provider force arrays for some batch outputs were omitted and are explicitly marked."
-  ]
+  ],
+  "numbering_and_truncation_audit": "Numbering audit: aa-archive uses UniProt numbering (GLU186, SER187, ARG273); the native terminal residue is Lys274, missing from this archived receptor. Any Arg273 terminal carboxylate/zwitterion is an archive truncation artifact, not an actual native terminus. Energies are unchanged; interpret terminal sensitivity as artificial boundary sensitivity."
 }

@@ -6574,7 +6574,7 @@
       {
         "name": "ACE271_GLYlike272_GLYlike273_terminal_carboxylate",
         "smiles": "CC(=O)NCC(=O)NCC(=O)[O-]",
-        "note": "Preserves Lys271 carbonyl and complete backbone through native archived terminal carboxylate of Arg273; Ala272/Arg273 side chains replaced by H. Terminal anion balances Lys250 cation.",
+        "note": "Preserves Lys271 carbonyl and complete backbone through artificial archive-terminal carboxylate at Arg273 (native Lys274 absent); Ala272/Arg273 side chains replaced by H. Terminal anion balances Lys250 cation.",
         "source_heavy_atoms": [
           "B:271:CA",
           "B:271:C",
@@ -8885,7 +8885,7 @@
     },
     "caveats": [
       "Finite, disconnected fragment cluster, not native NQO1 protein or receptor binding pocket completion. Some CA-bearing residues are glycine-like or methyl-capped to avoid artificial termini; backbone and side-chain coverage is explicit. Source heavy atoms retained exactly but some source atoms omitted; compare only within this DE receptor set.",
-      "Charged Lys250 (+1) and native archived terminal COO- (-1) balance. GLU246/247 acid fragments are modeled neutral COOH (OE2 protonated) as an explicit hypothetical protonation state, not a physiological pH assignment. Other charged sidechains omitted, including Arg273 guanidinium. Electrostatic and truncation sensitivity remains material.",
+      "Charged Lys250 (+1) and artificial archive-terminal Arg273 COO- (native Lys274 absent) (-1) balance. GLU246/247 acid fragments are modeled neutral COOH (OE2 protonated) as an explicit hypothetical protonation state, not a physiological pH assignment. Other charged sidechains omitted, including Arg273 guanidinium. Electrostatic and truncation sensitivity remains material.",
       "No FAD, bulk water, protein dielectric, explicit ionic environment, receptor polarization benchmark, entropy, or binding free energies. Fixed geometry electronic interaction E(complex)-E(receptor)-E(ligand) not directly comparable across different site clusters; BSSE/counterpoise and solvation unresolved.",
       "4 Å coverage is retained fraction of full archived receptor heavy atoms within 4 Å of each ligand heavy atom; low coverage flags limited representativeness. Report initial steric clash metrics; H-H <1.8 Å and non-H heavy contacts <2.4 Å flag caution, not binding evidence."
     ],
@@ -8952,9 +8952,10 @@
     "net_electronic_diagnostic": "E(complex as-is)−E(receptor as-is)−E(free reference ligand), includes isolated deformation at as-is input H geometry. No H relaxation in DE calculation."
   },
   "limitations": [
-    "146 atom neutral total fragment receptor (68 exact chain-B heavy atoms); sparse truncation and explicit hypothetical Glu246/247 COOH protonation. Lys250 cation/terminal COO- balance; other sidechain charges and full protein omitted.",
+    "146 atom neutral total fragment receptor (68 exact chain-B heavy atoms); sparse truncation and explicit hypothetical Glu246/247 COOH protonation. Lys250 cation/artificial archive-terminal Arg273 COO- balance (native Lys274 missing); other sidechain charges and full protein omitted.",
     "CAT_DE_010 fixed H–H clash 1.58 Å means its interaction and net values are diagnostic only, not eligible for ranking. CAT_DE_014 coverage 61% at 4 Å.",
     "No full protein dielectric, FAD, solvent, entropy, BSSE or experimental result. Do not compare energies to different site clusters."
   ],
-  "force_provenance": "All 9 exact ordered force arrays recovered from the completed outputs; no provider identifiers retained."
+  "force_provenance": "All 9 exact ordered force arrays recovered from the completed outputs; no provider identifiers retained.",
+  "numbering_and_truncation_audit": "Numbering audit: aa-archive uses UniProt numbering (GLU186, SER187, ARG273); the native terminal residue is Lys274, missing from this archived receptor. Any Arg273 terminal carboxylate/zwitterion is an archive truncation artifact, not an actual native terminus. Energies are unchanged; interpret terminal sensitivity as artificial boundary sensitivity."
 }

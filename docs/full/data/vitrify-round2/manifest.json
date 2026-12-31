@@ -16,16 +16,16 @@
   "privacy": "Service job identifiers, credentials, private local paths and transfer URLs removed. Numerical values, geometry strings, force arrays when present, model names and scientific metadata preserved. No unavailable output reconstructed.",
   "datasets": {
     "de-clusters.json": {
-      "sha256": "4012cff73fb6e8a32ced4294f4539a0393d5c5774254ee454bdd9c10de22cc3c",
-      "bytes": 217389
+      "sha256": "9b0302c8b7ae155b9fdf4b726b810d18edb73efb64d8019b9d3bc8f9596ffd9a",
+      "bytes": 217890
     },
     "hydration.json": {
       "sha256": "79136a7bd664c605f843965f0b8abc76235c85e3588eb147a281cd237fccee88",
       "bytes": 67724
     },
     "ra-clusters.json": {
-      "sha256": "0da9814d29fd22b4b9d13050f23d1b7fbc3a72d529772353fe052895562129a6",
-      "bytes": 304434
+      "sha256": "cbdfafba9f6ec0868c502c7653fa7be6a239c3a58b3a092dd87c4c4fa9d95dea",
+      "bytes": 304946
     },
     "strain-summary.csv": {
       "sha256": "e0ff3508d8a1048499982a320f6f85aab46156b4cf5135912f20e2928e593013",
@@ -36,13 +36,14 @@
       "bytes": 438487
     },
     "summary.json": {
-      "sha256": "7b676967033fb52a58c06547e8181279955f76ccbcce07c48405c98e7f064aa4",
-      "bytes": 20257
+      "sha256": "ddf0662bd72b1f3953b8a04e1a1d940abd834df1be1bc09662abcd6584b184d9",
+      "bytes": 20649
     },
     "torsion.json": {
       "sha256": "5389037fca93d68bd7b696df539c33962d9e2ea1ab5ce17edd1e00e969961bbc",
       "bytes": 330823
     }
   },
-  "source_provenance_extra": "Four DE fixed matched energy contrasts with identical archived component geometries; common fragment receptor input record, manifest and free-reference energies included. Full receptor post-relax hydration steric audit appended."
+  "source_provenance_extra": "Four DE fixed matched energy contrasts with identical archived component geometries; common fragment receptor input record, manifest and free-reference energies included. Full receptor post-relax hydration steric audit appended.",
+  "numbering_and_truncation_audit": "Numbering audit: aa-archive uses UniProt numbering (GLU186, SER187, ARG273); the native terminal residue is Lys274, missing from this archived receptor. Any Arg273 terminal carboxylate/zwitterion is an archive truncation artifact, not an actual native terminus. Energies are unchanged; interpret terminal sensitivity as artificial boundary sensitivity."
 }

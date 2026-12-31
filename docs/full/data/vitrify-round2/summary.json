@@ -758,5 +758,6 @@
       "coverage_4A": 0.8823529411764706,
       "reference": "search_lowest"
     }
-  ]
+  ],
+  "numbering_and_truncation_audit": "Numbering audit: aa-archive uses UniProt numbering (GLU186, SER187, ARG273); the native terminal residue is Lys274, missing from this archived receptor. Any Arg273 terminal carboxylate/zwitterion is an archive truncation artifact, not an actual native terminus. Energies are unchanged; interpret terminal sensitivity as artificial boundary sensitivity."
 }
