@@ -1362,5 +1362,139 @@
       3.55164
     ],
     "scope": "Single point electronic energies on matched archived MM-relaxed coordinates. Not DFT-relaxed barrier, free energy or refit."
+  },
+  "constraints_projection": {
+    "scope": "Actual same-OpenMM platform and force tangent projection on two saved whole-system minimized states. Raw force includes constraint-normal components. No force-field cross-engine or production trajectory.",
+    "constraints": 68559,
+    "constraint_components": 24236,
+    "cpu": [
+      {
+        "stage": "historical_minimized",
+        "E_kJ_mol": -1109096.46198435,
+        "raw_max": 4812.766725618313,
+        "raw_rms_components": 570.3817548321322,
+        "tangent_max": 4812.766725618313,
+        "tangent_rms_components": 50.06809931237836,
+        "max_FAD_tangent": 3019.9745104510766,
+        "max_constraint_relative_error": 0.0000049529361594548355,
+        "rms_constraint_relative_error": 2.9793530950907136e-7,
+        "top_projected": [
+          {
+            "chain": "B",
+            "res": "GLU",
+            "resid": "92",
+            "atom": "CD",
+            "force_kJ_mol_nm": 4812.766725618313
+          },
+          {
+            "chain": "B",
+            "res": "TRP",
+            "resid": "34",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 4353.699211357273
+          },
+          {
+            "chain": "A",
+            "res": "TRP",
+            "resid": "105",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 4225.453444144343
+          },
+          {
+            "chain": "B",
+            "res": "ARG",
+            "resid": "4",
+            "atom": "NE",
+            "force_kJ_mol_nm": 4195.545224525173
+          },
+          {
+            "chain": "A",
+            "res": "LEU",
+            "resid": "29",
+            "atom": "C",
+            "force_kJ_mol_nm": 3933.9416153499938
+          }
+        ]
+      },
+      {
+        "stage": "clean_candidate",
+        "E_kJ_mol": -1108804.3626292732,
+        "raw_max": 3446.499561038979,
+        "raw_rms_components": 569.597046660559,
+        "tangent_max": 3446.499561038979,
+        "tangent_rms_components": 40.853941777157125,
+        "max_FAD_tangent": 1913.4435880331353,
+        "max_constraint_relative_error": 0.000005001523079375958,
+        "rms_constraint_relative_error": 2.828906014164894e-7,
+        "top_projected": [
+          {
+            "chain": "B",
+            "res": "GLU",
+            "resid": "92",
+            "atom": "CD",
+            "force_kJ_mol_nm": 3446.499561038979
+          },
+          {
+            "chain": "B",
+            "res": "TRP",
+            "resid": "34",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 3185.285786024648
+          },
+          {
+            "chain": "A",
+            "res": "TRP",
+            "resid": "105",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 3087.9119933292986
+          },
+          {
+            "chain": "B",
+            "res": "ARG",
+            "resid": "4",
+            "atom": "NE",
+            "force_kJ_mol_nm": 3070.0263348467547
+          },
+          {
+            "chain": "A",
+            "res": "LEU",
+            "resid": "29",
+            "atom": "C",
+            "force_kJ_mol_nm": 2717.320108169586
+          }
+        ]
+      }
+    ],
+    "opencl": [
+      {
+        "stage": "historical_minimized",
+        "E_kJ_mol": -1109096.188952512,
+        "raw_max": 4812.613623193912
+      },
+      {
+        "stage": "clean_candidate",
+        "E_kJ_mol": -1108804.0956797525,
+        "raw_max": 3446.5241242322268
+      }
+    ],
+    "platform_parity": [
+      {
+        "stage": "historical_minimized",
+        "delta_E_kJ_mol": 0.27303183800540864,
+        "relative_L2_force": 0.00003191672695752479,
+        "max_atom_delta_F_kJ_mol_nm": 0.6886010822103865
+      },
+      {
+        "stage": "clean_candidate",
+        "delta_E_kJ_mol": 0.26694952067919075,
+        "relative_L2_force": 0.000016016459703528872,
+        "max_atom_delta_F_kJ_mol_nm": 0.3290839241919922
+      }
+    ]
+  },
+  "tight_minimization": {
+    "status": "running",
+    "tolerance_kJ_mol_nm": 10,
+    "iteration_cap": 1000
   }
 }
