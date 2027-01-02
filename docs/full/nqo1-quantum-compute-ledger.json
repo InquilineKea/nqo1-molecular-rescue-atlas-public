@@ -1,0 +1,246 @@
+{
+  "documentation_only": true,
+  "date": "2027-01-02",
+  "source": {
+    "path": "torsion-dft-reference-results.json",
+    "sha": "c11770e984b24270193f4fe898869ae539156795"
+  },
+  "measured_settings": "PBE0-D3(BJ) PySCF 2.15.1 + DFT-D3 1.7.0, def2-SVPD anion, def2-SVP neutral, density fitting, grid level 2, SCF tolerance 1e-8 Eh, gas or CPCM water eps 78.4. Fixed restrained MM-relaxed geometry, not DFT optimization. All six listed converged.",
+  "original_fixed": {
+    "converged": 6,
+    "interrupted": 6,
+    "results": [
+      {
+        "charge": "anion",
+        "solvent": "gas",
+        "angle": -180,
+        "energy_Eh": -3618.5772023191935,
+        "wall_s": 304.81,
+        "peak_rss_MiB": 2744.3
+      },
+      {
+        "charge": "anion",
+        "solvent": "gas",
+        "angle": -60,
+        "energy_Eh": -3618.579991801024,
+        "wall_s": 250.82,
+        "peak_rss_MiB": 2745
+      },
+      {
+        "charge": "anion",
+        "solvent": "CPCM water",
+        "angle": -180,
+        "energy_Eh": -3618.6650554728544,
+        "wall_s": 380.92,
+        "peak_rss_MiB": 2775.6
+      },
+      {
+        "charge": "anion",
+        "solvent": "CPCM water",
+        "angle": -60,
+        "energy_Eh": -3618.6687532728324,
+        "wall_s": 429.43,
+        "peak_rss_MiB": 2777.2
+      },
+      {
+        "charge": "neutral",
+        "solvent": "gas",
+        "angle": -180,
+        "energy_Eh": -3619.0677279626602,
+        "wall_s": 144.09,
+        "peak_rss_MiB": 1692.6
+      },
+      {
+        "charge": "neutral",
+        "solvent": "gas",
+        "angle": -60,
+        "energy_Eh": -3619.0702345732752,
+        "wall_s": 75.81,
+        "peak_rss_MiB": 1702
+      }
+    ],
+    "interrupted_jobs": [
+      {
+        "ligand": "BPPSA neutral",
+        "solvent": "CPCM water",
+        "angle": -180,
+        "status": "interrupted_preserved_log"
+      },
+      {
+        "ligand": "BPPSA neutral",
+        "solvent": "CPCM water",
+        "angle": -60,
+        "status": "interrupted_preserved_log"
+      },
+      {
+        "ligand": "M1_45 ether–amide fragment",
+        "solvent": "CPCM water",
+        "angle": -180,
+        "status": "interrupted_preserved_log"
+      },
+      {
+        "ligand": "M1_45 ether–amide fragment",
+        "solvent": "CPCM water",
+        "angle": 0,
+        "status": "interrupted_preserved_log"
+      },
+      {
+        "ligand": "RA11_M_01 biheteroaryl fragment",
+        "solvent": "CPCM water",
+        "angle": -60,
+        "status": "interrupted_preserved_log"
+      },
+      {
+        "ligand": "RA11_M_01 biheteroaryl fragment",
+        "solvent": "CPCM water",
+        "angle": 0,
+        "status": "interrupted_preserved_log"
+      }
+    ]
+  },
+  "original_constrained": {
+    "completed": 0,
+    "attempted": [
+      {
+        "target": "BPPSA anion",
+        "solvent": "CPCM water",
+        "angle": -180,
+        "status": "interrupted_preserved_log",
+        "detail": "Started initial SCF; no converged energy/gradient."
+      },
+      {
+        "target": "BPPSA anion",
+        "solvent": "CPCM water",
+        "angle": -60,
+        "status": "error_no_result",
+        "detail": "SIGKILL (-9) after 128.36 s, before first converged SCF and gradient; cause undetermined."
+      }
+    ]
+  },
+  "resource_estimates": {
+    "reference_threads": 4,
+    "reference_wall_s": [
+      75.81,
+      429.43
+    ],
+    "reference_peak_rss_MiB": [
+      1692.6,
+      2777.2
+    ],
+    "six_fixed_serial_wall_min": [
+      7.581,
+      42.943
+    ],
+    "reference_only": true,
+    "constrained_gradient_timing": "unmeasured; both stopped before first converged gradient; no extrapolation to complete macrocycle/FAD",
+    "suggested_preflight": "single worker, 4 threads and 8–12 GiB RAM capacity initially for reference-sized constrained jobs; measure actual RSS and gradient time, increase only if needed. No promise of convergence or cost."
+  },
+  "workstreams": [
+    {
+      "id": "Q0",
+      "rank": 0,
+      "status": "proposed",
+      "task": "Persistent compute and provenance preflight",
+      "depends_on": [],
+      "budget": "One short resource probe, no production or credit spend",
+      "gate": "Stable process after disconnect, input SHA, exact engine/basis/microstate/angle, checkpoints, time/RAM limits; first single point and gradient verified separately"
+    },
+    {
+      "id": "Q1",
+      "rank": 1,
+      "status": "interrupted_originals_eligible_only_on_explicit_relaunch",
+      "task": "Complete six missing matched fixed-geometry references",
+      "depends_on": [
+        "Q0"
+      ],
+      "count": 6,
+      "gate": "Only original job IDs with no terminal SCF; preserve original logs and recheck hashes; six converged references not rerun"
+    },
+    {
+      "id": "Q2",
+      "rank": 2,
+      "status": "attempted_failed_originals",
+      "task": "Two aqueous BPPSA anion constrained DFT geometries",
+      "depends_on": [
+        "Q0"
+      ],
+      "count": 2,
+      "angles_deg": [
+        -180,
+        -60
+      ],
+      "gate": "Converged SCF and gradient, verified achieved angle, non-imaginary orthogonal stability or explicit caveat; no claim of relaxed energy otherwise"
+    },
+    {
+      "id": "Q3",
+      "rank": 3,
+      "status": "conditional",
+      "task": "Adaptive ligand torsion surfaces, neutral/anion and fragment/full ligand comparisons",
+      "depends_on": [
+        "Q1",
+        "Q2"
+      ],
+      "gate": "Begin with matched six-angle slices; fill up to 12 angles only if rank changes with geometry or interpolation error, independently relax competing starts; coupled macrocycle torsions require full molecule/conformer sampling"
+    },
+    {
+      "id": "Q4",
+      "rank": 4,
+      "status": "conditional",
+      "task": "Microstate/pKa and independent higher-level comparison",
+      "depends_on": [
+        "Q3"
+      ],
+      "gate": "Matched stoichiometric reactions, solvent and basis; paired reference methods and diffuse basis for anions; no compare absolute energies across charge; measure uncertainty against expected conformer gaps"
+    },
+    {
+      "id": "FAD",
+      "rank": 5,
+      "status": "parallel_conditional",
+      "task": "Resolve native FAD noncanonical torsion and improper energy/gradient parity",
+      "depends_on": [],
+      "gate": "Verify independent sites and perturbed geometries; no tuning to residual alone; both site controls and all-component forces must pass before porting"
+    },
+    {
+      "id": "FF",
+      "rank": 6,
+      "status": "conditional",
+      "task": "Coherent full-complex force-field and FAD redox-state validation",
+      "depends_on": [
+        "Q3",
+        "Q4",
+        "FAD"
+      ],
+      "gate": "No cross-family mixing; ligand protonation, FAD redox/protonation, water/ions, native or complete same-family port, independent force/energy parity per component and full system"
+    },
+    {
+      "id": "MD0",
+      "rank": 7,
+      "status": "conditional",
+      "task": "Short explicit-solvent matched apo/holo controls and ligand complex integration/QC",
+      "depends_on": [
+        "FF"
+      ],
+      "gate": "Minimization and stable integration, temperature, density, restraints, FAD geometry and pocket/ligand contacts tracked; preserve failures and no unvalidated long runs"
+    },
+    {
+      "id": "MD1",
+      "rank": 8,
+      "status": "conditional",
+      "task": "Independent matched replicate production MD",
+      "depends_on": [
+        "MD0"
+      ],
+      "gate": "Only after controls and short QC pass; matched replicate seeds and analysis plan; extension only justified by autocorrelation and uncertainty; no automatic allocation"
+    },
+    {
+      "id": "FE",
+      "rank": 9,
+      "status": "conditional",
+      "task": "ABFE or FEP thermodynamic cycle",
+      "depends_on": [
+        "MD1"
+      ],
+      "gate": "Validated pose/microstate, overlap, hysteresis, replicate convergence and cycle closure; no score differences treated as cooperativity"
+    }
+  ]
+}
