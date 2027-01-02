@@ -1,0 +1,104 @@
+{
+  "method": "PBE0-D3(BJ) PySCF 2.15.1 + DFT-D3 1.7.0, def2-SVPD anion, def2-SVP neutral, density fitting, grid level 2, SCF tolerance 1e-8 Eh, gas or CPCM water eps 78.4. Fixed restrained MM-relaxed geometry, not DFT optimization. All six listed converged.",
+  "fixed_converged": [
+    {
+      "charge": "anion",
+      "solvent": "gas",
+      "angle": -180,
+      "energy_Eh": -3618.5772023191935,
+      "wall_s": 304.81,
+      "peak_rss_MiB": 2744.3
+    },
+    {
+      "charge": "anion",
+      "solvent": "gas",
+      "angle": -60,
+      "energy_Eh": -3618.579991801024,
+      "wall_s": 250.82,
+      "peak_rss_MiB": 2745
+    },
+    {
+      "charge": "anion",
+      "solvent": "CPCM water",
+      "angle": -180,
+      "energy_Eh": -3618.6650554728544,
+      "wall_s": 380.92,
+      "peak_rss_MiB": 2775.6
+    },
+    {
+      "charge": "anion",
+      "solvent": "CPCM water",
+      "angle": -60,
+      "energy_Eh": -3618.6687532728324,
+      "wall_s": 429.43,
+      "peak_rss_MiB": 2777.2
+    },
+    {
+      "charge": "neutral",
+      "solvent": "gas",
+      "angle": -180,
+      "energy_Eh": -3619.0677279626602,
+      "wall_s": 144.09,
+      "peak_rss_MiB": 1692.6
+    },
+    {
+      "charge": "neutral",
+      "solvent": "gas",
+      "angle": -60,
+      "energy_Eh": -3619.0702345732752,
+      "wall_s": 75.81,
+      "peak_rss_MiB": 1702
+    }
+  ],
+  "fixed_interrupted": [
+    {
+      "ligand": "BPPSA neutral",
+      "solvent": "CPCM water",
+      "angle": -180,
+      "status": "interrupted_preserved_log"
+    },
+    {
+      "ligand": "BPPSA neutral",
+      "solvent": "CPCM water",
+      "angle": -60,
+      "status": "interrupted_preserved_log"
+    },
+    {
+      "ligand": "M1_45 ether–amide fragment",
+      "solvent": "CPCM water",
+      "angle": -180,
+      "status": "interrupted_preserved_log"
+    },
+    {
+      "ligand": "M1_45 ether–amide fragment",
+      "solvent": "CPCM water",
+      "angle": 0,
+      "status": "interrupted_preserved_log"
+    },
+    {
+      "ligand": "RA11_M_01 biheteroaryl fragment",
+      "solvent": "CPCM water",
+      "angle": -60,
+      "status": "interrupted_preserved_log"
+    },
+    {
+      "ligand": "RA11_M_01 biheteroaryl fragment",
+      "solvent": "CPCM water",
+      "angle": 0,
+      "status": "interrupted_preserved_log"
+    }
+  ],
+  "constrained": [
+    {
+      "angle": -180,
+      "status": "interrupted_preserved_log",
+      "detail": "Started initial SCF; no converged energy/gradient."
+    },
+    {
+      "angle": -60,
+      "status": "error_no_result",
+      "detail": "SIGKILL (-9) after 128.36 s, before first converged SCF and gradient; cause undetermined."
+    }
+  ],
+  "scope": "No optimized DFT torsional energies, no validated barrier or population ranking. Do not mix absolute energies of different charge states or basis sets."
+}
