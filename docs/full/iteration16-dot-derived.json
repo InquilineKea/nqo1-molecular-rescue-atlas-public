@@ -1,0 +1,4208 @@
+{
+  "date": "2027-01-02",
+  "scope": "Dot-led independent Iteration 16. Same-source and box matched intervention branches, 73,144 common coordinate identities for mutation; reduced paired chemical preparation. Historical sampled frames are protocol-matched descriptive only; not causal genotype evidence. Current short runs are restrained 5 ps diagnostic only, no production. All data derived; no raw vendor parameters or local paths.",
+  "A_matched_oxidized": {
+    "scope": "Matched oxidized WT vs P187S preparation from one identical tight P187S parent; mutation-specific new Pro ring coordinates only. Not biological equilibrium or a production-gated result.",
+    "source_sha256": {
+      "dot15_tight_state": "68642f399d5ad3af92ac5b363a9e55538f6bdb3ab7e424c487a0577e6cc079b1",
+      "original_P187S_topology": "56f919133ac559f8343d73a88ed69cd9532c9e0cadfee7c6067d564968356420",
+      "original_P187S_system": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+      "raw_RCSB_5EA2": "5ab8db2968fb8d25fed721f3dfbf400e7d4ebfcf007e197d7879c3ae569e0c8e",
+      "historical_WT_Hvector_reference": "4133d6d811d9027d5a1e5b37e8dea4b9330a21f92f82e48c6df0dfb9321b38a8",
+      "CGenFF_XML": "ba60d0950b1fd2906d3b17535b526c3e5ce743a00c2fcd1d93c3318e5dbde666"
+    },
+    "openmm_version": "8.6.1",
+    "mutations": [
+      {
+        "chain": "A",
+        "raw_crystal_chain": "A",
+        "old": "SER186",
+        "new": "PRO186",
+        "canonical": "P187",
+        "raw_anchor_fit_RMSD_A": 0.07638268430214364,
+        "ring_bonds_A": {
+          "N-CA": 1.4556000149125006,
+          "CA-CB": 1.5557191503448498,
+          "CB-CG": 1.5600300585192404,
+          "CG-CD": 1.5179637676835378,
+          "CD-N": 1.5387740121181317
+        },
+        "new_H_parent_distances_A": {
+          "CG-HG2": 1.1111786535026689,
+          "CG-HG3": 1.1108168165813859,
+          "CD-HD2": 1.1113118374245814,
+          "CD-HD3": 1.111433758709893
+        },
+        "N_neighbor_atom_names": [
+          "C",
+          "CA",
+          "CD"
+        ]
+      },
+      {
+        "chain": "B",
+        "raw_crystal_chain": "C",
+        "old": "SER186",
+        "new": "PRO186",
+        "canonical": "P187",
+        "raw_anchor_fit_RMSD_A": 0.06412466371523862,
+        "ring_bonds_A": {
+          "N-CA": 1.4539301133075466,
+          "CA-CB": 1.55100798744927,
+          "CB-CG": 1.5777745639776972,
+          "CG-CD": 1.5079313644857977,
+          "CD-N": 1.5301124370349097
+        },
+        "new_H_parent_distances_A": {
+          "CG-HG2": 1.1114045168164466,
+          "CG-HG3": 1.1113154367685165,
+          "CD-HD2": 1.1115673618814101,
+          "CD-HD3": 1.111434208579166
+        },
+        "N_neighbor_atom_names": [
+          "C",
+          "CA",
+          "CD"
+        ]
+      }
+    ],
+    "shared_coordinates_preserved": 73144,
+    "max_shared_coordinate_change_nm": 0,
+    "box_vectors_nm": [
+      [
+        9.102214929881828,
+        0,
+        0
+      ],
+      [
+        0,
+        9.102214929881828,
+        0
+      ],
+      [
+        0,
+        0,
+        9.102214929881828
+      ]
+    ],
+    "candidate_stats": {
+      "P187S": {
+        "particles": 73150,
+        "residue_counts": {
+          "MET": 14,
+          "VAL": 28,
+          "GLY": 43,
+          "ARG": 18,
+          "ALA": 50,
+          "LEU": 50,
+          "ILE": 38,
+          "HIS": 15,
+          "SER": 36,
+          "GLU": 34,
+          "THR": 18,
+          "PHE": 34,
+          "ASN": 18,
+          "TYR": 20,
+          "LYS": 46,
+          "TRP": 12,
+          "ASP": 24,
+          "PRO": 25,
+          "GLN": 24,
+          "CYS": 2,
+          "FAD": 2,
+          "HOH": 21378,
+          "NA": 58,
+          "CL": 60
+        },
+        "n_atoms_top": 73150,
+        "n_constraints": 68559,
+        "n_exceptions": 112921,
+        "net_charge_e": 3.972516759986888e-15,
+        "n_force_objects": 10,
+        "force_types": [
+          "HarmonicBondForce",
+          "PeriodicTorsionForce",
+          "CustomTorsionForce",
+          "CMAPTorsionForce",
+          "NonbondedForce",
+          "CustomNonbondedForce",
+          "CustomTorsionForce",
+          "CMMotionRemover",
+          "HarmonicAngleForce",
+          "CustomBondForce"
+        ]
+      },
+      "WT": {
+        "particles": 73156,
+        "residue_counts": {
+          "MET": 14,
+          "VAL": 28,
+          "GLY": 43,
+          "ARG": 18,
+          "ALA": 50,
+          "LEU": 50,
+          "ILE": 38,
+          "HIS": 15,
+          "SER": 34,
+          "GLU": 34,
+          "THR": 18,
+          "PHE": 34,
+          "ASN": 18,
+          "TYR": 20,
+          "LYS": 46,
+          "TRP": 12,
+          "ASP": 24,
+          "PRO": 27,
+          "GLN": 24,
+          "CYS": 2,
+          "FAD": 2,
+          "HOH": 21378,
+          "NA": 58,
+          "CL": 60
+        },
+        "n_atoms_top": 73156,
+        "n_constraints": 68563,
+        "n_exceptions": 112983,
+        "net_charge_e": 4.021089017314239e-15,
+        "n_force_objects": 10,
+        "force_types": [
+          "HarmonicBondForce",
+          "PeriodicTorsionForce",
+          "CustomTorsionForce",
+          "CMAPTorsionForce",
+          "NonbondedForce",
+          "CustomNonbondedForce",
+          "CustomTorsionForce",
+          "CMMotionRemover",
+          "HarmonicAngleForce",
+          "CustomBondForce"
+        ]
+      }
+    },
+    "static": {
+      "P187S": {
+        "energy_kJ_mol": -1171018.515859157,
+        "raw_max_force_kJ_mol_nm": 2718.4159531361033,
+        "raw_component_rms": 598.2102128670808,
+        "raw_FAD_max": 1213.446148624344,
+        "raw_mutation_residue_max": 929.1654514081649,
+        "top_atoms": [
+          {
+            "chain": "5",
+            "res": "HOH",
+            "id": "14872",
+            "atom": "O",
+            "force": 2718.4159531361033
+          },
+          {
+            "chain": "5",
+            "res": "HOH",
+            "id": "1026",
+            "atom": "O",
+            "force": 2340.6440549170948
+          },
+          {
+            "chain": "5",
+            "res": "HOH",
+            "id": "3865",
+            "atom": "O",
+            "force": 2298.747920777523
+          },
+          {
+            "chain": "5",
+            "res": "HOH",
+            "id": "8453",
+            "atom": "O",
+            "force": 2293.632312902919
+          },
+          {
+            "chain": "5",
+            "res": "HOH",
+            "id": "19049",
+            "atom": "O",
+            "force": 2277.9513679137026
+          },
+          {
+            "chain": "5",
+            "res": "HOH",
+            "id": "19886",
+            "atom": "O",
+            "force": 2265.3865280237274
+          }
+        ],
+        "files_sha256": {
+          "positions_nm.npy": "cf8117d2445bb5386bce1560272af1103592fc2c254a9d3557d852f10b00d59e",
+          "state.xml": "929fac1154bebac18fdbdfe2ed57229bc7a538f5e750b418fc94094e2346ed2a",
+          "system.xml": "42a19c3fe22527009b8701070b4dc1d821bdde26356bcd75c7fb33a5af7960ec",
+          "topology.cif": "6719e93ccfdcafa8e1e1a310ec1d72a3aecb021ee49b6644d052ce9722adbc8b"
+        }
+      },
+      "WT": {
+        "energy_kJ_mol": -1170227.2186157496,
+        "raw_max_force_kJ_mol_nm": 24806.855444930305,
+        "raw_component_rms": 602.4012298864034,
+        "raw_FAD_max": 1213.5494305282402,
+        "raw_mutation_residue_max": 19997.18659048352,
+        "top_atoms": [
+          {
+            "chain": "5",
+            "res": "HOH",
+            "id": "8824",
+            "atom": "O",
+            "force": 24806.855444930305
+          },
+          {
+            "chain": "A",
+            "res": "PRO",
+            "id": "186",
+            "atom": "HG3",
+            "force": 19997.18659048352
+          },
+          {
+            "chain": "A",
+            "res": "PRO",
+            "id": "186",
+            "atom": "CG",
+            "force": 3935.9506604117505
+          },
+          {
+            "chain": "A",
+            "res": "PRO",
+            "id": "186",
+            "atom": "CD",
+            "force": 3630.8249226712746
+          },
+          {
+            "chain": "B",
+            "res": "PRO",
+            "id": "186",
+            "atom": "CD",
+            "force": 3491.9356484822774
+          },
+          {
+            "chain": "A",
+            "res": "PRO",
+            "id": "186",
+            "atom": "N",
+            "force": 3005.9797474642714
+          }
+        ],
+        "files_sha256": {
+          "positions_nm.npy": "5163dd53f309bb845384dea633d450d14cc29672bfbaa8387a85880c355aa89e",
+          "state.xml": "8226bdb58cecf89b35a0ac842f2b7d9b17d53c54c92d3a725f7079cc8c21a1c3",
+          "system.xml": "29d7240e6bc1893ce6b4d9505c1620a84ef02f962eefc432c7ce9247c62cb103",
+          "topology.cif": "7a6dc389b47780df9ee4e8f71943d0c72c96c6c837f16afa1255f2b80364abbe"
+        }
+      }
+    },
+    "script_sha256": "595afdacc811861335ff8ffbcd80bc90ec851b10bd6126aa93c204a294b2e8f3",
+    "reload_checks": {
+      "P187S": {
+        "cif_coordinate_max_error_nm": 0.000008543373990322878,
+        "cif_atom_count": 73150,
+        "state_exact_positions": true,
+        "max_constraint_relative_error": 0.0000049929761297695654,
+        "rms_constraint_relative_error": 2.869471908447793e-7,
+        "new_ring_near_contacts": []
+      },
+      "WT": {
+        "cif_coordinate_max_error_nm": 0.000008543373990322878,
+        "cif_atom_count": 73156,
+        "state_exact_positions": true,
+        "max_constraint_relative_error": 0.0005106767609452594,
+        "rms_constraint_relative_error": 0.0000036563454727337413,
+        "new_ring_near_contacts": [
+          {
+            "chain": "A",
+            "atom": "CG",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "8824",
+                "atom": "O",
+                "distance_A": 2.5542779063155945
+              },
+              {
+                "chain": "A",
+                "residue": "GLN",
+                "id": "172",
+                "atom": "HE21",
+                "distance_A": 2.910528179527022
+              },
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "8824",
+                "atom": "H1",
+                "distance_A": 2.9113199936024143
+              }
+            ]
+          },
+          {
+            "chain": "A",
+            "atom": "HG2",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "A",
+                "residue": "GLN",
+                "id": "172",
+                "atom": "HE22",
+                "distance_A": 2.0324884468665023
+              },
+              {
+                "chain": "A",
+                "residue": "GLN",
+                "id": "172",
+                "atom": "HE21",
+                "distance_A": 2.067357830057546
+              },
+              {
+                "chain": "A",
+                "residue": "LEU",
+                "id": "168",
+                "atom": "HD12",
+                "distance_A": 2.3220767305401657
+              }
+            ]
+          },
+          {
+            "chain": "A",
+            "atom": "HG3",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "8824",
+                "atom": "O",
+                "distance_A": 1.7467186143128666
+              },
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "8824",
+                "atom": "H1",
+                "distance_A": 2.1653872674535783
+              },
+              {
+                "chain": "A",
+                "residue": "PRO",
+                "id": "186",
+                "atom": "HD3",
+                "distance_A": 2.346302404044754
+              }
+            ]
+          },
+          {
+            "chain": "A",
+            "atom": "CD",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "A",
+                "residue": "GLU",
+                "id": "185",
+                "atom": "HA",
+                "distance_A": 2.5042157017863484
+              },
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "8824",
+                "atom": "O",
+                "distance_A": 2.602010029741688
+              },
+              {
+                "chain": "A",
+                "residue": "LEU",
+                "id": "220",
+                "atom": "HD11",
+                "distance_A": 2.7120500715699256
+              }
+            ]
+          },
+          {
+            "chain": "A",
+            "atom": "HD2",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "A",
+                "residue": "LEU",
+                "id": "220",
+                "atom": "HD11",
+                "distance_A": 1.9498653357232216
+              },
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "2286",
+                "atom": "H1",
+                "distance_A": 2.3529772546236147
+              },
+              {
+                "chain": "A",
+                "residue": "PRO",
+                "id": "186",
+                "atom": "HG2",
+                "distance_A": 2.3658565576153214
+              }
+            ]
+          },
+          {
+            "chain": "A",
+            "atom": "HD3",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "A",
+                "residue": "GLU",
+                "id": "185",
+                "atom": "HA",
+                "distance_A": 2.127623274429566
+              },
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "8824",
+                "atom": "O",
+                "distance_A": 2.1350714448451353
+              },
+              {
+                "chain": "5",
+                "residue": "HOH",
+                "id": "8824",
+                "atom": "H2",
+                "distance_A": 2.2369728486258174
+              }
+            ]
+          },
+          {
+            "chain": "B",
+            "atom": "CG",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "B",
+                "residue": "ILE",
+                "id": "269",
+                "atom": "HA",
+                "distance_A": 2.435280366438747
+              },
+              {
+                "chain": "B",
+                "residue": "ILE",
+                "id": "269",
+                "atom": "HG13",
+                "distance_A": 2.870532539694442
+              },
+              {
+                "chain": "B",
+                "residue": "LEU",
+                "id": "168",
+                "atom": "HD13",
+                "distance_A": 3.0271559810910453
+              }
+            ]
+          },
+          {
+            "chain": "B",
+            "atom": "HG2",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "B",
+                "residue": "LEU",
+                "id": "168",
+                "atom": "HD13",
+                "distance_A": 2.083249495946022
+              },
+              {
+                "chain": "B",
+                "residue": "ILE",
+                "id": "269",
+                "atom": "HG13",
+                "distance_A": 2.1161399399718848
+              },
+              {
+                "chain": "B",
+                "residue": "LEU",
+                "id": "168",
+                "atom": "HD11",
+                "distance_A": 2.2160548902782997
+              }
+            ]
+          },
+          {
+            "chain": "B",
+            "atom": "HG3",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "B",
+                "residue": "PRO",
+                "id": "186",
+                "atom": "HD3",
+                "distance_A": 2.3969357484189944
+              },
+              {
+                "chain": "B",
+                "residue": "ILE",
+                "id": "269",
+                "atom": "HA",
+                "distance_A": 2.4072359093154234
+              },
+              {
+                "chain": "B",
+                "residue": "ILE",
+                "id": "269",
+                "atom": "HG22",
+                "distance_A": 2.555069768221398
+              }
+            ]
+          },
+          {
+            "chain": "B",
+            "atom": "CD",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "B",
+                "residue": "ILE",
+                "id": "269",
+                "atom": "HA",
+                "distance_A": 2.394906877831449
+              },
+              {
+                "chain": "B",
+                "residue": "PRO",
+                "id": "186",
+                "atom": "HB2",
+                "distance_A": 2.514218806685027
+              },
+              {
+                "chain": "B",
+                "residue": "GLU",
+                "id": "185",
+                "atom": "HA",
+                "distance_A": 2.5142903717139324
+              }
+            ]
+          },
+          {
+            "chain": "B",
+            "atom": "HD2",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "B",
+                "residue": "GLN",
+                "id": "172",
+                "atom": "HE21",
+                "distance_A": 1.980383702740749
+              },
+              {
+                "chain": "B",
+                "residue": "GLN",
+                "id": "268",
+                "atom": "O",
+                "distance_A": 2.1485216422665774
+              },
+              {
+                "chain": "B",
+                "residue": "LEU",
+                "id": "220",
+                "atom": "HD13",
+                "distance_A": 2.1882684227023446
+              }
+            ]
+          },
+          {
+            "chain": "B",
+            "atom": "HD3",
+            "nearest_nonbonded_exclude_12_13": [
+              {
+                "chain": "B",
+                "residue": "ILE",
+                "id": "269",
+                "atom": "HA",
+                "distance_A": 1.797844206628946
+              },
+              {
+                "chain": "B",
+                "residue": "GLU",
+                "id": "185",
+                "atom": "HA",
+                "distance_A": 2.2420280878616916
+              },
+              {
+                "chain": "B",
+                "residue": "PRO",
+                "id": "186",
+                "atom": "HG3",
+                "distance_A": 2.3969357484189944
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "files_sha256_receipt_verified_before_reload": true
+  },
+  "B_paired_reduced": {
+    "scope": "Direct redox-paired P187S model; exact same 5EA2-derived oxidized tight state, topology rebuilt with FADR per CGenFF; noncofactor coordinates and box identical before local relaxation; H vectors from Dot15A independent H-only optimization. Not a redox crystal, not MD. No AGY/source modifications. CPU 2 threads.",
+    "status": "constructed_static",
+    "source_sha256": {
+      "clean_oxidized_holo_tight_state.xml": "68642f399d5ad3af92ac5b363a9e55538f6bdb3ab7e424c487a0577e6cc079b1",
+      "solvated.pdb": "56f919133ac559f8343d73a88ed69cd9532c9e0cadfee7c6067d564968356420",
+      "system.xml": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+      "FAD_CGENFF_candidate.xml": "ba60d0950b1fd2906d3b17535b526c3e5ce743a00c2fcd1d93c3318e5dbde666",
+      "5EA2_A_FADR_H_relax.cif": "29c3f04dd06c27e3977c378624bf49bf042aa31ff959149cc5c77d4c141060f5",
+      "5EA2_C_FADR_H_relax.cif": "a1d8fa05a19849477d9151a313cd1c287e8463b9c35ff21c379584aeee98e95b"
+    },
+    "construction": {
+      "old_atoms": 73150,
+      "new_atoms": 73154,
+      "exact_noncofactor_coordinates": 72982,
+      "exact_noncofactor_max_delta_nm": 0,
+      "cofactor_heavy_atoms_preserved": 106,
+      "added_redox_H": 4,
+      "site_mapping": [
+        {
+          "site": "C",
+          "crystal_site": "C",
+          "geometry": {
+            "C7_C6_A": 1.4001415848539625,
+            "C7_C8_A": 1.411849562876227,
+            "C7_oop_A": 0.027030833539658152,
+            "ring_plane_rms_A": 0.09955380636234373
+          },
+          "hydrogens": [
+            {
+              "h": "H1",
+              "parent": "N1",
+              "bond_A": 1.0045958441084697,
+              "anchor_RMSD_A": 0.051422321926320395,
+              "new_redox_H": true
+            },
+            {
+              "h": "H3",
+              "parent": "N3",
+              "bond_A": 0.9991948959036985,
+              "anchor_RMSD_A": 0.04112452245282255,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5",
+              "parent": "N5",
+              "bond_A": 1.022096365319827,
+              "anchor_RMSD_A": 0.04782024594899,
+              "new_redox_H": true
+            },
+            {
+              "h": "H6",
+              "parent": "C6",
+              "bond_A": 1.078508354163286,
+              "anchor_RMSD_A": 0.047609536384383914,
+              "new_redox_H": false
+            },
+            {
+              "h": "H71",
+              "parent": "C7M",
+              "bond_A": 1.1108345196292746,
+              "anchor_RMSD_A": 0.012684470954335513,
+              "new_redox_H": false
+            },
+            {
+              "h": "H72",
+              "parent": "C7M",
+              "bond_A": 1.1105310846617489,
+              "anchor_RMSD_A": 0.012684470954335513,
+              "new_redox_H": false
+            },
+            {
+              "h": "H73",
+              "parent": "C7M",
+              "bond_A": 1.1106564230219884,
+              "anchor_RMSD_A": 0.012684470954335513,
+              "new_redox_H": false
+            },
+            {
+              "h": "H81",
+              "parent": "C8M",
+              "bond_A": 1.1105930667890913,
+              "anchor_RMSD_A": 0.012923282346327697,
+              "new_redox_H": false
+            },
+            {
+              "h": "H82",
+              "parent": "C8M",
+              "bond_A": 1.112473882839504,
+              "anchor_RMSD_A": 0.012923282346327697,
+              "new_redox_H": false
+            },
+            {
+              "h": "H83",
+              "parent": "C8M",
+              "bond_A": 1.1099217134555037,
+              "anchor_RMSD_A": 0.012923282346327697,
+              "new_redox_H": false
+            },
+            {
+              "h": "H9",
+              "parent": "C9",
+              "bond_A": 1.0794336941192828,
+              "anchor_RMSD_A": 0.019980003378516107,
+              "new_redox_H": false
+            },
+            {
+              "h": "H1'",
+              "parent": "C1'",
+              "bond_A": 1.113740405121406,
+              "anchor_RMSD_A": 0.10423453837290664,
+              "new_redox_H": false
+            },
+            {
+              "h": "H1''",
+              "parent": "C1'",
+              "bond_A": 1.1134086042419453,
+              "anchor_RMSD_A": 0.10423453837290664,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2'",
+              "parent": "C2'",
+              "bond_A": 1.11336636827237,
+              "anchor_RMSD_A": 0.1317542090211689,
+              "new_redox_H": false
+            },
+            {
+              "h": "HO2'",
+              "parent": "O2'",
+              "bond_A": 0.9798992754360015,
+              "anchor_RMSD_A": 0.02078037525486069,
+              "new_redox_H": false
+            },
+            {
+              "h": "H3'",
+              "parent": "C3'",
+              "bond_A": 1.116065280348779,
+              "anchor_RMSD_A": 0.13281753325062656,
+              "new_redox_H": false
+            },
+            {
+              "h": "HO3'",
+              "parent": "O3'",
+              "bond_A": 0.9693534804187793,
+              "anchor_RMSD_A": 0.04394685015500139,
+              "new_redox_H": false
+            },
+            {
+              "h": "H4'",
+              "parent": "C4'",
+              "bond_A": 1.1197691949683204,
+              "anchor_RMSD_A": 0.07373605367917714,
+              "new_redox_H": false
+            },
+            {
+              "h": "HO4'",
+              "parent": "O4'",
+              "bond_A": 0.9761923427275985,
+              "anchor_RMSD_A": 0.03672089522606492,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5'",
+              "parent": "C5'",
+              "bond_A": 1.1134619930648715,
+              "anchor_RMSD_A": 0.10513948776435375,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5''",
+              "parent": "C5'",
+              "bond_A": 1.1190500659041154,
+              "anchor_RMSD_A": 0.10513948776435375,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5B",
+              "parent": "C5B",
+              "bond_A": 1.1160401336869599,
+              "anchor_RMSD_A": 0.09726681495756162,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5BB",
+              "parent": "C5B",
+              "bond_A": 1.1170232271533118,
+              "anchor_RMSD_A": 0.09726681495756162,
+              "new_redox_H": false
+            },
+            {
+              "h": "H4B",
+              "parent": "C4B",
+              "bond_A": 1.1023260180182621,
+              "anchor_RMSD_A": 0.06160596510332525,
+              "new_redox_H": false
+            },
+            {
+              "h": "H1B",
+              "parent": "C1B",
+              "bond_A": 1.104336497631042,
+              "anchor_RMSD_A": 0.07988394182227695,
+              "new_redox_H": false
+            },
+            {
+              "h": "H8",
+              "parent": "C8A",
+              "bond_A": 1.0947344198480282,
+              "anchor_RMSD_A": 0.028068853911077832,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2",
+              "parent": "C2A",
+              "bond_A": 1.093180799319124,
+              "anchor_RMSD_A": 0.03049299093446341,
+              "new_redox_H": false
+            },
+            {
+              "h": "H61",
+              "parent": "N6A",
+              "bond_A": 0.9932684481045412,
+              "anchor_RMSD_A": 0.02479430733660967,
+              "new_redox_H": false
+            },
+            {
+              "h": "H62",
+              "parent": "N6A",
+              "bond_A": 0.9971984757308843,
+              "anchor_RMSD_A": 0.02479430733660967,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2BB",
+              "parent": "C2B",
+              "bond_A": 1.1062635987864675,
+              "anchor_RMSD_A": 0.05367115587654116,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2B",
+              "parent": "O2B",
+              "bond_A": 0.9646652735534734,
+              "anchor_RMSD_A": 0.02106797775242128,
+              "new_redox_H": false
+            },
+            {
+              "h": "H3B",
+              "parent": "C3B",
+              "bond_A": 1.1021683083812548,
+              "anchor_RMSD_A": 0.041361695356937615,
+              "new_redox_H": false
+            },
+            {
+              "h": "H3BB",
+              "parent": "O3B",
+              "bond_A": 0.9621910413218373,
+              "anchor_RMSD_A": 0.014306026130153178,
+              "new_redox_H": false
+            }
+          ]
+        },
+        {
+          "site": "D",
+          "crystal_site": "A",
+          "geometry": {
+            "C7_C6_A": 1.3979550644738792,
+            "C7_C8_A": 1.4110902066759365,
+            "C7_oop_A": 0.015392369487023843,
+            "ring_plane_rms_A": 0.06927035537815593
+          },
+          "hydrogens": [
+            {
+              "h": "H1",
+              "parent": "N1",
+              "bond_A": 1.0044775059701425,
+              "anchor_RMSD_A": 0.06118387577491027,
+              "new_redox_H": true
+            },
+            {
+              "h": "H3",
+              "parent": "N3",
+              "bond_A": 0.9992876162547002,
+              "anchor_RMSD_A": 0.06458275743713136,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5",
+              "parent": "N5",
+              "bond_A": 1.022190931284366,
+              "anchor_RMSD_A": 0.05589826755742014,
+              "new_redox_H": true
+            },
+            {
+              "h": "H6",
+              "parent": "C6",
+              "bond_A": 1.0787520706816758,
+              "anchor_RMSD_A": 0.04843757977445992,
+              "new_redox_H": false
+            },
+            {
+              "h": "H71",
+              "parent": "C7M",
+              "bond_A": 1.1109074038820697,
+              "anchor_RMSD_A": 0.0052299811161439285,
+              "new_redox_H": false
+            },
+            {
+              "h": "H72",
+              "parent": "C7M",
+              "bond_A": 1.1105427231763774,
+              "anchor_RMSD_A": 0.0052299811161439285,
+              "new_redox_H": false
+            },
+            {
+              "h": "H73",
+              "parent": "C7M",
+              "bond_A": 1.1106409951014773,
+              "anchor_RMSD_A": 0.0052299811161439285,
+              "new_redox_H": false
+            },
+            {
+              "h": "H81",
+              "parent": "C8M",
+              "bond_A": 1.1106685824313205,
+              "anchor_RMSD_A": 0.011954013886801016,
+              "new_redox_H": false
+            },
+            {
+              "h": "H82",
+              "parent": "C8M",
+              "bond_A": 1.1124289595295511,
+              "anchor_RMSD_A": 0.011954013886801016,
+              "new_redox_H": false
+            },
+            {
+              "h": "H83",
+              "parent": "C8M",
+              "bond_A": 1.1100393551581846,
+              "anchor_RMSD_A": 0.011954013886801016,
+              "new_redox_H": false
+            },
+            {
+              "h": "H9",
+              "parent": "C9",
+              "bond_A": 1.0792388892177658,
+              "anchor_RMSD_A": 0.03810063200330313,
+              "new_redox_H": false
+            },
+            {
+              "h": "H1'",
+              "parent": "C1'",
+              "bond_A": 1.1139970421863767,
+              "anchor_RMSD_A": 0.08307219305619862,
+              "new_redox_H": false
+            },
+            {
+              "h": "H1''",
+              "parent": "C1'",
+              "bond_A": 1.113271350570021,
+              "anchor_RMSD_A": 0.08307219305619862,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2'",
+              "parent": "C2'",
+              "bond_A": 1.1139603224531824,
+              "anchor_RMSD_A": 0.1132124296898112,
+              "new_redox_H": false
+            },
+            {
+              "h": "HO2'",
+              "parent": "O2'",
+              "bond_A": 0.9783611245342888,
+              "anchor_RMSD_A": 0.017209325174820576,
+              "new_redox_H": false
+            },
+            {
+              "h": "H3'",
+              "parent": "C3'",
+              "bond_A": 1.1164943797440292,
+              "anchor_RMSD_A": 0.15847584726368405,
+              "new_redox_H": false
+            },
+            {
+              "h": "HO3'",
+              "parent": "O3'",
+              "bond_A": 0.9679551487543216,
+              "anchor_RMSD_A": 0.027504693339856952,
+              "new_redox_H": false
+            },
+            {
+              "h": "H4'",
+              "parent": "C4'",
+              "bond_A": 1.1189301005871655,
+              "anchor_RMSD_A": 0.09115899218963919,
+              "new_redox_H": false
+            },
+            {
+              "h": "HO4'",
+              "parent": "O4'",
+              "bond_A": 0.9762742647432661,
+              "anchor_RMSD_A": 0.02574743606944629,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5'",
+              "parent": "C5'",
+              "bond_A": 1.113939756001194,
+              "anchor_RMSD_A": 0.20101616931614777,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5''",
+              "parent": "C5'",
+              "bond_A": 1.1203491687862301,
+              "anchor_RMSD_A": 0.20101616931614777,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5B",
+              "parent": "C5B",
+              "bond_A": 1.1147412794007399,
+              "anchor_RMSD_A": 0.12864337270245568,
+              "new_redox_H": false
+            },
+            {
+              "h": "H5BB",
+              "parent": "C5B",
+              "bond_A": 1.1174663037425363,
+              "anchor_RMSD_A": 0.12864337270245568,
+              "new_redox_H": false
+            },
+            {
+              "h": "H4B",
+              "parent": "C4B",
+              "bond_A": 1.1033960168497985,
+              "anchor_RMSD_A": 0.08885718710649598,
+              "new_redox_H": false
+            },
+            {
+              "h": "H1B",
+              "parent": "C1B",
+              "bond_A": 1.1045436750079203,
+              "anchor_RMSD_A": 0.0970279406401439,
+              "new_redox_H": false
+            },
+            {
+              "h": "H8",
+              "parent": "C8A",
+              "bond_A": 1.0944532561969005,
+              "anchor_RMSD_A": 0.04500919221438607,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2",
+              "parent": "C2A",
+              "bond_A": 1.093162426174629,
+              "anchor_RMSD_A": 0.031148669272200724,
+              "new_redox_H": false
+            },
+            {
+              "h": "H61",
+              "parent": "N6A",
+              "bond_A": 0.9934310695765449,
+              "anchor_RMSD_A": 0.009314898462523093,
+              "new_redox_H": false
+            },
+            {
+              "h": "H62",
+              "parent": "N6A",
+              "bond_A": 0.9971196568115581,
+              "anchor_RMSD_A": 0.009314898462523093,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2BB",
+              "parent": "C2B",
+              "bond_A": 1.1044374540914468,
+              "anchor_RMSD_A": 0.0694210731443077,
+              "new_redox_H": false
+            },
+            {
+              "h": "H2B",
+              "parent": "O2B",
+              "bond_A": 0.9664157800863987,
+              "anchor_RMSD_A": 0.029895645197100022,
+              "new_redox_H": false
+            },
+            {
+              "h": "H3B",
+              "parent": "C3B",
+              "bond_A": 1.1021037746056386,
+              "anchor_RMSD_A": 0.09351925079745581,
+              "new_redox_H": false
+            },
+            {
+              "h": "H3BB",
+              "parent": "O3B",
+              "bond_A": 0.9618915167522789,
+              "anchor_RMSD_A": 0.020359231292235505,
+              "new_redox_H": false
+            }
+          ]
+        }
+      ],
+      "box_nm": [
+        [
+          9.102214929881828,
+          0,
+          0
+        ],
+        [
+          0,
+          9.102214929881828,
+          0
+        ],
+        [
+          0,
+          0,
+          9.102214929881828
+        ]
+      ],
+      "source_counts": {
+        "MET": 14,
+        "VAL": 28,
+        "GLY": 43,
+        "ARG": 18,
+        "ALA": 50,
+        "LEU": 50,
+        "ILE": 38,
+        "HIS": 15,
+        "SER": 36,
+        "GLU": 34,
+        "THR": 18,
+        "PHE": 34,
+        "ASN": 18,
+        "TYR": 20,
+        "LYS": 46,
+        "TRP": 12,
+        "ASP": 24,
+        "PRO": 25,
+        "GLN": 24,
+        "CYS": 2,
+        "FAD": 2,
+        "HOH": 21378,
+        "NA": 58,
+        "CL": 60,
+        "FADR": 0
+      },
+      "new_counts": {
+        "MET": 14,
+        "VAL": 28,
+        "GLY": 43,
+        "ARG": 18,
+        "ALA": 50,
+        "LEU": 50,
+        "ILE": 38,
+        "HIS": 15,
+        "SER": 36,
+        "GLU": 34,
+        "THR": 18,
+        "PHE": 34,
+        "ASN": 18,
+        "TYR": 20,
+        "LYS": 46,
+        "TRP": 12,
+        "ASP": 24,
+        "PRO": 25,
+        "GLN": 24,
+        "CYS": 2,
+        "FADR": 2,
+        "HOH": 21378,
+        "NA": 58,
+        "CL": 60
+      }
+    },
+    "topology": {
+      "atoms": 73154,
+      "constraints": 68563,
+      "exceptions": 112949,
+      "charge_e": 3.774758283725532e-15,
+      "cofactor_charge_e": {
+        "C": -2.000000000000001,
+        "D": -2.000000000000001
+      },
+      "force_names": [
+        "HarmonicBondForce",
+        "PeriodicTorsionForce",
+        "CustomTorsionForce",
+        "CMAPTorsionForce",
+        "NonbondedForce",
+        "LennardJones",
+        "CustomTorsionForce",
+        "CMMotionRemover",
+        "HarmonicAngleForce",
+        "LennardJones14"
+      ],
+      "FADR_bonds_per_site": 91
+    },
+    "cif_readback_max_coord_error_nm": 0.000004999994922982864,
+    "metrics": [
+      {
+        "stage": "exact_paired_input",
+        "energy_kJ_mol": -1171077.242604505,
+        "max_force_kJ_mol_nm": 6713.58197264296,
+        "rms_component_force_kJ_mol_nm": 598.9903072896125,
+        "max_FADR_force_kJ_mol_nm": 6713.58197264296,
+        "top_force_atoms": [
+          {
+            "site": "D",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C10",
+            "force_kJ_mol_nm": 6713.58197264296
+          },
+          {
+            "site": "C",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C10",
+            "force_kJ_mol_nm": 6703.0456237634535
+          },
+          {
+            "site": "C",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C4X",
+            "force_kJ_mol_nm": 3716.519698158187
+          },
+          {
+            "site": "D",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C4X",
+            "force_kJ_mol_nm": 3715.812652627608
+          },
+          {
+            "site": "C",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "N10",
+            "force_kJ_mol_nm": 3216.8494834439525
+          }
+        ],
+        "sites": {
+          "C": {
+            "C7_C6_A": 1.4001415848539625,
+            "C7_C8_A": 1.411849562876227,
+            "C7_oop_A": 0.027030833539658152,
+            "ring_plane_rms_A": 0.09955380636234373,
+            "H1_N1_A": 1.0045958441084697,
+            "H5_N5_A": 1.022096365319827
+          },
+          "D": {
+            "C7_C6_A": 1.3979550644738792,
+            "C7_C8_A": 1.4110902066759365,
+            "C7_oop_A": 0.015392369487023843,
+            "ring_plane_rms_A": 0.06927035537815593,
+            "H1_N1_A": 1.0044775059701425,
+            "H5_N5_A": 1.022190931284366
+          }
+        },
+        "finite": true
+      },
+      {
+        "stage": "minimization_100_iter_cap_tolerance100",
+        "energy_kJ_mol": -1171121.740523296,
+        "max_force_kJ_mol_nm": 4934.280931893092,
+        "rms_component_force_kJ_mol_nm": 598.6450127564597,
+        "max_FADR_force_kJ_mol_nm": 4934.280931893092,
+        "top_force_atoms": [
+          {
+            "site": "D",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C10",
+            "force_kJ_mol_nm": 4934.280931893092
+          },
+          {
+            "site": "C",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C10",
+            "force_kJ_mol_nm": 4922.355391913976
+          },
+          {
+            "site": "D",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C4X",
+            "force_kJ_mol_nm": 2858.4974101666885
+          },
+          {
+            "site": "C",
+            "residue": "FADR",
+            "resid": "1",
+            "name": "C4X",
+            "force_kJ_mol_nm": 2847.4277248598733
+          },
+          {
+            "site": "5",
+            "residue": "HOH",
+            "resid": "14872",
+            "name": "O",
+            "force_kJ_mol_nm": 2720.9837851055786
+          }
+        ],
+        "sites": {
+          "C": {
+            "C7_C6_A": 1.3999207982170034,
+            "C7_C8_A": 1.4121617646439946,
+            "C7_oop_A": 0.02712091635659478,
+            "ring_plane_rms_A": 0.09966557887819279,
+            "H1_N1_A": 1.0100000000006326,
+            "H5_N5_A": 1.0190000000615997
+          },
+          "D": {
+            "C7_C6_A": 1.3979466809840186,
+            "C7_C8_A": 1.4110005578074611,
+            "C7_oop_A": 0.015468258877619203,
+            "ring_plane_rms_A": 0.06909198360254759,
+            "H1_N1_A": 1.0100000000015725,
+            "H5_N5_A": 1.019000000093077
+          }
+        },
+        "finite": true
+      }
+    ],
+    "minimization_elapsed_s": 187.82800000003772,
+    "output_sha256": {
+      "paired_reduced_input.cif": "91223d0b9fb1e1b5b072b107203507bd2f002c26f6531171f7314ce1008067b2",
+      "paired_reduced_input_positions_nm.npy": "2a336ab82349df758da0d3af6dd24603390272c6773cfa125084b31f38d3ffad",
+      "paired_reduced_system.xml": "b574fa3b806a3f5406738ed992bb0479446a95443c91f76f4bf65bf3339e9c79",
+      "paired_reduced_initial_state.xml": "20f07618067ad18017a393f891635070fd3e96c34d5b76cd064f5121c2209221",
+      "paired_reduced_minimized_state.xml": "4cf59fbf04c7339c0354e6eb8db235b3c0fd54b08c27a2a8815d453b5b30dd62"
+    }
+  },
+  "B_parameter_equivalence": {
+    "scope": "Read-only mapped parameter audit; direct same-family parameter equivalence of untouched protein/solvent in generated paired reduced model. Independent CHARMM template atom charges. Not independent MD engine.",
+    "noncofactor_atoms": 72982,
+    "noncofactor_max_nb_parameter_abs_diff_q_nm_kJ_mol": [
+      0,
+      0,
+      0
+    ],
+    "noncofactor_mass_max_abs_diff_dalton": 0,
+    "noncofactor_exception_pair_count": 112031,
+    "noncofactor_exception_param_max_diff": 0,
+    "noncofactor_lj_used_type_count": 36,
+    "noncofactor_lj_table_max_abs_diff": {
+      "acoef": 0,
+      "bcoef": 0
+    },
+    "FADR_native_template_charge_max_abs_diff_e": {
+      "C": 0,
+      "D": 0
+    }
+  },
+  "B_bonded_equivalence": {
+    "scope": "Mapped noncofactor bonded interactions and constraints, including CMAP grid coefficients; terms and parameters match exactly if exact=true. Same source parameter family.",
+    "results": [
+      {
+        "name": "HarmonicBondForce",
+        "index": 0,
+        "count0": 12173,
+        "count1": 12173,
+        "exact": true
+      },
+      {
+        "name": "HarmonicAngleForce",
+        "index": 0,
+        "count0": 16017,
+        "count1": 16017,
+        "exact": true
+      },
+      {
+        "name": "PeriodicTorsionForce",
+        "index": 0,
+        "count0": 22564,
+        "count1": 22564,
+        "exact": true
+      },
+      {
+        "name": "CustomTorsionForce",
+        "index": 0,
+        "count0": 1335,
+        "count1": 1335,
+        "exact": true
+      },
+      {
+        "name": "CustomTorsionForce",
+        "index": 1,
+        "count0": 0,
+        "count1": 0,
+        "exact": true
+      },
+      {
+        "name": "LennardJones14",
+        "index": 0,
+        "count0": 23034,
+        "count1": 23034,
+        "exact": true
+      },
+      {
+        "name": "constraints",
+        "count0": 68497,
+        "count1": 68497,
+        "exact": true
+      },
+      {
+        "name": "CMAP torsions including map coefficients",
+        "count0": 545,
+        "count1": 545,
+        "exact": true
+      }
+    ]
+  },
+  "B_hydrogen_contacts": {
+    "initial": [
+      {
+        "site": "C",
+        "hydrogen": "H1",
+        "parent_bond_A": 1.0045958441084701,
+        "nearest_protein_H_A": 1.4198038454153916,
+        "neighbor": {
+          "chain": "B",
+          "res": "GLY",
+          "resid": "149",
+          "atom": "H"
+        }
+      },
+      {
+        "site": "C",
+        "hydrogen": "H5",
+        "parent_bond_A": 1.0220963653198267,
+        "nearest_protein_H_A": 1.3419433934118814,
+        "neighbor": {
+          "chain": "B",
+          "res": "TRP",
+          "resid": "105",
+          "atom": "H"
+        }
+      },
+      {
+        "site": "D",
+        "hydrogen": "H1",
+        "parent_bond_A": 1.0044775059701436,
+        "nearest_protein_H_A": 1.5349353914542956,
+        "neighbor": {
+          "chain": "A",
+          "res": "GLY",
+          "resid": "149",
+          "atom": "H"
+        }
+      },
+      {
+        "site": "D",
+        "hydrogen": "H5",
+        "parent_bond_A": 1.0221909312843664,
+        "nearest_protein_H_A": 1.137441823635465,
+        "neighbor": {
+          "chain": "A",
+          "res": "TRP",
+          "resid": "105",
+          "atom": "H"
+        }
+      }
+    ],
+    "matched_minimized": [
+      {
+        "site": "C",
+        "hydrogen": "H1",
+        "parent_bond_A": 1.009999880838715,
+        "nearest_protein_H_A": 2.139816582157217,
+        "neighbor": {
+          "chain": "B",
+          "res": "GLY",
+          "resid": "149",
+          "atom": "H"
+        }
+      },
+      {
+        "site": "C",
+        "hydrogen": "H5",
+        "parent_bond_A": 1.0190036814944756,
+        "nearest_protein_H_A": 2.382125215300866,
+        "neighbor": {
+          "chain": "B",
+          "res": "TRP",
+          "resid": "105",
+          "atom": "H"
+        }
+      },
+      {
+        "site": "D",
+        "hydrogen": "H1",
+        "parent_bond_A": 1.0099999901573995,
+        "nearest_protein_H_A": 2.0466818921738286,
+        "neighbor": {
+          "chain": "A",
+          "res": "GLY",
+          "resid": "149",
+          "atom": "H"
+        }
+      },
+      {
+        "site": "D",
+        "hydrogen": "H5",
+        "parent_bond_A": 1.0190027593184936,
+        "nearest_protein_H_A": 2.5960637770171955,
+        "neighbor": {
+          "chain": "A",
+          "res": "TRP",
+          "resid": "105",
+          "atom": "H"
+        }
+      }
+    ]
+  },
+  "C_historical": {
+    "scope": "Descriptive aggregate of correlated site observations; denominators are samples, not independent replicates. Site-paired source-seed median differences are protocol-matched only, not causal. No p-values or IID frame confidence intervals. Longest streak means consecutive saved samples, not inferred physical duration.",
+    "historical_aggregate": [
+      {
+        "redox": "oxidized",
+        "genotype": "WT_holo",
+        "sampled_sites": 160,
+        "n_either_bond_gt_1p42": 94,
+        "n_oop_gt_0p08": 35,
+        "n_bond_ge1p55": 0,
+        "n_oop_ge0p25": 0,
+        "max_bond_A": 1.4921119410114352,
+        "oop_median_A": 0.04021924368278948,
+        "oop_p95_A": 0.13257261315479943,
+        "oop_max_A": 0.16806807566910797,
+        "ring_median_A": 0.11854450744289599,
+        "median_contact_retention": 0.6423357664233577
+      },
+      {
+        "redox": "oxidized",
+        "genotype": "P187S_5EA2_holo",
+        "sampled_sites": 160,
+        "n_either_bond_gt_1p42": 94,
+        "n_oop_gt_0p08": 30,
+        "n_bond_ge1p55": 0,
+        "n_oop_ge0p25": 0,
+        "max_bond_A": 1.487693237526542,
+        "oop_median_A": 0.03880975474888546,
+        "oop_p95_A": 0.10795431542074796,
+        "oop_max_A": 0.17618174064860972,
+        "ring_median_A": 0.11154836149685504,
+        "median_contact_retention": 0.6050955414012739
+      },
+      {
+        "redox": "reduced",
+        "genotype": "WT_holo",
+        "sampled_sites": 160,
+        "n_either_bond_gt_1p42": 102,
+        "n_oop_gt_0p08": 25,
+        "n_bond_ge1p55": 0,
+        "n_oop_ge0p25": 0,
+        "max_bond_A": 1.4833750938458652,
+        "oop_median_A": 0.04165151752084724,
+        "oop_p95_A": 0.11956685618088335,
+        "oop_max_A": 0.1536038013945027,
+        "ring_median_A": 0.18636596428745691,
+        "median_contact_retention": 0.5691056910569106
+      },
+      {
+        "redox": "reduced",
+        "genotype": "P187S_5EA2_holo",
+        "sampled_sites": 160,
+        "n_either_bond_gt_1p42": 88,
+        "n_oop_gt_0p08": 26,
+        "n_bond_ge1p55": 0,
+        "n_oop_ge0p25": 0,
+        "max_bond_A": 1.4826333222523531,
+        "oop_median_A": 0.037117303641897595,
+        "oop_p95_A": 0.1035890430360239,
+        "oop_max_A": 0.22504888464646072,
+        "ring_median_A": 0.19528401029937148,
+        "median_contact_retention": 0.5701754385964912
+      }
+    ],
+    "historical_seed_site_deltas": [
+      {
+        "redox": "oxidized",
+        "seed": 12217,
+        "site": "C",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": -0.010362273239975961,
+            "first_half": -0.018338392131139747,
+            "last_half": -0.006559769159124151
+          },
+          "C7_C8_A": {
+            "full": 0.0011464431125196572,
+            "first_half": 0.007883398197341851,
+            "last_half": -0.0006079865747976587
+          },
+          "C7_oop_A": {
+            "full": 0.0009339795050372496,
+            "first_half": 0.009457973631169785,
+            "last_half": -0.01453914516167365
+          },
+          "ring_rmsd_A": {
+            "full": 0.018999582734449627,
+            "first_half": 0.03492601804071255,
+            "last_half": -0.012919281356288337
+          },
+          "ref_native_pair_retention": {
+            "full": 0.10179459761030263,
+            "first_half": 0.09502998744711522,
+            "last_half": 0.10902412943419038
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": -0.3306814081460602,
+            "first_half": -0.19514266107962275,
+            "last_half": -0.45958049460739325
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 9,
+            "oop_above_0p08": 2
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 7,
+            "oop_above_0p08": 3
+          }
+        }
+      },
+      {
+        "redox": "oxidized",
+        "seed": 12217,
+        "site": "D",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": -0.002705080769268342,
+            "first_half": -0.0026888871915971,
+            "last_half": -0.00272417720589635
+          },
+          "C7_C8_A": {
+            "full": 0.006020117139961201,
+            "first_half": 0.011450786851060268,
+            "last_half": -0.001628946539187659
+          },
+          "C7_oop_A": {
+            "full": -0.00800532876992037,
+            "first_half": -0.008965818051705515,
+            "last_half": -0.005100666372881625
+          },
+          "ring_rmsd_A": {
+            "full": 0.004857066444930613,
+            "first_half": -0.038965315694655445,
+            "last_half": 0.02201939336771372
+          },
+          "ref_native_pair_retention": {
+            "full": 0.00817980840088428,
+            "first_half": 0.000036845983787836545,
+            "last_half": -0.000626381724392111
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": -0.09038095035108684,
+            "first_half": -0.04741685399599893,
+            "last_half": -0.07457879403134082
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 6,
+            "oop_above_0p08": 2
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 4,
+            "oop_above_0p08": 1
+          }
+        }
+      },
+      {
+        "redox": "oxidized",
+        "seed": 84743,
+        "site": "C",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": -0.00556589075241698,
+            "first_half": 0.0033344630905012274,
+            "last_half": -0.011194828175089322
+          },
+          "C7_C8_A": {
+            "full": -0.00677584626996075,
+            "first_half": -0.010914244167500753,
+            "last_half": -0.00319176914683017
+          },
+          "C7_oop_A": {
+            "full": 0.015157455486126993,
+            "first_half": 0.022220407202280815,
+            "last_half": 0.009991324507709592
+          },
+          "ring_rmsd_A": {
+            "full": -0.02069807579400651,
+            "first_half": -0.02171620175768199,
+            "last_half": 0.011871942081205289
+          },
+          "ref_native_pair_retention": {
+            "full": 0.05341949881444974,
+            "first_half": 0.06436840392393883,
+            "last_half": 0.04293551536566087
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": 0.0012715950125223863,
+            "first_half": 0.06294085430594487,
+            "last_half": -0.025929239113120617
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 3,
+            "oop_above_0p08": 3
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 5,
+            "oop_above_0p08": 1
+          }
+        }
+      },
+      {
+        "redox": "oxidized",
+        "seed": 84743,
+        "site": "D",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": 0.0077339854180782375,
+            "first_half": 0.005050723912014332,
+            "last_half": 0.005715104812443528
+          },
+          "C7_C8_A": {
+            "full": -0.011366243353907457,
+            "first_half": -0.008114135365171471,
+            "last_half": -0.011495330486504418
+          },
+          "C7_oop_A": {
+            "full": 0.002783800241493835,
+            "first_half": -0.0056234932944372595,
+            "last_half": 0.018607027411480122
+          },
+          "ring_rmsd_A": {
+            "full": 0.02605939383755565,
+            "first_half": 0.02907311477339805,
+            "last_half": 0.027482829990932045
+          },
+          "ref_native_pair_retention": {
+            "full": -0.017686072218128235,
+            "first_half": -0.022254974207811418,
+            "last_half": -0.01322770817980845
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": 0.03507814803801057,
+            "first_half": -0.08575888882206817,
+            "last_half": 0.11628315367438813
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 3,
+            "oop_above_0p08": 2
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 7,
+            "oop_above_0p08": 3
+          }
+        }
+      },
+      {
+        "redox": "reduced",
+        "seed": 12217,
+        "site": "C",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": 0.01046506515147283,
+            "first_half": 0.0017117631336278638,
+            "last_half": 0.016083761330249136
+          },
+          "C7_C8_A": {
+            "full": 0.002235830493056312,
+            "first_half": -0.010379856383913921,
+            "last_half": 0.011945026300251627
+          },
+          "C7_oop_A": {
+            "full": 0.006301039178390241,
+            "first_half": 0.005703392380466618,
+            "last_half": 0.007988029284341391
+          },
+          "ring_rmsd_A": {
+            "full": -0.03505768180870353,
+            "first_half": -0.03505768180870353,
+            "last_half": -0.029795670007858738
+          },
+          "ref_native_pair_retention": {
+            "full": -0.015671378980731454,
+            "first_half": -0.015671378980731454,
+            "last_half": -0.008577753182069658
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": 0.0263717273563997,
+            "first_half": 0.03285073638195857,
+            "last_half": 0.01701441942053994
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 7,
+            "oop_above_0p08": 1
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 5,
+            "oop_above_0p08": 3
+          }
+        }
+      },
+      {
+        "redox": "reduced",
+        "seed": 12217,
+        "site": "D",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": 0.01104307456940301,
+            "first_half": 0.008024446005054475,
+            "last_half": 0.012570643624046252
+          },
+          "C7_C8_A": {
+            "full": 0.01183095817554225,
+            "first_half": 0.006071146969747865,
+            "last_half": 0.019415709377520685
+          },
+          "C7_oop_A": {
+            "full": 0.015331511236438743,
+            "first_half": 0.03300677533073066,
+            "last_half": 0.005802090913172506
+          },
+          "ring_rmsd_A": {
+            "full": -0.013702582776918826,
+            "first_half": 0.04234323907748061,
+            "last_half": -0.03988855420786899
+          },
+          "ref_native_pair_retention": {
+            "full": 0.023962344886606757,
+            "first_half": -0.010483525887890477,
+            "last_half": 0.04118528027385526
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": -0.1435418216265678,
+            "first_half": -0.12655352979936407,
+            "last_half": -0.14269793394461217
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 5,
+            "oop_above_0p08": 2
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 4,
+            "oop_above_0p08": 2
+          }
+        }
+      },
+      {
+        "redox": "reduced",
+        "seed": 84743,
+        "site": "C",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": -0.005408800055474616,
+            "first_half": -0.01069967695914431,
+            "last_half": 0.005252768898160731
+          },
+          "C7_C8_A": {
+            "full": -0.0019121894411755491,
+            "first_half": 0.010130091499755078,
+            "last_half": -0.01177220223777331
+          },
+          "C7_oop_A": {
+            "full": -0.005718826491753537,
+            "first_half": -0.022184887988234675,
+            "last_half": 0.013603591312513194
+          },
+          "ring_rmsd_A": {
+            "full": -0.03414513485946924,
+            "first_half": -0.08595489936237755,
+            "last_half": 0.0077862870902633
+          },
+          "ref_native_pair_retention": {
+            "full": 0.033279669970317505,
+            "first_half": 0.026387281782965344,
+            "last_half": 0.011495698546058253
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": -0.2689251190163757,
+            "first_half": -0.20209131350041365,
+            "last_half": -0.40743782187616717
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 4,
+            "oop_above_0p08": 1
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 7,
+            "oop_above_0p08": 1
+          }
+        }
+      },
+      {
+        "redox": "reduced",
+        "seed": 84743,
+        "site": "D",
+        "paired_median_WT_minus_P187S": {
+          "C7_C6_A": {
+            "full": -0.0012825013002766283,
+            "first_half": -0.0037639027685423265,
+            "last_half": 0.0026327293017003317
+          },
+          "C7_C8_A": {
+            "full": 0.006044216046327211,
+            "first_half": 0.001389968644424755,
+            "last_half": 0.007130206207790923
+          },
+          "C7_oop_A": {
+            "full": -0.006244075207085954,
+            "first_half": 0.008208172542739187,
+            "last_half": -0.011344446141976827
+          },
+          "ring_rmsd_A": {
+            "full": 0.0561661154670163,
+            "first_half": -0.01967153232529545,
+            "last_half": 0.08237941517813901
+          },
+          "ref_native_pair_retention": {
+            "full": -0.045250320924261844,
+            "first_half": 0.004492939666238871,
+            "last_half": -0.08750534873769789
+          },
+          "fad_heavy_RMSD_after_core_align_A": {
+            "full": 0.14472264397202994,
+            "first_half": 0.05425730151449448,
+            "last_half": 0.15475998414730596
+          }
+        },
+        "longest_sample_streak_by_model": {
+          "WT_holo": {
+            "any_bond_above_1p42": 7,
+            "oop_above_0p08": 1
+          },
+          "P187S_5EA2_holo": {
+            "any_bond_above_1p42": 5,
+            "oop_above_0p08": 2
+          }
+        }
+      }
+    ]
+  },
+  "D_independent_bonded": {
+    "scope": "independent NumPy term evaluator for selected full-system bonded/CMAP/1-4 LJ at exact coordinates. Same force-field parameters; not independent full-system MD, standard LJ/NBFIX/PME or chemical validation. Gradients via vectorized local central finite differences.",
+    "schema_version": 1,
+    "system_sha256": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+    "n_particles": 73150,
+    "force_classes": [
+      {
+        "xml_index": 0,
+        "name": "HarmonicBondForce",
+        "terms": 12479
+      },
+      {
+        "xml_index": 1,
+        "name": "PeriodicTorsionForce",
+        "terms": 23050
+      },
+      {
+        "xml_index": 2,
+        "name": "CustomTorsionForce",
+        "terms": 1341
+      },
+      {
+        "xml_index": 3,
+        "name": "CMAPTorsionForce",
+        "terms": 545
+      },
+      {
+        "xml_index": 6,
+        "name": "CustomTorsionForce",
+        "terms": 6
+      },
+      {
+        "xml_index": 8,
+        "name": "HarmonicAngleForce",
+        "terms": 16327
+      },
+      {
+        "xml_index": 9,
+        "name": "LennardJones14",
+        "terms": 23436
+      }
+    ],
+    "state_metrics": [
+      {
+        "stage": "historical_initial",
+        "state_sha256": "e3a4dc321937118dcae0b5ad62c42ad2607ec2484c6854990d4230993ae4abf5",
+        "term_comparisons": [
+          {
+            "xml_index": 0,
+            "name": "HarmonicBondForce",
+            "terms": 12479,
+            "energy_ref_kJ_mol": 9055.986583476677,
+            "energy_independent_kJ_mol": 9055.986583476693,
+            "delta_energy_kJ_mol": 1.6370904631912708e-11,
+            "force_rel_L2": 6.346204468443712e-10,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000030776891499663732,
+            "finite_diff_halving_rel_L2": 5.053922578828031e-10
+          },
+          {
+            "xml_index": 1,
+            "name": "PeriodicTorsionForce",
+            "terms": 23050,
+            "energy_ref_kJ_mol": 27178.47327601411,
+            "energy_independent_kJ_mol": 27178.47327601417,
+            "delta_energy_kJ_mol": 6.184563972055912e-11,
+            "force_rel_L2": 3.685609591830766e-10,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000012930265064196053,
+            "finite_diff_halving_rel_L2": 3.159877975504654e-10
+          },
+          {
+            "xml_index": 2,
+            "name": "CustomTorsionForce",
+            "terms": 1341,
+            "energy_ref_kJ_mol": 819.3821698474846,
+            "energy_independent_kJ_mol": 819.3821698474852,
+            "delta_energy_kJ_mol": 5.684341886080801e-13,
+            "force_rel_L2": 1.2847978664757089e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000015493425360747859,
+            "finite_diff_halving_rel_L2": 9.663062068221793e-10
+          },
+          {
+            "xml_index": 3,
+            "name": "CMAPTorsionForce",
+            "terms": 545,
+            "energy_ref_kJ_mol": -692.0015284305949,
+            "energy_independent_kJ_mol": -692.0015284305929,
+            "delta_energy_kJ_mol": 2.0463630789890885e-12,
+            "force_rel_L2": 1.607951956788167e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000023455080156542777,
+            "finite_diff_halving_rel_L2": 1.2312632665482361e-9
+          },
+          {
+            "xml_index": 6,
+            "name": "CustomTorsionForce",
+            "terms": 6,
+            "energy_ref_kJ_mol": 0.5749938565270157,
+            "energy_independent_kJ_mol": 0.5749938565270183,
+            "delta_energy_kJ_mol": 2.55351295663786e-15,
+            "force_rel_L2": 2.3472381832513455e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000010319203181021573,
+            "finite_diff_halving_rel_L2": 1.763083414219298e-9
+          },
+          {
+            "xml_index": 8,
+            "name": "HarmonicAngleForce",
+            "terms": 16327,
+            "energy_ref_kJ_mol": 21665.07176788545,
+            "energy_independent_kJ_mol": 21665.071767885336,
+            "delta_energy_kJ_mol": -1.127773430198431e-10,
+            "force_rel_L2": 4.661188354971844e-10,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000016187021724424876,
+            "finite_diff_halving_rel_L2": 3.787960415016197e-10
+          },
+          {
+            "xml_index": 9,
+            "name": "LennardJones14",
+            "terms": 23436,
+            "energy_ref_kJ_mol": 8490.278630720306,
+            "energy_independent_kJ_mol": 8490.278630720299,
+            "delta_energy_kJ_mol": -7.275957614183426e-12,
+            "force_rel_L2": 2.975269316058711e-10,
+            "force_max_atom_delta_kJ_mol_nm": 6.263748067519798e-7,
+            "finite_diff_halving_rel_L2": 2.394094402070459e-10
+          }
+        ],
+        "elapsed_seconds": 1.125
+      },
+      {
+        "stage": "historical_minimized",
+        "state_sha256": "94c1ffb0154a76ad137a7121c3c1de2ea167e1ef0f2a179b7940bcae09591217",
+        "term_comparisons": [
+          {
+            "xml_index": 0,
+            "name": "HarmonicBondForce",
+            "terms": 12479,
+            "energy_ref_kJ_mol": 2795.6332663743297,
+            "energy_independent_kJ_mol": 2795.6332663743287,
+            "delta_energy_kJ_mol": -9.094947017729282e-13,
+            "force_rel_L2": 1.1777154876337096e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000015416413463955447,
+            "finite_diff_halving_rel_L2": 8.93059700480251e-10
+          },
+          {
+            "xml_index": 1,
+            "name": "PeriodicTorsionForce",
+            "terms": 23050,
+            "energy_ref_kJ_mol": 21144.1966184823,
+            "energy_independent_kJ_mol": 21144.196618482194,
+            "delta_energy_kJ_mol": -1.0550138540565968e-10,
+            "force_rel_L2": 4.99817144029149e-10,
+            "force_max_atom_delta_kJ_mol_nm": 4.212536314135753e-7,
+            "finite_diff_halving_rel_L2": 4.0401016671576087e-10
+          },
+          {
+            "xml_index": 2,
+            "name": "CustomTorsionForce",
+            "terms": 1341,
+            "energy_ref_kJ_mol": 305.4138819370825,
+            "energy_independent_kJ_mol": 305.41388193708275,
+            "delta_energy_kJ_mol": 2.2737367544323206e-13,
+            "force_rel_L2": 2.003660771083965e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000014691886149031703,
+            "finite_diff_halving_rel_L2": 1.5054347953812008e-9
+          },
+          {
+            "xml_index": 3,
+            "name": "CMAPTorsionForce",
+            "terms": 545,
+            "energy_ref_kJ_mol": -1100.6429051385308,
+            "energy_independent_kJ_mol": -1100.6429051385276,
+            "delta_energy_kJ_mol": 3.183231456205249e-12,
+            "force_rel_L2": 1.9316699610640347e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000018294442623442251,
+            "finite_diff_halving_rel_L2": 1.4716049606966279e-9
+          },
+          {
+            "xml_index": 6,
+            "name": "CustomTorsionForce",
+            "terms": 6,
+            "energy_ref_kJ_mol": 0.6209001351812806,
+            "energy_independent_kJ_mol": 0.6209001351812793,
+            "delta_energy_kJ_mol": -1.3322676295501878e-15,
+            "force_rel_L2": 3.2253879968710123e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000010319702460321403,
+            "finite_diff_halving_rel_L2": 2.502683835585286e-9
+          },
+          {
+            "xml_index": 8,
+            "name": "HarmonicAngleForce",
+            "terms": 16327,
+            "energy_ref_kJ_mol": 6884.530761062594,
+            "energy_independent_kJ_mol": 6884.530761062564,
+            "delta_energy_kJ_mol": -3.001332515850663e-11,
+            "force_rel_L2": 7.397625919169672e-10,
+            "force_max_atom_delta_kJ_mol_nm": 0.000001100840342805449,
+            "finite_diff_halving_rel_L2": 5.730615756211455e-10
+          },
+          {
+            "xml_index": 9,
+            "name": "LennardJones14",
+            "terms": 23436,
+            "energy_ref_kJ_mol": 7145.073336079017,
+            "energy_independent_kJ_mol": 7145.073336079036,
+            "delta_energy_kJ_mol": 1.9099388737231493e-11,
+            "force_rel_L2": 2.8957716050846773e-10,
+            "force_max_atom_delta_kJ_mol_nm": 4.6226662578290414e-7,
+            "finite_diff_halving_rel_L2": 2.375502338421308e-10
+          }
+        ],
+        "elapsed_seconds": 1.547000000020489
+      },
+      {
+        "stage": "dot_tight_candidate",
+        "state_sha256": "68642f399d5ad3af92ac5b363a9e55538f6bdb3ab7e424c487a0577e6cc079b1",
+        "term_comparisons": [
+          {
+            "xml_index": 0,
+            "name": "HarmonicBondForce",
+            "terms": 12479,
+            "energy_ref_kJ_mol": 2743.7226520743006,
+            "energy_independent_kJ_mol": 2743.7226520743106,
+            "delta_energy_kJ_mol": 1.000444171950221e-11,
+            "force_rel_L2": 1.2659513237259967e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000015240940344196833,
+            "finite_diff_halving_rel_L2": 9.59863098019306e-10
+          },
+          {
+            "xml_index": 1,
+            "name": "PeriodicTorsionForce",
+            "terms": 23050,
+            "energy_ref_kJ_mol": 20426.139683607562,
+            "energy_independent_kJ_mol": 20426.139683607704,
+            "delta_energy_kJ_mol": 1.418811734765768e-10,
+            "force_rel_L2": 5.328674112568089e-10,
+            "force_max_atom_delta_kJ_mol_nm": 4.048144727941864e-7,
+            "finite_diff_halving_rel_L2": 4.2870665701199235e-10
+          },
+          {
+            "xml_index": 2,
+            "name": "CustomTorsionForce",
+            "terms": 1341,
+            "energy_ref_kJ_mol": 243.10980149442554,
+            "energy_independent_kJ_mol": 243.10980149442605,
+            "delta_energy_kJ_mol": 5.115907697472721e-13,
+            "force_rel_L2": 2.2032219156004183e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000014518052676026446,
+            "finite_diff_halving_rel_L2": 1.6537232474144867e-9
+          },
+          {
+            "xml_index": 3,
+            "name": "CMAPTorsionForce",
+            "terms": 545,
+            "energy_ref_kJ_mol": -1243.8105842658688,
+            "energy_independent_kJ_mol": -1243.810584265866,
+            "delta_energy_kJ_mol": 2.7284841053187847e-12,
+            "force_rel_L2": 1.9845050559428935e-9,
+            "force_max_atom_delta_kJ_mol_nm": 0.0000016272636058251902,
+            "finite_diff_halving_rel_L2": 1.5070224438954284e-9
+          },
+          {
+            "xml_index": 6,
+            "name": "CustomTorsionForce",
+            "terms": 6,
+            "energy_ref_kJ_mol": 0.15860892126786555,
+            "energy_independent_kJ_mol": 0.15860892126786588,
+            "delta_energy_kJ_mol": 3.3306690738754696e-16,
+            "force_rel_L2": 7.842498988126845e-9,
+            "force_max_atom_delta_kJ_mol_nm": 9.722527087318572e-7,
+            "finite_diff_halving_rel_L2": 5.878997630541917e-9
+          },
+          {
+            "xml_index": 8,
+            "name": "HarmonicAngleForce",
+            "terms": 16327,
+            "energy_ref_kJ_mol": 6685.09774699392,
+            "energy_independent_kJ_mol": 6685.097746993919,
+            "delta_energy_kJ_mol": -9.094947017729282e-13,
+            "force_rel_L2": 7.617263349752503e-10,
+            "force_max_atom_delta_kJ_mol_nm": 0.000001121894238973398,
+            "finite_diff_halving_rel_L2": 5.887921595729736e-10
+          },
+          {
+            "xml_index": 9,
+            "name": "LennardJones14",
+            "terms": 23436,
+            "energy_ref_kJ_mol": 6779.527017148799,
+            "energy_independent_kJ_mol": 6779.5270171487755,
+            "delta_energy_kJ_mol": -2.3646862246096134e-11,
+            "force_rel_L2": 2.918084184727925e-10,
+            "force_max_atom_delta_kJ_mol_nm": 4.319496271370617e-7,
+            "finite_diff_halving_rel_L2": 2.373933130341691e-10
+          }
+        ],
+        "elapsed_seconds": 1.1400000000139698
+      }
+    ],
+    "missing_independent_terms": [
+      "PME direct/reciprocal electrostatics and exception corrections",
+      "ordinary nonbonded LJ and NBFIX cross pairs"
+    ],
+    "engine_inventory": {
+      "PC": "No gmx/GROMACS/NAMD/CHARMM/LAMMPS/AmberTools executable on PATH or conventional dirs; WSL denied access",
+      "Mac": "No engines on PATH, conventional Homebrew/conda locations",
+      "DotVM": "No engines on PATH, dpkg package list or conventional conda locations"
+    }
+  },
+  "D_independent_LJ": {
+    "scope": "Independent NumPy cell-list ordinary LJ (including exact serialized pair-specific NBFIX coefficient lookups), full 73150-particle tight candidate, exact periodic coordinates and cutoff. No switching or analytic tail correction in this serialized force. Explicit 1-4 LJ covered independently in companion receipt. No PME electrostatics parity; not an independent engine.",
+    "status": "computed",
+    "n_particles": 73150,
+    "pair_coeff_table_size": [
+      53,
+      53
+    ],
+    "occupied_type_count": 53,
+    "n_pairs_within_cutoff": 14753719,
+    "exclusions_removed_within_cutoff": 112921,
+    "exclusions_total": 112921,
+    "cutoff_nm": 1,
+    "energy_ind_kJ_mol": 110621.0332248791,
+    "energy_ref_kJ_mol": 110621.03322487137,
+    "delta_energy_kJ_mol": 7.727066986262798e-9,
+    "force_rel_L2": 1.1536329363686664e-14,
+    "force_max_atom_delta_kJ_mol_nm": 5.158912157633649e-11,
+    "elapsed_independent_seconds": 11.25,
+    "total_elapsed_seconds": 18.23399999999674,
+    "system_sha256": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+    "state_sha256": "68642f399d5ad3af92ac5b363a9e55538f6bdb3ab7e424c487a0577e6cc079b1"
+  },
+  "D_independent_PME_direct": {
+    "scope": "Independent NumPy real-space PME electrostatics and explicit exception plus erf reciprocal correction. Exact coordinates/box/cutoff; Coulomb constant from independent SI values. Self and net-charge constants independently calculated but not checked as separate terms; reciprocal FFT mesh/interpolation not independently validated.",
+    "status": "computed",
+    "n_particles": 73150,
+    "cutoff_nm": 1,
+    "alpha_inverse_nm": 2.628260884878466,
+    "reference_mesh": [
+      73,
+      73,
+      73
+    ],
+    "coulomb_constant_kJ_mol_nm_e2": 138.93545764438196,
+    "n_pairs_within_cutoff": 14753719,
+    "excluded_within_cutoff": 112921,
+    "exceptions": 112921,
+    "nonzero_explicit_qprod": 22962,
+    "sum_charge_e": 4.440892098500626e-15,
+    "real_space_normal_pairs_kJ_mol": -1239804.1290431593,
+    "explicit_exception_kJ_mol": 113509.55059774229,
+    "reciprocal_exception_subtraction_kJ_mol": 4601174.863862177,
+    "energy_ind_direct_group_kJ_mol": 3474880.2854167605,
+    "energy_ref_direct_group_kJ_mol": 3474880.285418129,
+    "delta_energy_kJ_mol": -0.0000013685785233974457,
+    "force_rel_L2": 2.0446119207386305e-15,
+    "force_max_atom_delta_kJ_mol_nm": 3.451131741827342e-11,
+    "analytic_ewald_self_kJ_mol": -4795557.74177919,
+    "analytic_net_charge_correction_kJ_mol": -8.262190668555632e-31,
+    "reference_reciprocal_group_including_self_kJ_mol": -4792153.533964403,
+    "reference_reciprocal_status": "not independently checked",
+    "elapsed_independent_seconds": 11.436999999976251,
+    "total_elapsed_seconds": 22.81300000002375,
+    "system_sha256": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+    "state_sha256": "68642f399d5ad3af92ac5b363a9e55538f6bdb3ab7e424c487a0577e6cc079b1"
+  },
+  "referee": {
+    "scope": "Same-source and box matched initialization branches; equal additional minimization protocol and restrained NVT smoke only. No production or ligand ranking. Static comparison is same OpenMM (CGenFF family).",
+    "version": "8.6.1",
+    "status": "running",
+    "results": [
+      {
+        "condition": "P187S_ox",
+        "source_sha256": {
+          "system": "42a19c3fe22527009b8701070b4dc1d821bdde26356bcd75c7fb33a5af7960ec",
+          "state": "929fac1154bebac18fdbdfe2ed57229bc7a538f5e750b418fc94094e2346ed2a",
+          "topology": "6719e93ccfdcafa8e1e1a310ec1d72a3aecb021ee49b6644d052ce9722adbc8b"
+        },
+        "status": "diagnostics_complete",
+        "replicas": [
+          {
+            "seed": 160001,
+            "status": "complete",
+            "frames": [
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -1171019.8663460622,
+                "temperature_K": 310.56710135615674,
+                "CA_RMSD_A": 0.0000021491020686196954,
+                "core_RMSD_A": 0.000002199673233527038,
+                "CTD_RMSD_A": 0.0000021487552029639468,
+                "max_constraint_relative_error": 0.000011918711211424453,
+                "raw_force_max": 2718.2963308985572,
+                "raw_force_rms_component": 598.2079266954087,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3999318819736086,
+                    "C7_C8_A": 1.411797478063833,
+                    "C7_oop_A": 0.027013757358043344,
+                    "iso_ring_rmsd_A": 0.09954475072865769
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.3980321051476317,
+                    "C7_C8_A": 1.4110230191423159,
+                    "C7_oop_A": 0.015254451140755396,
+                    "iso_ring_rmsd_A": 0.06927204704916481
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6924144773948417,
+                    "heavy_pairs_within_4A": 130,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 1,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.0000017291409397737064,
+                    "FAD_heavy_with_neighbor_4A": 47
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.776367306096606,
+                    "heavy_pairs_within_4A": 107,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 1,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.0000027307966234214377,
+                    "FAD_heavy_with_neighbor_4A": 42
+                  }
+                ],
+                "time_ps": 0
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -1031267.5200239792,
+                "temperature_K": 213.93501673372697,
+                "CA_RMSD_A": 0.17858684008125905,
+                "core_RMSD_A": 0.17669777189435404,
+                "CTD_RMSD_A": 0.17944226533021787,
+                "max_constraint_relative_error": 0.000004992881117550152,
+                "raw_force_max": 5183.312997475463,
+                "raw_force_rms_component": 597.4984767260511,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3637108721201068,
+                    "C7_C8_A": 1.3996813613311567,
+                    "C7_oop_A": 0.10893721217357105,
+                    "iso_ring_rmsd_A": 0.18940574337938104
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4072238614507713,
+                    "C7_C8_A": 1.3950629141037458,
+                    "C7_oop_A": 0.03364915408807958,
+                    "iso_ring_rmsd_A": 0.10394564652380119
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6981111761460213,
+                    "heavy_pairs_within_4A": 134,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8692307692307693,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.20133387882065745,
+                    "FAD_heavy_with_neighbor_4A": 45
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.730918357440122,
+                    "heavy_pairs_within_4A": 89,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.7570093457943925,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.20087531185424115,
+                    "FAD_heavy_with_neighbor_4A": 37
+                  }
+                ],
+                "time_ps": 0.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -1004219.679514531,
+                "temperature_K": 247.92958672812898,
+                "CA_RMSD_A": 0.18421852659077945,
+                "core_RMSD_A": 0.1909808508277039,
+                "CTD_RMSD_A": 0.16195682717091386,
+                "max_constraint_relative_error": 0.000004989149454856529,
+                "raw_force_max": 4820.869460046955,
+                "raw_force_rms_component": 593.71938319597,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4121468939465787,
+                    "C7_C8_A": 1.4192736124643441,
+                    "C7_oop_A": 0.008300578935195174,
+                    "iso_ring_rmsd_A": 0.12551806454796294
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.3909938930916432,
+                    "C7_C8_A": 1.4073945488784514,
+                    "C7_oop_A": 0.0617940452116315,
+                    "iso_ring_rmsd_A": 0.15078970100085987
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6372816981936724,
+                    "heavy_pairs_within_4A": 140,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.9230769230769231,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.23385787720036172,
+                    "FAD_heavy_with_neighbor_4A": 46
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.610738055284425,
+                    "heavy_pairs_within_4A": 105,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8317757009345794,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.2259592568943622,
+                    "FAD_heavy_with_neighbor_4A": 37
+                  }
+                ],
+                "time_ps": 1
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -984098.2219818388,
+                "temperature_K": 267.235711196931,
+                "CA_RMSD_A": 0.20084859390695886,
+                "core_RMSD_A": 0.1977307086048433,
+                "CTD_RMSD_A": 0.21739547210837018,
+                "max_constraint_relative_error": 0.000004995521277247112,
+                "raw_force_max": 4563.830471906748,
+                "raw_force_rms_component": 591.9215732305119,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3962487318390324,
+                    "C7_C8_A": 1.4205126362865204,
+                    "C7_oop_A": 0.07248165272634158,
+                    "iso_ring_rmsd_A": 0.13562723065265225
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4284207508644733,
+                    "C7_C8_A": 1.3963280726606475,
+                    "C7_oop_A": 0.013821362647662934,
+                    "iso_ring_rmsd_A": 0.11837899888405622
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.683332965641936,
+                    "heavy_pairs_within_4A": 137,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8769230769230769,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.1880387578615593,
+                    "FAD_heavy_with_neighbor_4A": 49
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.6812044127964407,
+                    "heavy_pairs_within_4A": 106,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.822429906542056,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.24721352491420423,
+                    "FAD_heavy_with_neighbor_4A": 40
+                  }
+                ],
+                "time_ps": 1.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -971004.258258902,
+                "temperature_K": 280.3690692360577,
+                "CA_RMSD_A": 0.19345416121924824,
+                "core_RMSD_A": 0.18733231181278756,
+                "CTD_RMSD_A": 0.21052529930577563,
+                "max_constraint_relative_error": 0.000004997052155889202,
+                "raw_force_max": 4726.74455058204,
+                "raw_force_rms_component": 589.1953803150255,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4167134078623067,
+                    "C7_C8_A": 1.3847233629385904,
+                    "C7_oop_A": 0.05301213715465558,
+                    "iso_ring_rmsd_A": 0.08815930768607286
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4365329721895472,
+                    "C7_C8_A": 1.4322394300825805,
+                    "C7_oop_A": 0.005687917383591798,
+                    "iso_ring_rmsd_A": 0.11996969011018341
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.7343436782252657,
+                    "heavy_pairs_within_4A": 123,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8307692307692308,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.26174553618293417,
+                    "FAD_heavy_with_neighbor_4A": 47
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.795767814137851,
+                    "heavy_pairs_within_4A": 104,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8411214953271028,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.3263344260835819,
+                    "FAD_heavy_with_neighbor_4A": 41
+                  }
+                ],
+                "time_ps": 2
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -959410.3637791458,
+                "temperature_K": 288.1150637851352,
+                "CA_RMSD_A": 0.20756273976536765,
+                "core_RMSD_A": 0.2013020723461787,
+                "CTD_RMSD_A": 0.21616289781320136,
+                "max_constraint_relative_error": 0.000005001034478253947,
+                "raw_force_max": 5140.342595086057,
+                "raw_force_rms_component": 584.1926663504656,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3606442703495347,
+                    "C7_C8_A": 1.4681187962092328,
+                    "C7_oop_A": 0.02622164388042457,
+                    "iso_ring_rmsd_A": 0.08972253084983849
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.3948162957284607,
+                    "C7_C8_A": 1.4343412135399414,
+                    "C7_oop_A": 0.07691000676981563,
+                    "iso_ring_rmsd_A": 0.1834138165288658
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6566783130653326,
+                    "heavy_pairs_within_4A": 126,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8153846153846154,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.25577225871601206,
+                    "FAD_heavy_with_neighbor_4A": 45
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.593653869943054,
+                    "heavy_pairs_within_4A": 113,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8878504672897196,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.2252444044993818,
+                    "FAD_heavy_with_neighbor_4A": 41
+                  }
+                ],
+                "time_ps": 2.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -951275.6602431815,
+                "temperature_K": 294.87830738941057,
+                "CA_RMSD_A": 0.20816168688717246,
+                "core_RMSD_A": 0.2081664737107221,
+                "CTD_RMSD_A": 0.20544972792502353,
+                "max_constraint_relative_error": 0.000005010795823535408,
+                "raw_force_max": 5713.169543635189,
+                "raw_force_rms_component": 583.3465588994461,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3877012778220121,
+                    "C7_C8_A": 1.396889804633506,
+                    "C7_oop_A": 0.03306072207592148,
+                    "iso_ring_rmsd_A": 0.10106645000701024
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4100860958165133,
+                    "C7_C8_A": 1.4296211875282592,
+                    "C7_oop_A": 0.00384655972818845,
+                    "iso_ring_rmsd_A": 0.09191622689474967
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6775934790312657,
+                    "heavy_pairs_within_4A": 135,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.7846153846153846,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.2557573018050343,
+                    "FAD_heavy_with_neighbor_4A": 45
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.6660384981605585,
+                    "heavy_pairs_within_4A": 116,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8691588785046729,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.31398991712022317,
+                    "FAD_heavy_with_neighbor_4A": 41
+                  }
+                ],
+                "time_ps": 3
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -944945.725620403,
+                "temperature_K": 297.05847852690687,
+                "CA_RMSD_A": 0.2024195283912136,
+                "core_RMSD_A": 0.1961951797377251,
+                "CTD_RMSD_A": 0.2183216099326976,
+                "max_constraint_relative_error": 0.000005004031813628211,
+                "raw_force_max": 6036.945666088357,
+                "raw_force_rms_component": 581.5302268617829,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.410676784346516,
+                    "C7_C8_A": 1.3854858083118757,
+                    "C7_oop_A": 0.002968635375371495,
+                    "iso_ring_rmsd_A": 0.12036648257460966
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.412590111862537,
+                    "C7_C8_A": 1.3808444308074677,
+                    "C7_oop_A": 0.03715639509803368,
+                    "iso_ring_rmsd_A": 0.07643567520240813
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.741490714845231,
+                    "heavy_pairs_within_4A": 134,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8307692307692308,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.22168276139319185,
+                    "FAD_heavy_with_neighbor_4A": 43
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.680535341673197,
+                    "heavy_pairs_within_4A": 119,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.897196261682243,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.28502068227381266,
+                    "FAD_heavy_with_neighbor_4A": 41
+                  }
+                ],
+                "time_ps": 3.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -942844.8229544456,
+                "temperature_K": 300.3437337492865,
+                "CA_RMSD_A": 0.19957208417115016,
+                "core_RMSD_A": 0.19800660320730096,
+                "CTD_RMSD_A": 0.2022971523801368,
+                "max_constraint_relative_error": 0.000005002341836587015,
+                "raw_force_max": 5660.026618945963,
+                "raw_force_rms_component": 580.6289202259438,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3746426346546796,
+                    "C7_C8_A": 1.4083729859164884,
+                    "C7_oop_A": 0.0032019437053970035,
+                    "iso_ring_rmsd_A": 0.20895892470706623
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4359182768908472,
+                    "C7_C8_A": 1.4349601076236151,
+                    "C7_oop_A": 0.06916511188496777,
+                    "iso_ring_rmsd_A": 0.0727638673066631
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.695025936445271,
+                    "heavy_pairs_within_4A": 124,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8076923076923077,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.21284739177584494,
+                    "FAD_heavy_with_neighbor_4A": 44
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.7981034562425613,
+                    "heavy_pairs_within_4A": 100,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.794392523364486,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.3308842035364235,
+                    "FAD_heavy_with_neighbor_4A": 36
+                  }
+                ],
+                "time_ps": 4
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -938899.3933702223,
+                "temperature_K": 302.2100984012062,
+                "CA_RMSD_A": 0.20462278868652745,
+                "core_RMSD_A": 0.20425897073468652,
+                "CTD_RMSD_A": 0.20094407738377495,
+                "max_constraint_relative_error": 0.000004997474125362008,
+                "raw_force_max": 5437.056297124626,
+                "raw_force_rms_component": 579.8049499002483,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3471345069102163,
+                    "C7_C8_A": 1.408996215987176,
+                    "C7_oop_A": 0.00419327457428062,
+                    "iso_ring_rmsd_A": 0.12535646414920218
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4341238690138995,
+                    "C7_C8_A": 1.4310759495988152,
+                    "C7_oop_A": 0.07382370011257565,
+                    "iso_ring_rmsd_A": 0.11568815426326957
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6610405112614606,
+                    "heavy_pairs_within_4A": 136,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8538461538461538,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.24068586628169605,
+                    "FAD_heavy_with_neighbor_4A": 46
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.7665863168249705,
+                    "heavy_pairs_within_4A": 110,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8317757009345794,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.29264948757889364,
+                    "FAD_heavy_with_neighbor_4A": 37
+                  }
+                ],
+                "time_ps": 4.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -936954.3297716402,
+                "temperature_K": 306.7496208567518,
+                "CA_RMSD_A": 0.21509997982516277,
+                "core_RMSD_A": 0.2109651205320876,
+                "CTD_RMSD_A": 0.22995762311939083,
+                "max_constraint_relative_error": 0.000004998435858260956,
+                "raw_force_max": 4965.687462760993,
+                "raw_force_rms_component": 579.3523483518283,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4329076582843678,
+                    "C7_C8_A": 1.4038919446750582,
+                    "C7_oop_A": 0.059009067778969096,
+                    "iso_ring_rmsd_A": 0.15344891458462356
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4261019313717191,
+                    "C7_C8_A": 1.396780966381148,
+                    "C7_oop_A": 0.04723872787376705,
+                    "iso_ring_rmsd_A": 0.11036504154767757
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.804112765370696,
+                    "heavy_pairs_within_4A": 138,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8615384615384616,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.24496194282883285,
+                    "FAD_heavy_with_neighbor_4A": 44
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.7565058712136947,
+                    "heavy_pairs_within_4A": 112,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8317757009345794,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.21944471099948876,
+                    "FAD_heavy_with_neighbor_4A": 39
+                  }
+                ],
+                "time_ps": 5
+              }
+            ],
+            "final_sha256": "d78a9d9e09ed9a926f6a2e62e0819cb847a6f785d539f0d4e22686df4f46ed0d",
+            "seconds": 18.64000000001397
+          },
+          {
+            "seed": 160002,
+            "status": "complete",
+            "frames": [
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -1171019.8663460626,
+                "temperature_K": 310.2232772478732,
+                "CA_RMSD_A": 0.0000021491020686196954,
+                "core_RMSD_A": 0.000002199673233527038,
+                "CTD_RMSD_A": 0.0000021487552029639468,
+                "max_constraint_relative_error": 0.000011918711211424453,
+                "raw_force_max": 2718.2963308985572,
+                "raw_force_rms_component": 598.2079266954087,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3999318819736086,
+                    "C7_C8_A": 1.411797478063833,
+                    "C7_oop_A": 0.027013757358043344,
+                    "iso_ring_rmsd_A": 0.09954475072865769
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.3980321051476317,
+                    "C7_C8_A": 1.4110230191423159,
+                    "C7_oop_A": 0.015254451140755396,
+                    "iso_ring_rmsd_A": 0.06927204704916481
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6924144773948417,
+                    "heavy_pairs_within_4A": 130,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 1,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.0000017291409397737064,
+                    "FAD_heavy_with_neighbor_4A": 47
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.776367306096606,
+                    "heavy_pairs_within_4A": 107,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 1,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.0000027307966234214377,
+                    "FAD_heavy_with_neighbor_4A": 42
+                  }
+                ],
+                "time_ps": 0
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -1031245.6938101593,
+                "temperature_K": 213.41931971849377,
+                "CA_RMSD_A": 0.17944097429179312,
+                "core_RMSD_A": 0.17233580119645572,
+                "CTD_RMSD_A": 0.18927402079195796,
+                "max_constraint_relative_error": 0.000004988390134382245,
+                "raw_force_max": 4605.8564651477545,
+                "raw_force_rms_component": 596.9860494165235,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.403422292352347,
+                    "C7_C8_A": 1.3997450795004087,
+                    "C7_oop_A": 0.057549343307272266,
+                    "iso_ring_rmsd_A": 0.09213845529145889
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.3873940186850588,
+                    "C7_C8_A": 1.3841374367053754,
+                    "C7_oop_A": 0.035430649527024655,
+                    "iso_ring_rmsd_A": 0.09191332935748805
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.7037074679074276,
+                    "heavy_pairs_within_4A": 128,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8615384615384616,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.16056043292609534,
+                    "FAD_heavy_with_neighbor_4A": 46
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.6987333096109385,
+                    "heavy_pairs_within_4A": 103,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8411214953271028,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.2187308128571675,
+                    "FAD_heavy_with_neighbor_4A": 39
+                  }
+                ],
+                "time_ps": 0.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -1004479.5322667845,
+                "temperature_K": 246.69481033529055,
+                "CA_RMSD_A": 0.18424062739474711,
+                "core_RMSD_A": 0.17880548971104387,
+                "CTD_RMSD_A": 0.20021839115705942,
+                "max_constraint_relative_error": 0.000004990430803745908,
+                "raw_force_max": 4289.546089315038,
+                "raw_force_rms_component": 593.9822902305627,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.413586111417729,
+                    "C7_C8_A": 1.3957469320785156,
+                    "C7_oop_A": 0.06790385821685885,
+                    "iso_ring_rmsd_A": 0.07567220765023261
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4151443116344737,
+                    "C7_C8_A": 1.4118121871660736,
+                    "C7_oop_A": 0.03426947531070928,
+                    "iso_ring_rmsd_A": 0.07071694190280542
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.677095410173478,
+                    "heavy_pairs_within_4A": 119,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8461538461538461,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.19312733171901933,
+                    "FAD_heavy_with_neighbor_4A": 44
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.6459400369046264,
+                    "heavy_pairs_within_4A": 102,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8411214953271028,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.21746159232955822,
+                    "FAD_heavy_with_neighbor_4A": 40
+                  }
+                ],
+                "time_ps": 1
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -984870.509354522,
+                "temperature_K": 266.5863983735102,
+                "CA_RMSD_A": 0.19964390079521044,
+                "core_RMSD_A": 0.1980086051991549,
+                "CTD_RMSD_A": 0.2054083829956388,
+                "max_constraint_relative_error": 0.000004996297602566838,
+                "raw_force_max": 5147.026067840452,
+                "raw_force_rms_component": 592.9885245782481,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.415616770312536,
+                    "C7_C8_A": 1.4147766118674379,
+                    "C7_oop_A": 0.05520065087456112,
+                    "iso_ring_rmsd_A": 0.09785099691274317
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4189190192474548,
+                    "C7_C8_A": 1.4185764102531253,
+                    "C7_oop_A": 0.08366050276402208,
+                    "iso_ring_rmsd_A": 0.0827712607591169
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6292620157035635,
+                    "heavy_pairs_within_4A": 125,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8384615384615385,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.2979925442423293,
+                    "FAD_heavy_with_neighbor_4A": 44
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.6732952080201033,
+                    "heavy_pairs_within_4A": 99,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8504672897196262,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.2133390668008745,
+                    "FAD_heavy_with_neighbor_4A": 39
+                  }
+                ],
+                "time_ps": 1.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -971924.5843071993,
+                "temperature_K": 281.4118233139219,
+                "CA_RMSD_A": 0.2005524067164163,
+                "core_RMSD_A": 0.196216549836638,
+                "CTD_RMSD_A": 0.2137386380671601,
+                "max_constraint_relative_error": 0.000005002563830901556,
+                "raw_force_max": 5462.128501869849,
+                "raw_force_rms_component": 589.70729096763,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4117894574980638,
+                    "C7_C8_A": 1.4233754942031318,
+                    "C7_oop_A": 0.02686902977347924,
+                    "iso_ring_rmsd_A": 0.13541456403905472
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.3966333974667642,
+                    "C7_C8_A": 1.3742800964297708,
+                    "C7_oop_A": 0.03803156433156886,
+                    "iso_ring_rmsd_A": 0.10595958524049666
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.8205086853566295,
+                    "heavy_pairs_within_4A": 119,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.232764721198595,
+                    "FAD_heavy_with_neighbor_4A": 44
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.7670088465523768,
+                    "heavy_pairs_within_4A": 100,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8691588785046729,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.3091671823810311,
+                    "FAD_heavy_with_neighbor_4A": 38
+                  }
+                ],
+                "time_ps": 2
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -959395.4175392226,
+                "temperature_K": 288.2159268777583,
+                "CA_RMSD_A": 0.21099176557026658,
+                "core_RMSD_A": 0.2062824967687623,
+                "CTD_RMSD_A": 0.2116621757070604,
+                "max_constraint_relative_error": 0.000004991637634535825,
+                "raw_force_max": 5525.815250365169,
+                "raw_force_rms_component": 584.0297575589882,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4076968894510007,
+                    "C7_C8_A": 1.3711308797154835,
+                    "C7_oop_A": 0.003732088438396508,
+                    "iso_ring_rmsd_A": 0.1755594965195201
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4102715666579804,
+                    "C7_C8_A": 1.4576313778718353,
+                    "C7_oop_A": 0.11175422503370647,
+                    "iso_ring_rmsd_A": 0.10515633120269531
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6821123478343307,
+                    "heavy_pairs_within_4A": 147,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8923076923076924,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.20615310927835967,
+                    "FAD_heavy_with_neighbor_4A": 49
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.829373196008293,
+                    "heavy_pairs_within_4A": 101,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8317757009345794,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.28894961298648136,
+                    "FAD_heavy_with_neighbor_4A": 38
+                  }
+                ],
+                "time_ps": 2.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -953016.2443072153,
+                "temperature_K": 295.26199749661106,
+                "CA_RMSD_A": 0.20865021992543348,
+                "core_RMSD_A": 0.20609065423921394,
+                "CTD_RMSD_A": 0.2117340372068989,
+                "max_constraint_relative_error": 0.0000050135458490513574,
+                "raw_force_max": 4989.127127968317,
+                "raw_force_rms_component": 583.1663440752752,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.3833943066570547,
+                    "C7_C8_A": 1.3620906604436764,
+                    "C7_oop_A": 0.1086807368395224,
+                    "iso_ring_rmsd_A": 0.11710574652219399
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.452133654039439,
+                    "C7_C8_A": 1.4141020051144484,
+                    "C7_oop_A": 0.11353418459280225,
+                    "iso_ring_rmsd_A": 0.1296634600917573
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6656743329200587,
+                    "heavy_pairs_within_4A": 120,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8153846153846154,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.24090552807813603,
+                    "FAD_heavy_with_neighbor_4A": 42
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.5832061104729664,
+                    "heavy_pairs_within_4A": 108,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8785046728971962,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.273559166472292,
+                    "FAD_heavy_with_neighbor_4A": 40
+                  }
+                ],
+                "time_ps": 3
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -946541.8647183976,
+                "temperature_K": 299.7983367969011,
+                "CA_RMSD_A": 0.20331811451484305,
+                "core_RMSD_A": 0.2015993299946205,
+                "CTD_RMSD_A": 0.20219344128157388,
+                "max_constraint_relative_error": 0.000004984141093269287,
+                "raw_force_max": 5547.628538006072,
+                "raw_force_rms_component": 580.9759864453968,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4147980226169916,
+                    "C7_C8_A": 1.414410826679413,
+                    "C7_oop_A": 0.019652453491359773,
+                    "iso_ring_rmsd_A": 0.15812664887044955
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4064050375144335,
+                    "C7_C8_A": 1.4033138057816532,
+                    "C7_oop_A": 0.028232419399915887,
+                    "iso_ring_rmsd_A": 0.07765022302378367
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.7173951150761826,
+                    "heavy_pairs_within_4A": 121,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.7769230769230769,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.23050868244573547,
+                    "FAD_heavy_with_neighbor_4A": 41
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.671058989987085,
+                    "heavy_pairs_within_4A": 108,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8130841121495327,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.2696174366254679,
+                    "FAD_heavy_with_neighbor_4A": 39
+                  }
+                ],
+                "time_ps": 3.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -942693.1458843234,
+                "temperature_K": 301.6840845576786,
+                "CA_RMSD_A": 0.19752097513602196,
+                "core_RMSD_A": 0.19720459773490365,
+                "CTD_RMSD_A": 0.1923372644528013,
+                "max_constraint_relative_error": 0.000005004324062601508,
+                "raw_force_max": 5619.932378344011,
+                "raw_force_rms_component": 583.0842323742731,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.450732598664192,
+                    "C7_C8_A": 1.3938681691455392,
+                    "C7_oop_A": 0.0762180222394484,
+                    "iso_ring_rmsd_A": 0.06942313748460961
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4097458423772806,
+                    "C7_C8_A": 1.3947778829677002,
+                    "C7_oop_A": 0.027253083186465146,
+                    "iso_ring_rmsd_A": 0.057900087529211594
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.776301056745205,
+                    "heavy_pairs_within_4A": 115,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.7538461538461538,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.22450196936531694,
+                    "FAD_heavy_with_neighbor_4A": 45
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.7662034767345567,
+                    "heavy_pairs_within_4A": 103,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8317757009345794,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.25882267968708633,
+                    "FAD_heavy_with_neighbor_4A": 39
+                  }
+                ],
+                "time_ps": 4
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -939368.6048705499,
+                "temperature_K": 303.15349279999583,
+                "CA_RMSD_A": 0.20039451157486396,
+                "core_RMSD_A": 0.19174739706003707,
+                "CTD_RMSD_A": 0.22653886170720178,
+                "max_constraint_relative_error": 0.000004970462457587407,
+                "raw_force_max": 5119.842133028395,
+                "raw_force_rms_component": 579.6061253032692,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4138482993799566,
+                    "C7_C8_A": 1.4347001247001046,
+                    "C7_oop_A": 0.01787423890776249,
+                    "iso_ring_rmsd_A": 0.07653428097729428
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.4412046839458041,
+                    "C7_C8_A": 1.4261249665988218,
+                    "C7_oop_A": 0.05869984069853773,
+                    "iso_ring_rmsd_A": 0.05356260735806543
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.6878224055277493,
+                    "heavy_pairs_within_4A": 131,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8076923076923077,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.22335935489917538,
+                    "FAD_heavy_with_neighbor_4A": 43
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.604876650538065,
+                    "heavy_pairs_within_4A": 119,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.9065420560747663,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.27879227176102384,
+                    "FAD_heavy_with_neighbor_4A": 41
+                  }
+                ],
+                "time_ps": 4.5
+              },
+              {
+                "stage": "NVT",
+                "energy_kJ_mol": -936159.5699782511,
+                "temperature_K": 306.3192667029631,
+                "CA_RMSD_A": 0.2100397181429639,
+                "core_RMSD_A": 0.20311759796738804,
+                "CTD_RMSD_A": 0.22747361034932628,
+                "max_constraint_relative_error": 0.0000050074395446746075,
+                "raw_force_max": 4846.58560543357,
+                "raw_force_rms_component": 579.1839355844318,
+                "FAD_geometry": [
+                  {
+                    "chain": "C",
+                    "C7_C6_A": 1.4058620065974279,
+                    "C7_C8_A": 1.3955807692813849,
+                    "C7_oop_A": 0.03919940901353032,
+                    "iso_ring_rmsd_A": 0.08710815521180995
+                  },
+                  {
+                    "chain": "D",
+                    "C7_C6_A": 1.3926922291689683,
+                    "C7_C8_A": 1.3978438985589574,
+                    "C7_oop_A": 0.009457262266578604,
+                    "iso_ring_rmsd_A": 0.126220435303797
+                  }
+                ],
+                "FAD_contacts": [
+                  {
+                    "chain": "C",
+                    "min_FAD_protein_heavy_distance_A": 2.687789756993429,
+                    "heavy_pairs_within_4A": 140,
+                    "reference_heavy_pairs_within_4A": 130,
+                    "reference_pair_retention": 0.8769230769230769,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.22198416004894783,
+                    "FAD_heavy_with_neighbor_4A": 47
+                  },
+                  {
+                    "chain": "D",
+                    "min_FAD_protein_heavy_distance_A": 2.6639884431120713,
+                    "heavy_pairs_within_4A": 107,
+                    "reference_heavy_pairs_within_4A": 107,
+                    "reference_pair_retention": 0.8691588785046729,
+                    "FAD_heavy_RMSD_A_after_core_fit": 0.19593475878079872,
+                    "FAD_heavy_with_neighbor_4A": 40
+                  }
+                ],
+                "time_ps": 5
+              }
+            ],
+            "final_sha256": "cbd060b219e6cb6428eba4a79b9bc52cc5ca239d42b7f6801dae07a346f516fc",
+            "seconds": 18.59399999998277
+          }
+        ],
+        "particles": 73150,
+        "constraints": 68559,
+        "cell_volume_nm3": 754.1213889728708,
+        "FAD_atoms": [
+          84,
+          84
+        ],
+        "protein_CA_count": 549,
+        "net_charge_e": 3.972516759986888e-15,
+        "initial": {
+          "stage": "initial",
+          "energy_kJ_mol": -1171018.419182825,
+          "temperature_K": 0.0002541655835616559,
+          "CA_RMSD_A": 0.000002310328429589976,
+          "core_RMSD_A": 0.000002364034882112055,
+          "CTD_RMSD_A": 0.0000022889235701805823,
+          "max_constraint_relative_error": 0.000011295905082977143,
+          "raw_force_max": 2718.389242857256,
+          "raw_force_rms_component": 598.2102435079688,
+          "FAD_geometry": [
+            {
+              "chain": "C",
+              "C7_C6_A": 1.4001421403331757,
+              "C7_C8_A": 1.4118506380490847,
+              "C7_oop_A": 0.027033743420388612,
+              "iso_ring_rmsd_A": 0.0995537282322456
+            },
+            {
+              "chain": "D",
+              "C7_C6_A": 1.397956372108668,
+              "C7_C8_A": 1.4110859260999193,
+              "C7_oop_A": 0.015389812778802275,
+              "iso_ring_rmsd_A": 0.06927027977527381
+            }
+          ],
+          "FAD_contacts": [
+            {
+              "chain": "C",
+              "min_FAD_protein_heavy_distance_A": 2.692494163863708,
+              "heavy_pairs_within_4A": 130,
+              "reference_heavy_pairs_within_4A": 130,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.0000017862938086273767,
+              "FAD_heavy_with_neighbor_4A": 47
+            },
+            {
+              "chain": "D",
+              "min_FAD_protein_heavy_distance_A": 2.776511302109084,
+              "heavy_pairs_within_4A": 107,
+              "reference_heavy_pairs_within_4A": 107,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.0000026504032736613027,
+              "FAD_heavy_with_neighbor_4A": 42
+            }
+          ]
+        },
+        "minimization_seconds": 12.25,
+        "minimization_log": [
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.029995227132736293,
+              "restraint energy": 55981.15101235278,
+              "restraint strength": 1000000,
+              "system energy": -1241984.8213301268
+            },
+            "penalty_gradient_rms": 678.6198739140042
+          },
+          {
+            "iteration": 200,
+            "args": {
+              "max constraint error": 0.023644294656223263,
+              "restraint energy": 35678.361238102945,
+              "restraint strength": 1000000,
+              "system energy": -1247927.9085270502
+            },
+            "penalty_gradient_rms": 12.703260760627249
+          },
+          {
+            "iteration": 400,
+            "args": {
+              "max constraint error": 0.023328379626367822,
+              "restraint energy": 35997.5034569801,
+              "restraint strength": 1000000,
+              "system energy": -1252361.993041112
+            },
+            "penalty_gradient_rms": 13.404506231072538
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.0018696806549329747,
+              "restraint energy": 2165.08927103681,
+              "restraint strength": 10000000,
+              "system energy": -1175400.9446533825
+            },
+            "penalty_gradient_rms": 369.7314162106038
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.0011507957755788536,
+              "restraint energy": 12097.173658344309,
+              "restraint strength": 100000000,
+              "system energy": -1173492.9332420733
+            },
+            "penalty_gradient_rms": 3730.110206143819
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.00011755940984103153,
+              "restraint energy": 1340.6554857937779,
+              "restraint strength": 1000000000,
+              "system energy": -1171158.9054349689
+            },
+            "penalty_gradient_rms": 5043.033848985689
+          }
+        ],
+        "minimized": {
+          "stage": "minimized",
+          "energy_kJ_mol": -1171019.8542473605,
+          "temperature_K": 0.000229391738116718,
+          "CA_RMSD_A": 0.000016055428769183313,
+          "core_RMSD_A": 0.00001551734362547216,
+          "CTD_RMSD_A": 0.00001854009808694357,
+          "max_constraint_relative_error": 0.000004921469819781782,
+          "raw_force_max": 2718.3024509429847,
+          "raw_force_rms_component": 598.2079487885907,
+          "FAD_geometry": [
+            {
+              "chain": "C",
+              "C7_C6_A": 1.3999324372655984,
+              "C7_C8_A": 1.411797478063833,
+              "C7_oop_A": 0.02701517143961718,
+              "iso_ring_rmsd_A": 0.09954490912602305
+            },
+            {
+              "chain": "D",
+              "C7_C6_A": 1.3980301589843669,
+              "C7_C8_A": 1.4110300417031514,
+              "C7_oop_A": 0.01525628362334451,
+              "iso_ring_rmsd_A": 0.06927236284934753
+            }
+          ],
+          "FAD_contacts": [
+            {
+              "chain": "C",
+              "min_FAD_protein_heavy_distance_A": 2.6924130333572776,
+              "heavy_pairs_within_4A": 130,
+              "reference_heavy_pairs_within_4A": 130,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.00040197743981034513,
+              "FAD_heavy_with_neighbor_4A": 47
+            },
+            {
+              "chain": "D",
+              "min_FAD_protein_heavy_distance_A": 2.776367306096597,
+              "heavy_pairs_within_4A": 107,
+              "reference_heavy_pairs_within_4A": 107,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.00044246689317076627,
+              "FAD_heavy_with_neighbor_4A": 42
+            }
+          ],
+          "tangent_max": 368.6262456420146,
+          "tangent_rms_components": 3.8348575847520903,
+          "max_FAD_tangent": 368.6262456420146,
+          "top_tangent_atoms": [
+            {
+              "chain": "D",
+              "res": "FAD",
+              "resid": "1",
+              "atom": "C2",
+              "force_kJ_mol_nm": 368.6262456420146
+            },
+            {
+              "chain": "C",
+              "res": "FAD",
+              "resid": "1",
+              "atom": "C2",
+              "force_kJ_mol_nm": 263.05613990953344
+            },
+            {
+              "chain": "D",
+              "res": "FAD",
+              "resid": "1",
+              "atom": "N3",
+              "force_kJ_mol_nm": 232.50948335779617
+            },
+            {
+              "chain": "D",
+              "res": "FAD",
+              "resid": "1",
+              "atom": "O2",
+              "force_kJ_mol_nm": 189.0717136651535
+            },
+            {
+              "chain": "C",
+              "res": "FAD",
+              "resid": "1",
+              "atom": "C8A",
+              "force_kJ_mol_nm": 181.43767999771921
+            }
+          ]
+        },
+        "minimized_state_sha256": "984e7dee880b8c4e38c33df959974c4e1e9e61ffd0a10116adeee456e32066c7",
+        "gate": {
+          "static_geometry_pass": true,
+          "projected_rms_below_10": true,
+          "projected_max_below_1046": true,
+          "constraints_below_1e-5": true,
+          "diagnostic_only_pass": true
+        }
+      },
+      {
+        "condition": "WT_ox",
+        "source_sha256": {
+          "system": "29d7240e6bc1893ce6b4d9505c1620a84ef02f962eefc432c7ce9247c62cb103",
+          "state": "8226bdb58cecf89b35a0ac842f2b7d9b17d53c54c92d3a725f7079cc8c21a1c3",
+          "topology": "7a6dc389b47780df9ee4e8f71943d0c72c96c6c837f16afa1255f2b80364abbe"
+        },
+        "status": "diagnostic_running",
+        "replicas": [
+          {
+            "seed": 160001,
+            "status": "running",
+            "frames": []
+          }
+        ],
+        "particles": 73156,
+        "constraints": 68563,
+        "cell_volume_nm3": 754.1213889728708,
+        "FAD_atoms": [
+          84,
+          84
+        ],
+        "protein_CA_count": 549,
+        "net_charge_e": 4.021089017314239e-15,
+        "initial": {
+          "stage": "initial",
+          "energy_kJ_mol": -1170227.1095292629,
+          "temperature_K": 0.0661939385844805,
+          "CA_RMSD_A": 0.000002310328429589976,
+          "core_RMSD_A": 0.000002364034882112055,
+          "CTD_RMSD_A": 0.0000022889235701805823,
+          "max_constraint_relative_error": 0.0005106767609425114,
+          "raw_force_max": 24807.307958693615,
+          "raw_force_rms_component": 602.401420733889,
+          "FAD_geometry": [
+            {
+              "chain": "C",
+              "C7_C6_A": 1.4001421403331757,
+              "C7_C8_A": 1.4118506380490847,
+              "C7_oop_A": 0.027033743420388612,
+              "iso_ring_rmsd_A": 0.0995537282322456
+            },
+            {
+              "chain": "D",
+              "C7_C6_A": 1.397956372108668,
+              "C7_C8_A": 1.4110859260999193,
+              "C7_oop_A": 0.015389812778802275,
+              "iso_ring_rmsd_A": 0.06927027977527381
+            }
+          ],
+          "FAD_contacts": [
+            {
+              "chain": "C",
+              "min_FAD_protein_heavy_distance_A": 2.692494163863708,
+              "heavy_pairs_within_4A": 130,
+              "reference_heavy_pairs_within_4A": 130,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.0000017862938086273767,
+              "FAD_heavy_with_neighbor_4A": 47
+            },
+            {
+              "chain": "D",
+              "min_FAD_protein_heavy_distance_A": 2.776511302109084,
+              "heavy_pairs_within_4A": 107,
+              "reference_heavy_pairs_within_4A": 107,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.0000026504032736613027,
+              "FAD_heavy_with_neighbor_4A": 42
+            }
+          ]
+        },
+        "minimization_seconds": 34.60999999998603,
+        "minimization_log": [
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.17272983478699516,
+              "restraint energy": 55369.67016235074,
+              "restraint strength": 1000000,
+              "system energy": -1241068.2068556838
+            },
+            "penalty_gradient_rms": 673.7882168547482
+          },
+          {
+            "iteration": 200,
+            "args": {
+              "max constraint error": 0.02375132079902114,
+              "restraint energy": 35658.122115024504,
+              "restraint strength": 1000000,
+              "system energy": -1247324.0604990632
+            },
+            "penalty_gradient_rms": 16.415071170617768
+          },
+          {
+            "iteration": 400,
+            "args": {
+              "max constraint error": 0.02343456832354886,
+              "restraint energy": 35958.520477851904,
+              "restraint strength": 1000000,
+              "system energy": -1251929.3368854115
+            },
+            "penalty_gradient_rms": 8.375123074169496
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.011433113077282203,
+              "restraint energy": 2142.7884866333616,
+              "restraint strength": 10000000,
+              "system energy": -1174635.7627662476
+            },
+            "penalty_gradient_rms": 371.0581130718709
+          },
+          {
+            "iteration": 200,
+            "args": {
+              "max constraint error": 0.0028846646682324784,
+              "restraint energy": 3747.1538740400274,
+              "restraint strength": 10000000,
+              "system energy": -1179774.4351878343
+            },
+            "penalty_gradient_rms": 48.04787484510233
+          },
+          {
+            "iteration": 400,
+            "args": {
+              "max constraint error": 0.0026741533587674804,
+              "restraint energy": 3522.5242067420277,
+              "restraint strength": 10000000,
+              "system energy": -1181811.5237976052
+            },
+            "penalty_gradient_rms": 27.004239121744458
+          },
+          {
+            "iteration": 600,
+            "args": {
+              "max constraint error": 0.0031429202960726165,
+              "restraint energy": 3554.9613283384697,
+              "restraint strength": 10000000,
+              "system energy": -1183513.5202439884
+            },
+            "penalty_gradient_rms": 23.4701877302472
+          },
+          {
+            "iteration": 800,
+            "args": {
+              "max constraint error": 0.0023598169849335313,
+              "restraint energy": 3492.5185767645307,
+              "restraint strength": 10000000,
+              "system energy": -1184871.477837908
+            },
+            "penalty_gradient_rms": 11.952000266081725
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.0017734966702373128,
+              "restraint energy": 12327.28716041719,
+              "restraint strength": 100000000,
+              "system energy": -1181374.0563503287
+            },
+            "penalty_gradient_rms": 3722.3560942723298
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.00011525782643598305,
+              "restraint energy": 1355.3079020448308,
+              "restraint strength": 1000000000,
+              "system energy": -1179048.91334535
+            },
+            "penalty_gradient_rms": 5051.963028447262
+          }
+        ],
+        "minimized": {
+          "stage": "minimized",
+          "energy_kJ_mol": -1178905.2987370123,
+          "temperature_K": 0.00028640713467524445,
+          "CA_RMSD_A": 0.13806118788840016,
+          "core_RMSD_A": 0.1285787153347186,
+          "CTD_RMSD_A": 0.1558049124767316,
+          "max_constraint_relative_error": 0.000004887603842909534,
+          "raw_force_max": 2652.7626829492997,
+          "raw_force_rms_component": 603.2427195559716,
+          "FAD_geometry": [
+            {
+              "chain": "C",
+              "C7_C6_A": 1.3993298036999815,
+              "C7_C8_A": 1.4125874528854383,
+              "C7_oop_A": 0.022680664785291932,
+              "iso_ring_rmsd_A": 0.07953815751262448
+            },
+            {
+              "chain": "D",
+              "C7_C6_A": 1.3975685353750764,
+              "C7_C8_A": 1.4101587358294534,
+              "C7_oop_A": 0.010189760323881879,
+              "iso_ring_rmsd_A": 0.06332124828018858
+            }
+          ],
+          "FAD_contacts": [
+            {
+              "chain": "C",
+              "min_FAD_protein_heavy_distance_A": 2.6950606480898704,
+              "heavy_pairs_within_4A": 133,
+              "reference_heavy_pairs_within_4A": 130,
+              "reference_pair_retention": 0.9461538461538461,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.14375802256918316,
+              "FAD_heavy_with_neighbor_4A": 48
+            },
+            {
+              "chain": "D",
+              "min_FAD_protein_heavy_distance_A": 2.7359188905541383,
+              "heavy_pairs_within_4A": 107,
+              "reference_heavy_pairs_within_4A": 107,
+              "reference_pair_retention": 0.9345794392523364,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.2103894931379409,
+              "FAD_heavy_with_neighbor_4A": 42
+            }
+          ],
+          "tangent_max": 272.17132876924563,
+          "tangent_rms_components": 4.0985027880780205,
+          "max_FAD_tangent": 28.401607310120767,
+          "top_tangent_atoms": [
+            {
+              "chain": "A",
+              "res": "GLU",
+              "resid": "185",
+              "atom": "N",
+              "force_kJ_mol_nm": 272.17132876924563
+            },
+            {
+              "chain": "A",
+              "res": "GLU",
+              "resid": "185",
+              "atom": "HA",
+              "force_kJ_mol_nm": 240.19234746315337
+            },
+            {
+              "chain": "A",
+              "res": "LEU",
+              "resid": "184",
+              "atom": "HA",
+              "force_kJ_mol_nm": 235.28210254624227
+            },
+            {
+              "chain": "A",
+              "res": "PRO",
+              "resid": "186",
+              "atom": "N",
+              "force_kJ_mol_nm": 231.68698478819192
+            },
+            {
+              "chain": "B",
+              "res": "GLU",
+              "resid": "185",
+              "atom": "HA",
+              "force_kJ_mol_nm": 204.44888234397587
+            }
+          ]
+        },
+        "minimized_state_sha256": "6d60d5c332d39f14a54a8d2badea3313eb6d67cb77e8f8125f89489966d351c3",
+        "gate": {
+          "static_geometry_pass": true,
+          "projected_rms_below_10": true,
+          "projected_max_below_1046": true,
+          "constraints_below_1e-5": true,
+          "diagnostic_only_pass": true
+        }
+      },
+      {
+        "condition": "P187S_red",
+        "source_sha256": {
+          "system": "b574fa3b806a3f5406738ed992bb0479446a95443c91f76f4bf65bf3339e9c79",
+          "state": "20f07618067ad18017a393f891635070fd3e96c34d5b76cd064f5121c2209221",
+          "topology": "91223d0b9fb1e1b5b072b107203507bd2f002c26f6531171f7314ce1008067b2"
+        },
+        "status": "ready_for_paired_diagnostic",
+        "replicas": [],
+        "particles": 73154,
+        "constraints": 68563,
+        "cell_volume_nm3": 754.1213889728708,
+        "FAD_atoms": [
+          86,
+          86
+        ],
+        "protein_CA_count": 549,
+        "net_charge_e": 3.8979236505198855e-15,
+        "initial": {
+          "stage": "initial",
+          "energy_kJ_mol": -1171077.139698992,
+          "temperature_K": 0.006162763943970558,
+          "CA_RMSD_A": 0.000002310328429589976,
+          "core_RMSD_A": 0.000002364034882112055,
+          "CTD_RMSD_A": 0.0000022889235701805823,
+          "max_constraint_relative_error": 0.02073004569692662,
+          "raw_force_max": 6713.51158296445,
+          "raw_force_rms_component": 598.9903265813629,
+          "FAD_geometry": [
+            {
+              "chain": "C",
+              "C7_C6_A": 1.4001421403331757,
+              "C7_C8_A": 1.4118506380490847,
+              "C7_oop_A": 0.027033743420388612,
+              "iso_ring_rmsd_A": 0.0995537282322456
+            },
+            {
+              "chain": "D",
+              "C7_C6_A": 1.397956372108668,
+              "C7_C8_A": 1.4110859260999193,
+              "C7_oop_A": 0.015389812778802275,
+              "iso_ring_rmsd_A": 0.06927027977527381
+            }
+          ],
+          "FAD_contacts": [
+            {
+              "chain": "C",
+              "min_FAD_protein_heavy_distance_A": 2.692494163863708,
+              "heavy_pairs_within_4A": 130,
+              "reference_heavy_pairs_within_4A": 130,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.0000017862938086273767,
+              "FAD_heavy_with_neighbor_4A": 47
+            },
+            {
+              "chain": "D",
+              "min_FAD_protein_heavy_distance_A": 2.776511302109084,
+              "heavy_pairs_within_4A": 107,
+              "reference_heavy_pairs_within_4A": 107,
+              "reference_pair_retention": 1,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.0000026504032736613027,
+              "FAD_heavy_with_neighbor_4A": 42
+            }
+          ]
+        },
+        "minimization_seconds": 44.96799999999348,
+        "minimization_log": [
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.029942123201392806,
+              "restraint energy": 55823.43350741492,
+              "restraint strength": 1000000,
+              "system energy": -1242043.4312715319
+            },
+            "penalty_gradient_rms": 677.3881396406989
+          },
+          {
+            "iteration": 200,
+            "args": {
+              "max constraint error": 0.023729985486031856,
+              "restraint energy": 35620.19366045161,
+              "restraint strength": 1000000,
+              "system energy": -1248257.0600643344
+            },
+            "penalty_gradient_rms": 12.169528507649312
+          },
+          {
+            "iteration": 400,
+            "args": {
+              "max constraint error": 0.023516592886908452,
+              "restraint energy": 35975.94556225234,
+              "restraint strength": 1000000,
+              "system energy": -1252948.7744380834
+            },
+            "penalty_gradient_rms": 9.835486293970945
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.0018663703819658394,
+              "restraint energy": 2159.0209266712345,
+              "restraint strength": 10000000,
+              "system energy": -1175457.4130804595
+            },
+            "penalty_gradient_rms": 370.4394212038161
+          },
+          {
+            "iteration": 200,
+            "args": {
+              "max constraint error": 0.0024393816128460357,
+              "restraint energy": 3492.2619567030483,
+              "restraint strength": 10000000,
+              "system energy": -1179813.0501780482
+            },
+            "penalty_gradient_rms": 18.514211163156638
+          },
+          {
+            "iteration": 400,
+            "args": {
+              "max constraint error": 0.0024158318953178604,
+              "restraint energy": 3476.0163887806393,
+              "restraint strength": 10000000,
+              "system energy": -1182038.0417255173
+            },
+            "penalty_gradient_rms": 18.588070097495812
+          },
+          {
+            "iteration": 600,
+            "args": {
+              "max constraint error": 0.0024234953723106002,
+              "restraint energy": 3470.6989583143218,
+              "restraint strength": 10000000,
+              "system energy": -1183873.7728924062
+            },
+            "penalty_gradient_rms": 21.512649650470877
+          },
+          {
+            "iteration": 800,
+            "args": {
+              "max constraint error": 0.0029181180483496666,
+              "restraint energy": 3505.6693002240036,
+              "restraint strength": 10000000,
+              "system energy": -1185215.3568630356
+            },
+            "penalty_gradient_rms": 21.114871931023483
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.002615734696758659,
+              "restraint energy": 12390.69625075244,
+              "restraint strength": 100000000,
+              "system energy": -1181883.2457305226
+            },
+            "penalty_gradient_rms": 3724.946874704796
+          },
+          {
+            "iteration": 0,
+            "args": {
+              "max constraint error": 0.00011564400148021365,
+              "restraint energy": 1359.5747166563665,
+              "restraint strength": 1000000000,
+              "system energy": -1179525.2853535877
+            },
+            "penalty_gradient_rms": 5034.203153669925
+          }
+        ],
+        "minimized": {
+          "stage": "minimized",
+          "energy_kJ_mol": -1179393.3792121853,
+          "temperature_K": 0.0002450578201385109,
+          "CA_RMSD_A": 0.12963113415981223,
+          "core_RMSD_A": 0.12500686814802808,
+          "CTD_RMSD_A": 0.13213652048052593,
+          "max_constraint_relative_error": 0.0000049396065451098225,
+          "raw_force_max": 2698.3757000654496,
+          "raw_force_rms_component": 603.1769010133804,
+          "FAD_geometry": [
+            {
+              "chain": "C",
+              "C7_C6_A": 1.4078233449886075,
+              "C7_C8_A": 1.4115741192329692,
+              "C7_oop_A": 0.02314471214434946,
+              "iso_ring_rmsd_A": 0.2185405804094186
+            },
+            {
+              "chain": "D",
+              "C7_C6_A": 1.4028167161193654,
+              "C7_C8_A": 1.4100432454335383,
+              "C7_oop_A": 0.01857910745585694,
+              "iso_ring_rmsd_A": 0.146358886011766
+            }
+          ],
+          "FAD_contacts": [
+            {
+              "chain": "C",
+              "min_FAD_protein_heavy_distance_A": 2.693863979466573,
+              "heavy_pairs_within_4A": 129,
+              "reference_heavy_pairs_within_4A": 130,
+              "reference_pair_retention": 0.8846153846153846,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.2689668274992114,
+              "FAD_heavy_with_neighbor_4A": 46
+            },
+            {
+              "chain": "D",
+              "min_FAD_protein_heavy_distance_A": 2.7319584903568277,
+              "heavy_pairs_within_4A": 97,
+              "reference_heavy_pairs_within_4A": 107,
+              "reference_pair_retention": 0.8130841121495327,
+              "FAD_heavy_RMSD_A_after_core_fit": 0.336559880720117,
+              "FAD_heavy_with_neighbor_4A": 38
+            }
+          ],
+          "tangent_max": 776.605361326507,
+          "tangent_rms_components": 5.1867768185402445,
+          "max_FAD_tangent": 776.605361326507,
+          "top_tangent_atoms": [
+            {
+              "chain": "D",
+              "res": "FADR",
+              "resid": "1",
+              "atom": "N3",
+              "force_kJ_mol_nm": 776.605361326507
+            },
+            {
+              "chain": "D",
+              "res": "FADR",
+              "resid": "1",
+              "atom": "C4'",
+              "force_kJ_mol_nm": 511.3245935856206
+            },
+            {
+              "chain": "D",
+              "res": "FADR",
+              "resid": "1",
+              "atom": "C10",
+              "force_kJ_mol_nm": 388.8668447872655
+            },
+            {
+              "chain": "D",
+              "res": "FADR",
+              "resid": "1",
+              "atom": "C4",
+              "force_kJ_mol_nm": 386.3638334125561
+            },
+            {
+              "chain": "D",
+              "res": "FADR",
+              "resid": "1",
+              "atom": "C2",
+              "force_kJ_mol_nm": 385.14468938447305
+            }
+          ]
+        },
+        "minimized_state_sha256": "62a2a5ae73615944d12002f5488802495dec95c7709e8549f43832f532925302",
+        "gate": {
+          "static_geometry_pass": true,
+          "projected_rms_below_10": true,
+          "projected_max_below_1046": true,
+          "constraints_below_1e-5": true,
+          "diagnostic_only_pass": true
+        }
+      }
+    ]
+  }
+}
