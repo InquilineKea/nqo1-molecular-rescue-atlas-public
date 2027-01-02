@@ -1,0 +1,1501 @@
+{
+  "frames": [
+    {
+      "seed": "4102727",
+      "time_ps": 50,
+      "core_RMSD_A": 0.8850748428458302,
+      "dimer_centroid_sep_A": 23.792251335785245,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.2964466899967118,
+          "atoms_lt2_5": 8
+        },
+        "D": {
+          "min_A": 0.6835821154238235,
+          "atoms_lt2_5": 7
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_50",
+      "heavy_drift_A": 0,
+      "pocket_count": 26,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 14,
+            "spheres": 15,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 0.9407402280128111,
+            "contact_Jaccard": 1
+          },
+          "accepted": [
+            {
+              "pocket": 14,
+              "spheres": 15,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.0159243965132536,
+              "contact_Jaccard": 0.7272727272727273
+            },
+            {
+              "pocket": 14,
+              "spheres": 15,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 0.9407402280128111,
+              "contact_Jaccard": 1
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 7,
+            "spheres": 40,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.1039628698545874,
+            "contact_Jaccard": 0.8461538461538461
+          },
+          "accepted": [
+            {
+              "pocket": 7,
+              "spheres": 40,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.1039628698545874,
+              "contact_Jaccard": 0.8461538461538461
+            },
+            {
+              "pocket": 7,
+              "spheres": 40,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 1.7809830475852744,
+              "contact_Jaccard": 0.7692307692307693
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 100,
+      "core_RMSD_A": 0.9790998190527409,
+      "dimer_centroid_sep_A": 24.156254047724676,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 2.036697123945804,
+          "atoms_lt2_5": 10
+        },
+        "D": {
+          "min_A": 2.1397930441817663,
+          "atoms_lt2_5": 2
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_100",
+      "heavy_drift_A": 0,
+      "pocket_count": 29,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 14,
+            "spheres": 19,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 1.1901166042621127,
+            "contact_Jaccard": 1
+          },
+          "accepted": [
+            {
+              "pocket": 14,
+              "spheres": 19,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.7950780033067621,
+              "contact_Jaccard": 0.7272727272727273
+            },
+            {
+              "pocket": 14,
+              "spheres": 19,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 1.1901166042621127,
+              "contact_Jaccard": 1
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 11,
+            "spheres": 29,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 0.8687860390270329,
+            "contact_Jaccard": 0.6666666666666666
+          },
+          "accepted": [
+            {
+              "pocket": 11,
+              "spheres": 29,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 0.8687860390270329,
+              "contact_Jaccard": 0.6666666666666666
+            },
+            {
+              "pocket": 11,
+              "spheres": 29,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 1.9489597655251414,
+              "contact_Jaccard": 0.5833333333333334
+            },
+            {
+              "pocket": 27,
+              "spheres": 12,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.248912719653199,
+              "contact_Jaccard": 0.5454545454545454
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 150,
+      "core_RMSD_A": 0.9306195359635661,
+      "dimer_centroid_sep_A": 24.2655502245295,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.2891760967773238,
+          "atoms_lt2_5": 8
+        },
+        "D": {
+          "min_A": 1.7542500012062712,
+          "atoms_lt2_5": 5
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_150",
+      "heavy_drift_A": 0,
+      "pocket_count": 21,
+      "leads": {
+        "M1_45": {
+          "passes": false,
+          "nearest": {
+            "pocket": 21,
+            "spheres": 18,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 14.15931533547261,
+            "contact_Jaccard": 0
+          },
+          "accepted": []
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 18,
+            "spheres": 14,
+            "reference_seed": "84743",
+            "reference_pocket": 3,
+            "centroid_distance_A": 2.501317827814389,
+            "contact_Jaccard": 0.6363636363636364
+          },
+          "accepted": [
+            {
+              "pocket": 17,
+              "spheres": 18,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 3.612750440878868,
+              "contact_Jaccard": 0.42857142857142855
+            },
+            {
+              "pocket": 18,
+              "spheres": 14,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 2.8087230246499693,
+              "contact_Jaccard": 0.46153846153846156
+            },
+            {
+              "pocket": 18,
+              "spheres": 14,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.501317827814389,
+              "contact_Jaccard": 0.6363636363636364
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 200,
+      "core_RMSD_A": 0.9206510278182855,
+      "dimer_centroid_sep_A": 24.055196496622713,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 2.085001683465482,
+          "atoms_lt2_5": 7
+        },
+        "D": {
+          "min_A": 2.2456479487738283,
+          "atoms_lt2_5": 6
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_200",
+      "heavy_drift_A": 0,
+      "pocket_count": 31,
+      "leads": {
+        "M1_45": {
+          "passes": false,
+          "nearest": {
+            "pocket": 6,
+            "spheres": 30,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 6.061643315554451,
+            "contact_Jaccard": 0.5333333333333333
+          },
+          "accepted": []
+        },
+        "RA11_M_01": {
+          "passes": false,
+          "nearest": {
+            "pocket": 29,
+            "spheres": 17,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 3.2206283906314264,
+            "contact_Jaccard": 0.3333333333333333
+          },
+          "accepted": []
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 250,
+      "core_RMSD_A": 0.9495802394061004,
+      "dimer_centroid_sep_A": 23.933105898097644,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.8358835460986136,
+          "atoms_lt2_5": 7
+        },
+        "D": {
+          "min_A": 1.766921712335854,
+          "atoms_lt2_5": 3
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_250",
+      "heavy_drift_A": 0,
+      "pocket_count": 33,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 21,
+            "spheres": 12,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 0.5668826416751271,
+            "contact_Jaccard": 0.9
+          },
+          "accepted": [
+            {
+              "pocket": 21,
+              "spheres": 12,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.2238309273186951,
+              "contact_Jaccard": 0.8
+            },
+            {
+              "pocket": 21,
+              "spheres": 12,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 0.5668826416751271,
+              "contact_Jaccard": 0.9
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 10,
+            "spheres": 30,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 2.6825648529482446,
+            "contact_Jaccard": 0.6428571428571429
+          },
+          "accepted": [
+            {
+              "pocket": 10,
+              "spheres": 30,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 2.6825648529482446,
+              "contact_Jaccard": 0.6428571428571429
+            },
+            {
+              "pocket": 10,
+              "spheres": 30,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 3.3427671491163617,
+              "contact_Jaccard": 0.4666666666666667
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 300,
+      "core_RMSD_A": 0.9611945798221674,
+      "dimer_centroid_sep_A": 23.910559490272583,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.8963948905445354,
+          "atoms_lt2_5": 3
+        },
+        "D": {
+          "min_A": 1.4703341545376365,
+          "atoms_lt2_5": 7
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_300",
+      "heavy_drift_A": 0,
+      "pocket_count": 29,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 3,
+            "spheres": 39,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 4.975921601596549,
+            "contact_Jaccard": 0.5555555555555556
+          },
+          "accepted": [
+            {
+              "pocket": 3,
+              "spheres": 39,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 4.975921601596549,
+              "contact_Jaccard": 0.5555555555555556
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 6,
+            "spheres": 46,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.751930968981493,
+            "contact_Jaccard": 0.7333333333333333
+          },
+          "accepted": [
+            {
+              "pocket": 6,
+              "spheres": 46,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.751930968981493,
+              "contact_Jaccard": 0.7333333333333333
+            },
+            {
+              "pocket": 6,
+              "spheres": 46,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.3925671093735277,
+              "contact_Jaccard": 0.6666666666666666
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 350,
+      "core_RMSD_A": 0.9864732868460884,
+      "dimer_centroid_sep_A": 24.172787481199023,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.064890017955192,
+          "atoms_lt2_5": 14
+        },
+        "D": {
+          "min_A": 0.8149465468567476,
+          "atoms_lt2_5": 5
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_350",
+      "heavy_drift_A": 0,
+      "pocket_count": 35,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 23,
+            "spheres": 9,
+            "reference_seed": "12217",
+            "reference_pocket": 8,
+            "centroid_distance_A": 1.0993669455447308,
+            "contact_Jaccard": 0.7777777777777778
+          },
+          "accepted": [
+            {
+              "pocket": 23,
+              "spheres": 9,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.0993669455447308,
+              "contact_Jaccard": 0.7777777777777778
+            },
+            {
+              "pocket": 23,
+              "spheres": 9,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 1.2093348453978747,
+              "contact_Jaccard": 0.5454545454545454
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 14,
+            "spheres": 35,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.4859994700130352,
+            "contact_Jaccard": 0.7333333333333333
+          },
+          "accepted": [
+            {
+              "pocket": 14,
+              "spheres": 35,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.4859994700130352,
+              "contact_Jaccard": 0.7333333333333333
+            },
+            {
+              "pocket": 14,
+              "spheres": 35,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 1.830113027876772,
+              "contact_Jaccard": 0.6666666666666666
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 400,
+      "core_RMSD_A": 1.0888243946246041,
+      "dimer_centroid_sep_A": 24.282227167905894,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 0.8827599194397908,
+          "atoms_lt2_5": 16
+        },
+        "D": {
+          "min_A": 2.0906573046354575,
+          "atoms_lt2_5": 4
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_400",
+      "heavy_drift_A": 0,
+      "pocket_count": 38,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 12,
+            "spheres": 11,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 3.430551701317675,
+            "contact_Jaccard": 0.7272727272727273
+          },
+          "accepted": [
+            {
+              "pocket": 12,
+              "spheres": 11,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 3.4825508055233803,
+              "contact_Jaccard": 0.5
+            },
+            {
+              "pocket": 12,
+              "spheres": 11,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 3.430551701317675,
+              "contact_Jaccard": 0.7272727272727273
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 19,
+            "spheres": 26,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.688280674563106,
+            "contact_Jaccard": 0.6923076923076923
+          },
+          "accepted": [
+            {
+              "pocket": 19,
+              "spheres": 26,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.688280674563106,
+              "contact_Jaccard": 0.6923076923076923
+            },
+            {
+              "pocket": 19,
+              "spheres": 26,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.5918956219006133,
+              "contact_Jaccard": 0.5
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 450,
+      "core_RMSD_A": 1.0263530903255136,
+      "dimer_centroid_sep_A": 24.12045435773721,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.3925552625479958,
+          "atoms_lt2_5": 11
+        },
+        "D": {
+          "min_A": 1.4329110835461691,
+          "atoms_lt2_5": 17
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_450",
+      "heavy_drift_A": 0,
+      "pocket_count": 29,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 14,
+            "spheres": 18,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 0.6554585688038443,
+            "contact_Jaccard": 0.9090909090909091
+          },
+          "accepted": [
+            {
+              "pocket": 14,
+              "spheres": 18,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.056587614951983,
+              "contact_Jaccard": 0.8181818181818182
+            },
+            {
+              "pocket": 14,
+              "spheres": 18,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 0.6554585688038443,
+              "contact_Jaccard": 0.9090909090909091
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 5,
+            "spheres": 20,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.3536465993786757,
+            "contact_Jaccard": 0.75
+          },
+          "accepted": [
+            {
+              "pocket": 5,
+              "spheres": 20,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.3536465993786757,
+              "contact_Jaccard": 0.75
+            },
+            {
+              "pocket": 5,
+              "spheres": 20,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.2101289495380443,
+              "contact_Jaccard": 0.5384615384615384
+            },
+            {
+              "pocket": 19,
+              "spheres": 13,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 2.70080600303551,
+              "contact_Jaccard": 0.46153846153846156
+            },
+            {
+              "pocket": 19,
+              "spheres": 13,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 1.7542083240054778,
+              "contact_Jaccard": 0.6363636363636364
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "4102727",
+      "time_ps": 500,
+      "core_RMSD_A": 1.0101357667952116,
+      "dimer_centroid_sep_A": 24.151930581871458,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.7048811282456446,
+          "atoms_lt2_5": 9
+        },
+        "D": {
+          "min_A": 1.5407491825915542,
+          "atoms_lt2_5": 11
+        }
+      },
+      "source_sha256": "6e90e0e42d5d5ee1d7df67a89501f0a038c1a8e94034585214179aca1ce70563",
+      "frame": "4102727_500",
+      "heavy_drift_A": 0,
+      "pocket_count": 26,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 7,
+            "spheres": 17,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 1.404862574884323,
+            "contact_Jaccard": 0.9090909090909091
+          },
+          "accepted": [
+            {
+              "pocket": 7,
+              "spheres": 17,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.4159172410334258,
+              "contact_Jaccard": 0.8181818181818182
+            },
+            {
+              "pocket": 7,
+              "spheres": 17,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 1.404862574884323,
+              "contact_Jaccard": 0.9090909090909091
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 6,
+            "spheres": 37,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.5854499687069172,
+            "contact_Jaccard": 0.7333333333333333
+          },
+          "accepted": [
+            {
+              "pocket": 6,
+              "spheres": 37,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.5854499687069172,
+              "contact_Jaccard": 0.7333333333333333
+            },
+            {
+              "pocket": 6,
+              "spheres": 37,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.029667714935027,
+              "contact_Jaccard": 0.6666666666666666
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 50,
+      "core_RMSD_A": 0.8850051410478522,
+      "dimer_centroid_sep_A": 23.847514650448588,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.885730540208064,
+          "atoms_lt2_5": 6
+        },
+        "D": {
+          "min_A": 1.95819250971875,
+          "atoms_lt2_5": 7
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_50",
+      "heavy_drift_A": 0,
+      "pocket_count": 23,
+      "leads": {
+        "M1_45": {
+          "passes": false,
+          "nearest": {
+            "pocket": 10,
+            "spheres": 26,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 6.2150533074463805,
+            "contact_Jaccard": 0.5714285714285714
+          },
+          "accepted": []
+        },
+        "RA11_M_01": {
+          "passes": false,
+          "nearest": {
+            "pocket": 11,
+            "spheres": 8,
+            "reference_seed": "84743",
+            "reference_pocket": 3,
+            "centroid_distance_A": 9.785468991218323,
+            "contact_Jaccard": 0.16666666666666666
+          },
+          "accepted": []
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 100,
+      "core_RMSD_A": 0.8882092022876724,
+      "dimer_centroid_sep_A": 23.924278598916313,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.9233771748519288,
+          "atoms_lt2_5": 4
+        },
+        "D": {
+          "min_A": 1.9400687128125313,
+          "atoms_lt2_5": 5
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_100",
+      "heavy_drift_A": 0,
+      "pocket_count": 24,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 14,
+            "spheres": 10,
+            "reference_seed": "12217",
+            "reference_pocket": 8,
+            "centroid_distance_A": 0.6536234344237329,
+            "contact_Jaccard": 1
+          },
+          "accepted": [
+            {
+              "pocket": 14,
+              "spheres": 10,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 0.6536234344237329,
+              "contact_Jaccard": 1
+            },
+            {
+              "pocket": 14,
+              "spheres": 10,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 0.9190793901803828,
+              "contact_Jaccard": 0.7272727272727273
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": false,
+          "nearest": {
+            "pocket": 12,
+            "spheres": 17,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 15.582962894737898,
+            "contact_Jaccard": 0.05555555555555555
+          },
+          "accepted": []
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 150,
+      "core_RMSD_A": 0.842786923702797,
+      "dimer_centroid_sep_A": 23.818365068877387,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.8694360007135735,
+          "atoms_lt2_5": 8
+        },
+        "D": {
+          "min_A": 2.162345106285997,
+          "atoms_lt2_5": 5
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_150",
+      "heavy_drift_A": 0,
+      "pocket_count": 24,
+      "leads": {
+        "M1_45": {
+          "passes": false,
+          "nearest": {
+            "pocket": 22,
+            "spheres": 18,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 14.503258488888102,
+            "contact_Jaccard": 0.0625
+          },
+          "accepted": []
+        },
+        "RA11_M_01": {
+          "passes": false,
+          "nearest": {
+            "pocket": 9,
+            "spheres": 24,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 5.059647665478801,
+            "contact_Jaccard": 0.4666666666666667
+          },
+          "accepted": []
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 200,
+      "core_RMSD_A": 0.8261725346905913,
+      "dimer_centroid_sep_A": 23.775811784950914,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 2.410072273508108,
+          "atoms_lt2_5": 3
+        },
+        "D": {
+          "min_A": 2.2460483403285907,
+          "atoms_lt2_5": 3
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_200",
+      "heavy_drift_A": 0,
+      "pocket_count": 30,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 8,
+            "spheres": 22,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 1.1819976230531268,
+            "contact_Jaccard": 0.9090909090909091
+          },
+          "accepted": [
+            {
+              "pocket": 8,
+              "spheres": 22,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.8218513030832832,
+              "contact_Jaccard": 0.8181818181818182
+            },
+            {
+              "pocket": 8,
+              "spheres": 22,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 1.1819976230531268,
+              "contact_Jaccard": 0.9090909090909091
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 6,
+            "spheres": 43,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.5757309579113878,
+            "contact_Jaccard": 0.9166666666666666
+          },
+          "accepted": [
+            {
+              "pocket": 6,
+              "spheres": 43,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.5757309579113878,
+              "contact_Jaccard": 0.9166666666666666
+            },
+            {
+              "pocket": 6,
+              "spheres": 43,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.1902119952229255,
+              "contact_Jaccard": 0.6923076923076923
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 250,
+      "core_RMSD_A": 0.8657519345706455,
+      "dimer_centroid_sep_A": 23.72269499986086,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 0.9283493881416757,
+          "atoms_lt2_5": 10
+        },
+        "D": {
+          "min_A": 1.830842300469843,
+          "atoms_lt2_5": 6
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_250",
+      "heavy_drift_A": 0,
+      "pocket_count": 26,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 12,
+            "spheres": 18,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 0.8545091561463518,
+            "contact_Jaccard": 1
+          },
+          "accepted": [
+            {
+              "pocket": 12,
+              "spheres": 18,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.605800588260222,
+              "contact_Jaccard": 0.7272727272727273
+            },
+            {
+              "pocket": 12,
+              "spheres": 18,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 0.8545091561463518,
+              "contact_Jaccard": 1
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 9,
+            "spheres": 11,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 2.5871094548853932,
+            "contact_Jaccard": 0.5833333333333334
+          },
+          "accepted": [
+            {
+              "pocket": 9,
+              "spheres": 11,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 2.5871094548853932,
+              "contact_Jaccard": 0.5833333333333334
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 300,
+      "core_RMSD_A": 0.9668309405333227,
+      "dimer_centroid_sep_A": 23.973107616284654,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 2.039955575761108,
+          "atoms_lt2_5": 6
+        },
+        "D": {
+          "min_A": 1.059933163254263,
+          "atoms_lt2_5": 11
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_300",
+      "heavy_drift_A": 0,
+      "pocket_count": 28,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 2,
+            "spheres": 43,
+            "reference_seed": "12217",
+            "reference_pocket": 8,
+            "centroid_distance_A": 3.9471357610131044,
+            "contact_Jaccard": 0.5625
+          },
+          "accepted": [
+            {
+              "pocket": 2,
+              "spheres": 43,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 3.9471357610131044,
+              "contact_Jaccard": 0.5625
+            },
+            {
+              "pocket": 2,
+              "spheres": 43,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 3.9747656637218007,
+              "contact_Jaccard": 0.625
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": false,
+          "nearest": {
+            "pocket": 9,
+            "spheres": 27,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 9.55240272785688,
+            "contact_Jaccard": 0.09090909090909091
+          },
+          "accepted": []
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 350,
+      "core_RMSD_A": 0.9611530844500819,
+      "dimer_centroid_sep_A": 23.988711624593645,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 2.1060233618933695,
+          "atoms_lt2_5": 4
+        },
+        "D": {
+          "min_A": 1.7411596865666765,
+          "atoms_lt2_5": 5
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_350",
+      "heavy_drift_A": 0,
+      "pocket_count": 19,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 17,
+            "spheres": 13,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 0.5756870262154252,
+            "contact_Jaccard": 0.7272727272727273
+          },
+          "accepted": [
+            {
+              "pocket": 17,
+              "spheres": 13,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.2975816856136784,
+              "contact_Jaccard": 1
+            },
+            {
+              "pocket": 17,
+              "spheres": 13,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 0.5756870262154252,
+              "contact_Jaccard": 0.7272727272727273
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 3,
+            "spheres": 42,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 1.4167490596615153,
+            "contact_Jaccard": 0.8333333333333334
+          },
+          "accepted": [
+            {
+              "pocket": 3,
+              "spheres": 42,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.4167490596615153,
+              "contact_Jaccard": 0.8333333333333334
+            },
+            {
+              "pocket": 3,
+              "spheres": 42,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.64250339424942,
+              "contact_Jaccard": 0.6153846153846154
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 400,
+      "core_RMSD_A": 1.030581872141077,
+      "dimer_centroid_sep_A": 24.14839644513213,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 2.033369800201014,
+          "atoms_lt2_5": 3
+        },
+        "D": {
+          "min_A": 1.9829376043417675,
+          "atoms_lt2_5": 5
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_400",
+      "heavy_drift_A": 0,
+      "pocket_count": 27,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 23,
+            "spheres": 14,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 0.5639605732368728,
+            "contact_Jaccard": 0.8
+          },
+          "accepted": [
+            {
+              "pocket": 23,
+              "spheres": 14,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.3366478228305954,
+              "contact_Jaccard": 0.7
+            },
+            {
+              "pocket": 23,
+              "spheres": 14,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 0.5639605732368728,
+              "contact_Jaccard": 0.8
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 8,
+            "spheres": 33,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 0.8081617611265887,
+            "contact_Jaccard": 0.9166666666666666
+          },
+          "accepted": [
+            {
+              "pocket": 8,
+              "spheres": 33,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 0.8081617611265887,
+              "contact_Jaccard": 0.9166666666666666
+            },
+            {
+              "pocket": 8,
+              "spheres": 33,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 1.1447807281075744,
+              "contact_Jaccard": 0.6923076923076923
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 450,
+      "core_RMSD_A": 1.0373777593876916,
+      "dimer_centroid_sep_A": 24.16807447052502,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 0.8516069511413792,
+          "atoms_lt2_5": 9
+        },
+        "D": {
+          "min_A": 2.178278608701031,
+          "atoms_lt2_5": 5
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_450",
+      "heavy_drift_A": 0,
+      "pocket_count": 25,
+      "leads": {
+        "M1_45": {
+          "passes": true,
+          "nearest": {
+            "pocket": 16,
+            "spheres": 9,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 2.956397020349365,
+            "contact_Jaccard": 0.8
+          },
+          "accepted": [
+            {
+              "pocket": 16,
+              "spheres": 9,
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 3.1232056928788765,
+              "contact_Jaccard": 0.5454545454545454
+            },
+            {
+              "pocket": 16,
+              "spheres": 9,
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 2.956397020349365,
+              "contact_Jaccard": 0.8
+            }
+          ]
+        },
+        "RA11_M_01": {
+          "passes": false,
+          "nearest": {
+            "pocket": 3,
+            "spheres": 103,
+            "reference_seed": "84743",
+            "reference_pocket": 3,
+            "centroid_distance_A": 6.327042580771394,
+            "contact_Jaccard": 0.43478260869565216
+          },
+          "accepted": []
+        }
+      }
+    },
+    {
+      "seed": "5170829",
+      "time_ps": 500,
+      "core_RMSD_A": 0.9486444357377778,
+      "dimer_centroid_sep_A": 24.0661342573485,
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.6809656580461116,
+          "atoms_lt2_5": 5
+        },
+        "D": {
+          "min_A": 2.079021003824352,
+          "atoms_lt2_5": 4
+        }
+      },
+      "source_sha256": "d7a32b53cd88f0f168c6c0d2fa02c401d93b6ca42c81f59450e2a94b1cf75935",
+      "frame": "5170829_500",
+      "heavy_drift_A": 0,
+      "pocket_count": 28,
+      "leads": {
+        "M1_45": {
+          "passes": false,
+          "nearest": {
+            "pocket": 6,
+            "spheres": 33,
+            "reference_seed": "84743",
+            "reference_pocket": 10,
+            "centroid_distance_A": 5.087425131619833,
+            "contact_Jaccard": 0.5625
+          },
+          "accepted": []
+        },
+        "RA11_M_01": {
+          "passes": true,
+          "nearest": {
+            "pocket": 9,
+            "spheres": 37,
+            "reference_seed": "12217",
+            "reference_pocket": 7,
+            "centroid_distance_A": 0.9939588978684154,
+            "contact_Jaccard": 0.7857142857142857
+          },
+          "accepted": [
+            {
+              "pocket": 9,
+              "spheres": 37,
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 0.9939588978684154,
+              "contact_Jaccard": 0.7857142857142857
+            },
+            {
+              "pocket": 9,
+              "spheres": 37,
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.0715973533358216,
+              "contact_Jaccard": 0.7142857142857143
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "M1_45": {
+      "4102727": {
+        "n": 10,
+        "pass_count": 8,
+        "pass_times_ps": [
+          50,
+          100,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500
+        ],
+        "centroid_min_A": 0.5668826416751271,
+        "centroid_max_A": 14.15931533547261
+      },
+      "5170829": {
+        "n": 10,
+        "pass_count": 7,
+        "pass_times_ps": [
+          100,
+          200,
+          250,
+          300,
+          350,
+          400,
+          450
+        ],
+        "centroid_min_A": 0.5639605732368728,
+        "centroid_max_A": 14.503258488888102
+      }
+    },
+    "RA11_M_01": {
+      "4102727": {
+        "n": 10,
+        "pass_count": 9,
+        "pass_times_ps": [
+          50,
+          100,
+          150,
+          250,
+          300,
+          350,
+          400,
+          450,
+          500
+        ],
+        "centroid_min_A": 0.8687860390270329,
+        "centroid_max_A": 3.2206283906314264
+      },
+      "5170829": {
+        "n": 10,
+        "pass_count": 5,
+        "pass_times_ps": [
+          200,
+          250,
+          350,
+          400,
+          500
+        ],
+        "centroid_min_A": 0.8081617611265887,
+        "centroid_max_A": 15.582962894737898
+      }
+    }
+  },
+  "scope": "20 fixed diagnostic snapshots (50ps intervals); adjacent times correlated, not equilibrium occupancy or affinity. Same native MOE AlphaSites and frozen discovery gates; no ligand docking or new MD."
+}
