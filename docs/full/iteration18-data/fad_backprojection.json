@@ -1,0 +1,726 @@
+{
+  "scope": "Rigid core alignment backprojects corrected oxidized FAD heavy atoms onto historical receptor protein without FAD relaxation; clashes are compatibility alarms, not evidence of irrecoverable apo collapse or ligand competition. Sites C/D as topology labels. Native clean snapshot controls included.",
+  "rows": [
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "holo",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.477861667959587,
+        "closest_atom": "B:THR148:OG1",
+        "closest_lig_index_0": 24,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 1,
+        "ligand_atoms_lt2p5A": 1,
+        "pairs_vdw_overlap_gt0p5A": 2,
+        "max_vdw_overlap_A": 0.562138332040413
+      },
+      "fit_RMSD_A": 0.5129140687542604,
+      "closest_FAD_atom_name": "O4'"
+    },
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "holo",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.9242772336779057,
+        "closest_atom": "B:GLN67:NE2",
+        "closest_lig_index_0": 32,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 3,
+        "ligand_atoms_lt2p5A": 3,
+        "pairs_vdw_overlap_gt0p5A": 6,
+        "max_vdw_overlap_A": 1.1457227663220946
+      },
+      "fit_RMSD_A": 0.5129140687542604,
+      "closest_FAD_atom_name": "O1A"
+    },
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "apo12217",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.1305229372035672,
+        "closest_atom": "B:TYR156:OH",
+        "closest_lig_index_0": 2,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 6,
+        "ligand_atoms_lt2p5A": 5,
+        "pairs_vdw_overlap_gt0p5A": 10,
+        "max_vdw_overlap_A": 1.177589157488224
+      },
+      "fit_RMSD_A": 0.9655647019491976,
+      "closest_FAD_atom_name": "O2"
+    },
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "apo12217",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.8832195789480048,
+        "closest_atom": "A:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 6,
+        "ligand_atoms_lt2p5A": 6,
+        "pairs_vdw_overlap_gt0p5A": 13,
+        "max_vdw_overlap_A": 1.1867804210519954
+      },
+      "fit_RMSD_A": 0.9655647019491976,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "apo84743",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 1.0949447727204675,
+        "closest_atom": "A:PRO69:CG",
+        "closest_lig_index_0": 13,
+        "pairs_lt_2A": 3,
+        "ligand_atoms_lt2A": 3,
+        "pairs_lt_2p5A": 13,
+        "ligand_atoms_lt2p5A": 9,
+        "pairs_vdw_overlap_gt0p5A": 18,
+        "max_vdw_overlap_A": 2.3050552272795324
+      },
+      "fit_RMSD_A": 0.965542799892581,
+      "closest_FAD_atom_name": "C8M"
+    },
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "apo84743",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 0.330865359884922,
+        "closest_atom": "A:GLN105:OE1",
+        "closest_lig_index_0": 9,
+        "pairs_lt_2A": 8,
+        "ligand_atoms_lt2A": 4,
+        "pairs_lt_2p5A": 19,
+        "ligand_atoms_lt2p5A": 11,
+        "pairs_vdw_overlap_gt0p5A": 25,
+        "max_vdw_overlap_A": 2.8891346401150777
+      },
+      "fit_RMSD_A": 0.965542799892581,
+      "closest_FAD_atom_name": "C6"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "holo",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.481450155789393,
+        "closest_atom": "B:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 1,
+        "ligand_atoms_lt2p5A": 1,
+        "pairs_vdw_overlap_gt0p5A": 3,
+        "max_vdw_overlap_A": 0.5885498442106072
+      },
+      "fit_RMSD_A": 0.5388281462722743,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "holo",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 2.0992304681352656,
+        "closest_atom": "B:GLN67:NE2",
+        "closest_lig_index_0": 32,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 3,
+        "ligand_atoms_lt2p5A": 3,
+        "pairs_vdw_overlap_gt0p5A": 4,
+        "max_vdw_overlap_A": 0.9707695318647347
+      },
+      "fit_RMSD_A": 0.5388281462722743,
+      "closest_FAD_atom_name": "O1A"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "apo12217",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 1.6814583899542057,
+        "closest_atom": "A:PRO69:CG",
+        "closest_lig_index_0": 13,
+        "pairs_lt_2A": 2,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 7,
+        "ligand_atoms_lt2p5A": 6,
+        "pairs_vdw_overlap_gt0p5A": 10,
+        "max_vdw_overlap_A": 1.7185416100457942
+      },
+      "fit_RMSD_A": 0.9813808801120034,
+      "closest_FAD_atom_name": "C8M"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "apo12217",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.6962141748244732,
+        "closest_atom": "A:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 7,
+        "ligand_atoms_lt2p5A": 7,
+        "pairs_vdw_overlap_gt0p5A": 12,
+        "max_vdw_overlap_A": 1.373785825175527
+      },
+      "fit_RMSD_A": 0.9813808801120034,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "apo84743",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 1.0009842652232153,
+        "closest_atom": "A:PRO69:CG",
+        "closest_lig_index_0": 13,
+        "pairs_lt_2A": 2,
+        "ligand_atoms_lt2A": 2,
+        "pairs_lt_2p5A": 14,
+        "ligand_atoms_lt2p5A": 9,
+        "pairs_vdw_overlap_gt0p5A": 17,
+        "max_vdw_overlap_A": 2.3990157347767846
+      },
+      "fit_RMSD_A": 0.9748794937094005,
+      "closest_FAD_atom_name": "C8M"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "apo84743",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 0.3676463221278011,
+        "closest_atom": "A:GLN105:OE1",
+        "closest_lig_index_0": 9,
+        "pairs_lt_2A": 8,
+        "ligand_atoms_lt2A": 4,
+        "pairs_lt_2p5A": 22,
+        "ligand_atoms_lt2p5A": 11,
+        "pairs_vdw_overlap_gt0p5A": 27,
+        "max_vdw_overlap_A": 2.8523536778721987
+      },
+      "fit_RMSD_A": 0.9748794937094005,
+      "closest_FAD_atom_name": "C6"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "holo",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.475769041660765,
+        "closest_atom": "B:THR148:OG1",
+        "closest_lig_index_0": 24,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 1,
+        "ligand_atoms_lt2p5A": 1,
+        "pairs_vdw_overlap_gt0p5A": 1,
+        "max_vdw_overlap_A": 0.5642309583392349
+      },
+      "fit_RMSD_A": 0.5450292671689493,
+      "closest_FAD_atom_name": "O4'"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "holo",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.774376554309573,
+        "closest_atom": "B:GLN67:NE2",
+        "closest_lig_index_0": 32,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 3,
+        "ligand_atoms_lt2p5A": 3,
+        "pairs_vdw_overlap_gt0p5A": 5,
+        "max_vdw_overlap_A": 1.2956234456904272
+      },
+      "fit_RMSD_A": 0.5450292671689493,
+      "closest_FAD_atom_name": "O1A"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "apo12217",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.06616792494355,
+        "closest_atom": "A:PRO69:CG",
+        "closest_lig_index_0": 13,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 6,
+        "ligand_atoms_lt2p5A": 5,
+        "pairs_vdw_overlap_gt0p5A": 11,
+        "max_vdw_overlap_A": 1.33383207505645
+      },
+      "fit_RMSD_A": 0.9695528356838441,
+      "closest_FAD_atom_name": "C8M"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "apo12217",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.894413797949169,
+        "closest_atom": "A:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 7,
+        "ligand_atoms_lt2p5A": 7,
+        "pairs_vdw_overlap_gt0p5A": 11,
+        "max_vdw_overlap_A": 1.1755862020508312
+      },
+      "fit_RMSD_A": 0.9695528356838441,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "apo84743",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 0.9831444429972365,
+        "closest_atom": "A:PRO69:CG",
+        "closest_lig_index_0": 13,
+        "pairs_lt_2A": 5,
+        "ligand_atoms_lt2A": 4,
+        "pairs_lt_2p5A": 14,
+        "ligand_atoms_lt2p5A": 9,
+        "pairs_vdw_overlap_gt0p5A": 18,
+        "max_vdw_overlap_A": 2.4168555570027634
+      },
+      "fit_RMSD_A": 0.9851462444290844,
+      "closest_FAD_atom_name": "C8M"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "apo84743",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 0.31738031648136217,
+        "closest_atom": "A:GLN105:OE1",
+        "closest_lig_index_0": 9,
+        "pairs_lt_2A": 8,
+        "ligand_atoms_lt2A": 4,
+        "pairs_lt_2p5A": 20,
+        "ligand_atoms_lt2p5A": 11,
+        "pairs_vdw_overlap_gt0p5A": 28,
+        "max_vdw_overlap_A": 2.9026196835186377
+      },
+      "fit_RMSD_A": 0.9851462444290844,
+      "closest_FAD_atom_name": "C6"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "holo",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.3852575081517156,
+        "closest_atom": "B:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 2,
+        "ligand_atoms_lt2p5A": 2,
+        "pairs_vdw_overlap_gt0p5A": 2,
+        "max_vdw_overlap_A": 0.6847424918482847
+      },
+      "fit_RMSD_A": 0.5359349866006987,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "holo",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 2.1302625643277073,
+        "closest_atom": "B:GLN67:NE2",
+        "closest_lig_index_0": 32,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 3,
+        "ligand_atoms_lt2p5A": 3,
+        "pairs_vdw_overlap_gt0p5A": 5,
+        "max_vdw_overlap_A": 0.939737435672293
+      },
+      "fit_RMSD_A": 0.5359349866006987,
+      "closest_FAD_atom_name": "O1A"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "apo12217",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.0657061454960366,
+        "closest_atom": "B:TYR156:OH",
+        "closest_lig_index_0": 2,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 8,
+        "ligand_atoms_lt2p5A": 7,
+        "pairs_vdw_overlap_gt0p5A": 10,
+        "max_vdw_overlap_A": 1.275324046294375
+      },
+      "fit_RMSD_A": 0.984438500965536,
+      "closest_FAD_atom_name": "O2"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "apo12217",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.720468298423746,
+        "closest_atom": "A:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 5,
+        "ligand_atoms_lt2p5A": 5,
+        "pairs_vdw_overlap_gt0p5A": 12,
+        "max_vdw_overlap_A": 1.3495317015762542
+      },
+      "fit_RMSD_A": 0.984438500965536,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "apo84743",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 1.0332335122002962,
+        "closest_atom": "A:PRO69:CG",
+        "closest_lig_index_0": 13,
+        "pairs_lt_2A": 3,
+        "ligand_atoms_lt2A": 3,
+        "pairs_lt_2p5A": 12,
+        "ligand_atoms_lt2p5A": 8,
+        "pairs_vdw_overlap_gt0p5A": 18,
+        "max_vdw_overlap_A": 2.366766487799704
+      },
+      "fit_RMSD_A": 0.964710209109333,
+      "closest_FAD_atom_name": "C8M"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "apo84743",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 0.3071963448360946,
+        "closest_atom": "A:GLN105:OE1",
+        "closest_lig_index_0": 9,
+        "pairs_lt_2A": 9,
+        "ligand_atoms_lt2A": 4,
+        "pairs_lt_2p5A": 20,
+        "ligand_atoms_lt2p5A": 10,
+        "pairs_vdw_overlap_gt0p5A": 26,
+        "max_vdw_overlap_A": 2.912803655163905
+      },
+      "fit_RMSD_A": 0.964710209109333,
+      "closest_FAD_atom_name": "C6"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "holo",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.578594013091599,
+        "closest_atom": "B:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 2,
+        "max_vdw_overlap_A": 0.5615394936162064
+      },
+      "fit_RMSD_A": 0.5408880098285935,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "holo",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.8509870230803445,
+        "closest_atom": "B:GLN67:NE2",
+        "closest_lig_index_0": 32,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 3,
+        "ligand_atoms_lt2p5A": 3,
+        "pairs_vdw_overlap_gt0p5A": 6,
+        "max_vdw_overlap_A": 1.2190129769196558
+      },
+      "fit_RMSD_A": 0.5408880098285935,
+      "closest_FAD_atom_name": "O1A"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "apo12217",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.186001320992109,
+        "closest_atom": "B:TYR156:OH",
+        "closest_lig_index_0": 2,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 6,
+        "ligand_atoms_lt2p5A": 5,
+        "pairs_vdw_overlap_gt0p5A": 10,
+        "max_vdw_overlap_A": 1.1862747480342133
+      },
+      "fit_RMSD_A": 0.9827534074865133,
+      "closest_FAD_atom_name": "O2"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "apo12217",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 1.7463042029787192,
+        "closest_atom": "A:HIS12:NE2",
+        "closest_lig_index_0": 29,
+        "pairs_lt_2A": 1,
+        "ligand_atoms_lt2A": 1,
+        "pairs_lt_2p5A": 6,
+        "ligand_atoms_lt2p5A": 5,
+        "pairs_vdw_overlap_gt0p5A": 10,
+        "max_vdw_overlap_A": 1.323695797021281
+      },
+      "fit_RMSD_A": 0.9827534074865133,
+      "closest_FAD_atom_name": "O2P"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "apo84743",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 1.1330778582453516,
+        "closest_atom": "A:PRO69:CG",
+        "closest_lig_index_0": 13,
+        "pairs_lt_2A": 3,
+        "ligand_atoms_lt2A": 3,
+        "pairs_lt_2p5A": 13,
+        "ligand_atoms_lt2p5A": 9,
+        "pairs_vdw_overlap_gt0p5A": 17,
+        "max_vdw_overlap_A": 2.266922141754648
+      },
+      "fit_RMSD_A": 0.9708968116639194,
+      "closest_FAD_atom_name": "C8M"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "apo84743",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 0.3643702214453337,
+        "closest_atom": "A:GLN105:OE1",
+        "closest_lig_index_0": 9,
+        "pairs_lt_2A": 8,
+        "ligand_atoms_lt2A": 4,
+        "pairs_lt_2p5A": 17,
+        "ligand_atoms_lt2p5A": 10,
+        "pairs_vdw_overlap_gt0p5A": 26,
+        "max_vdw_overlap_A": 2.855629778554666
+      },
+      "fit_RMSD_A": 0.9708968116639194,
+      "closest_FAD_atom_name": "C6"
+    },
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "native_clean",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.6924130333572776,
+        "closest_atom": "B:ASN19:ND2",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.37758696664272273
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    },
+    {
+      "clean_geometry": "clean_min",
+      "historic_receptor": "native_clean",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 2.7763673060965974,
+        "closest_atom": "A:ASN19:ND2",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.29363269390340285
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "native_clean",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.8041127653706956,
+        "closest_atom": "B:ASN19:ND2",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.28100133754644796
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed1",
+      "historic_receptor": "native_clean",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 2.7565058712136947,
+        "closest_atom": "A:ASN19:N",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.31349412878630556
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "native_clean",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.6877897569934315,
+        "closest_atom": "B:ASN19:ND2",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.45640593888573955
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    },
+    {
+      "clean_geometry": "clean_5ps_seed2",
+      "historic_receptor": "native_clean",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 2.6639884431120713,
+        "closest_atom": "A:GLY151:N",
+        "closest_lig_index_0": 2,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.406011556887929
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O2"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "native_clean",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.638230931267259,
+        "closest_atom": "B:ASN19:ND2",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.43176906873274135
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    },
+    {
+      "clean_geometry": "clean_50ps_160001",
+      "historic_receptor": "native_clean",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 2.6365992846483253,
+        "closest_atom": "B:GLN67:NE2",
+        "closest_lig_index_0": 32,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.433400715351675
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1A"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "native_clean",
+      "FAD_site": "C",
+      "clash": {
+        "min_A": 2.719090136617753,
+        "closest_atom": "B:ASN19:ND2",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.35090986338224717
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    },
+    {
+      "clean_geometry": "clean_50ps_160002",
+      "historic_receptor": "native_clean",
+      "FAD_site": "D",
+      "clash": {
+        "min_A": 2.783386605812982,
+        "closest_atom": "A:ASN19:ND2",
+        "closest_lig_index_0": 28,
+        "pairs_lt_2A": 0,
+        "ligand_atoms_lt2A": 0,
+        "pairs_lt_2p5A": 0,
+        "ligand_atoms_lt2p5A": 0,
+        "pairs_vdw_overlap_gt0p5A": 0,
+        "max_vdw_overlap_A": 0.28661339418701814
+      },
+      "fit_RMSD_A": 0,
+      "closest_FAD_atom_name": "O1P"
+    }
+  ],
+  "source_result_sha256": "0de6d653f7a1780d2c88b00cdfdc8fb707b3f90a9a98d1e82124aa7e504d2fbb"
+}
