@@ -6460,5 +6460,38 @@
       "contactMedian": 0.8632222488611844,
       "maxConstraint": 0.00001100290848690388
     }
-  ]
+  ],
+  "matched_platform_parity": {
+    "scope": "Full system same OpenMM engine CPU/OpenCL, no independent reciprocal PME",
+    "results": [
+      {
+        "condition": "P187S_ox",
+        "CPU_E_kJ_mol": -1171019.922977135,
+        "OpenCL_E_kJ_mol": -1171019.8663460622,
+        "delta_E_kJ_mol": 0.056631072890013456,
+        "force_relative_L2": 0.00003043905837301988,
+        "max_atom_force_delta_kJ_mol_nm": 0.6254238399562085
+      },
+      {
+        "condition": "WT_ox",
+        "CPU_E_kJ_mol": -1178905.3802242328,
+        "OpenCL_E_kJ_mol": -1178905.2100590481,
+        "delta_E_kJ_mol": 0.1701651846524328,
+        "force_relative_L2": 0.00003111869487617456,
+        "max_atom_force_delta_kJ_mol_nm": 0.7035834599157225
+      },
+      {
+        "condition": "P187S_red",
+        "CPU_E_kJ_mol": -1179393.4404879287,
+        "OpenCL_E_kJ_mol": -1179393.4945180942,
+        "delta_E_kJ_mol": -0.054030165541917086,
+        "force_relative_L2": 0.000030329207134076825,
+        "max_atom_force_delta_kJ_mol_nm": 0.5584737942112666
+      }
+    ]
+  },
+  "NVT_50ps": {
+    "status": "running",
+    "scope": "Six continuations from existing 5 ps state to 50 ps total, interleaved matched conditions and seeds, 45 ps extra each; no production MD, no NPT scheduled until terminal gate."
+  }
 }
