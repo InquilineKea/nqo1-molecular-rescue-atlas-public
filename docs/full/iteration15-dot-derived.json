@@ -1333,7 +1333,7 @@
     "candidate_state_sha256": "b7b15992c64a6aa4d08bf82b8274c84c7664b85cdfb8e39f69e8d215ac8556c4"
   },
   "quantum_pilot": {
-    "status": "running",
+    "status": "stopped after first timeout",
     "engine": "PySCF 2.15.1 / D3 1.7.0",
     "method": "PBE0-D3(BJ)/def2-SVPD C-PCM ε=78.4",
     "charge": -1,
@@ -1361,7 +1361,50 @@
       -0.88272,
       3.55164
     ],
-    "scope": "Single point electronic energies on matched archived MM-relaxed coordinates. Not DFT-relaxed barrier, free energy or refit."
+    "scope": "Single point electronic energies on matched archived MM-relaxed coordinates. Not DFT-relaxed barrier, free energy or refit.",
+    "completed_count": 0,
+    "summary": "0° timed out after 720 s at SCF cycle 11; explicit convergence and D3(BJ) energy were not saved. Other two angles were not launched. No relative DFT energy or parameter fit is justified.",
+    "results": [
+      {
+        "angle_deg": 0,
+        "status": "TIMEOUT",
+        "wall_s": 720,
+        "convergence_confirmed": false,
+        "final_D3_BJ_written": false,
+        "scf_cycles": 11,
+        "last_scf_delta_E_Eh_nonfinal": -5.74e-10,
+        "last_scf_gradient_norm_Eh_nonfinal": 0.0000362
+      },
+      {
+        "angle_deg": -90,
+        "status": "NOT_LAUNCHED_STOP_ON_FAILURE",
+        "wall_s": null,
+        "convergence_confirmed": false,
+        "final_D3_BJ_written": false,
+        "scf_cycles": null,
+        "last_scf_delta_E_Eh_nonfinal": null,
+        "last_scf_gradient_norm_Eh_nonfinal": null
+      },
+      {
+        "angle_deg": 120,
+        "status": "NOT_LAUNCHED_STOP_ON_FAILURE",
+        "wall_s": null,
+        "convergence_confirmed": false,
+        "final_D3_BJ_written": false,
+        "scf_cycles": null,
+        "last_scf_delta_E_Eh_nonfinal": null,
+        "last_scf_gradient_norm_Eh_nonfinal": null
+      }
+    ],
+    "terminal_source_hashes": {
+      "inputs.json": "f2ec13b36f968dab55325e6894b5974d9ca42b96b155fe5bf57bfb69a3e0d6ca",
+      "input_validation.json": "21f68e73af784c60640c9cfd5bcd0a299b55de278d9948163a95083ca65e0837",
+      "run_point.py": "a3d0e53786a6fb6719ada45d1d405fe39fa930f78d5ef2814332fb42ddaeb898",
+      "run_queue.sh": "3e8bbfd09f3e1ff4456ee3685b83cba6a6d5bb1b4b46f23e6e97e80edf6cdcf9",
+      "queue.log": "60d48fd90d1150b075edf14b01cf140995fa853878416b096d5d432ac0d893f6",
+      "BPPSA_anion_c_+000.log": "3bb563cef739db6fb3d7f2d649b3c5716c3b9f1b2b02248fa5f6db22ca3e7970",
+      "BPPSA_anion_c_+000.json": "c0b860dd87f54a33069dc35d6bf37ad7bfcad38213fff2c287db756d4ce7dd78"
+    }
   },
   "constraints_projection": {
     "scope": "Actual same-OpenMM platform and force tangent projection on two saved whole-system minimized states. Raw force includes constraint-normal components. No force-field cross-engine or production trajectory.",
