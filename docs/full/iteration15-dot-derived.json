@@ -2177,5 +2177,79 @@
         "gradient_rms": 1642.728575256524
       }
     ]
+  },
+  "tight_constraint_projection": {
+    "scope": "Actual same-OpenMM platform and force tangent projection on two saved whole-system minimized states. Raw force includes constraint-normal components. No force-field cross-engine or production trajectory.",
+    "constraints": 68559,
+    "constraint_components": 24236,
+    "cpu": [
+      {
+        "stage": "tight_candidate",
+        "E_kJ_mol": -1171018.515859157,
+        "raw_max": 2718.4159746218384,
+        "raw_rms_components": 598.2102137410864,
+        "tangent_max": 673.2535830209471,
+        "tangent_rms_components": 4.58192252741082,
+        "max_FAD_tangent": 673.2535830209471,
+        "max_constraint_relative_error": 0.0000049929761297695654,
+        "rms_constraint_relative_error": 2.869471908447793e-7,
+        "top_projected": [
+          {
+            "chain": "D",
+            "res": "FAD",
+            "resid": "1",
+            "atom": "C2",
+            "force_kJ_mol_nm": 673.2535830209471
+          },
+          {
+            "chain": "C",
+            "res": "FAD",
+            "resid": "1",
+            "atom": "C2",
+            "force_kJ_mol_nm": 481.91415001940373
+          },
+          {
+            "chain": "D",
+            "res": "FAD",
+            "resid": "1",
+            "atom": "N3",
+            "force_kJ_mol_nm": 420.5997507099265
+          },
+          {
+            "chain": "D",
+            "res": "FAD",
+            "resid": "1",
+            "atom": "O2",
+            "force_kJ_mol_nm": 349.23936625587254
+          },
+          {
+            "chain": "D",
+            "res": "FAD",
+            "resid": "1",
+            "atom": "C4",
+            "force_kJ_mol_nm": 309.85158895579985
+          }
+        ]
+      }
+    ],
+    "opencl": [
+      {
+        "stage": "tight_candidate",
+        "E_kJ_mol": -1171018.4191828244,
+        "raw_max": 2718.389242857256
+      }
+    ],
+    "platform_parity": [
+      {
+        "stage": "tight_candidate",
+        "delta_E_kJ_mol": 0.09667633264325559,
+        "relative_L2_force": 0.000031324486725883664,
+        "max_atom_delta_F_kJ_mol_nm": 0.582073382934251
+      }
+    ]
+  },
+  "short_unliganded_smoke": {
+    "status": "running",
+    "scope": "Two 5 ps restrained numerical smoke tests, no long or unrestrained MD. Pragmatic static gate passed; full chemistry and independent engine accuracy remain unestablished."
   }
 }
