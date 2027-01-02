@@ -1,0 +1,4525 @@
+{
+  "decks": [
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "representation": "intact_ligand",
+      "charge": -1,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": -11.1598841623,
+          "water": -90.4441273589,
+          "shortest_non12_13_distance_A": 2.3687629716914382,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -65.28863,
+          "pm7_cosmo": -136.05452
+        },
+        {
+          "angle": -165,
+          "gas": -11.2765917148,
+          "water": -90.5914611117,
+          "shortest_non12_13_distance_A": 2.3687629678670117,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": -11.072288386,
+          "water": -90.3936383502,
+          "shortest_non12_13_distance_A": 2.3687629695073604,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": -10.7174217714,
+          "water": -89.7805444936,
+          "shortest_non12_13_distance_A": 2.368762966503259,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": -10.3290734948,
+          "water": -88.6685411149,
+          "shortest_non12_13_distance_A": 2.36876297075883,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -66.953,
+          "pm7_cosmo": -134.15388
+        },
+        {
+          "angle": -105,
+          "gas": -9.8646150055,
+          "water": -87.1271519595,
+          "shortest_non12_13_distance_A": 2.3687629652602324,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": -6.799968533,
+          "water": -82.9134921982,
+          "shortest_non12_13_distance_A": 2.3687629659168974,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": 24.2274588165,
+          "water": -50.870265621,
+          "shortest_non12_13_distance_A": 2.1602769626528207,
+          "atom_pair": [
+            "11Br",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 124.0295402029,
+          "water": 49.6668974791,
+          "shortest_non12_13_distance_A": 1.933983544314558,
+          "atom_pair": [
+            "11Br",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -48.27736,
+          "pm7_cosmo": -115.14561
+        },
+        {
+          "angle": -45,
+          "gas": 85.1675188912,
+          "water": 11.1128226993,
+          "shortest_non12_13_distance_A": 2.0200711268250915,
+          "atom_pair": [
+            "11Br",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": 27.0215228065,
+          "water": -47.0512626684,
+          "shortest_non12_13_distance_A": 2.1838378849018514,
+          "atom_pair": [
+            "10C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 19.134880719,
+          "water": -54.8192327179,
+          "shortest_non12_13_distance_A": 2.0832349883862915,
+          "atom_pair": [
+            "10C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 16.4174340736,
+          "water": -56.901987425,
+          "shortest_non12_13_distance_A": 2.205583433445991,
+          "atom_pair": [
+            "10C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -55.21969,
+          "pm7_cosmo": -124.24902
+        },
+        {
+          "angle": 15,
+          "gas": 34.5304292945,
+          "water": -38.2010005705,
+          "shortest_non12_13_distance_A": 2.078341549328444,
+          "atom_pair": [
+            "6C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 224.0011752745,
+          "water": 150.9627209877,
+          "shortest_non12_13_distance_A": 1.6561762261996789,
+          "atom_pair": [
+            "6C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 768.8049583039,
+          "water": 694.5790971171,
+          "shortest_non12_13_distance_A": 1.4718202910725198,
+          "atom_pair": [
+            "6C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 3892.1533941459,
+          "water": 3816.3266498197,
+          "shortest_non12_13_distance_A": 1.0185576334769098,
+          "atom_pair": [
+            "17H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 18.02438,
+          "pm7_cosmo": -54.24019
+        },
+        {
+          "angle": 75,
+          "gas": 4072.8015392956,
+          "water": 3995.1390780431,
+          "shortest_non12_13_distance_A": 1.0154170809403922,
+          "atom_pair": [
+            "17H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 442.2324810127,
+          "water": 363.1537717804,
+          "shortest_non12_13_distance_A": 1.3012770803300053,
+          "atom_pair": [
+            "17H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 343.142946751,
+          "water": 263.185155592,
+          "shortest_non12_13_distance_A": 1.2395916128355555,
+          "atom_pair": [
+            "17H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 16.9134605179,
+          "water": -63.2202236155,
+          "shortest_non12_13_distance_A": 1.5319508619073186,
+          "atom_pair": [
+            "17H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -63.23018,
+          "pm7_cosmo": -135.76182
+        },
+        {
+          "angle": 135,
+          "gas": -9.144378071,
+          "water": -89.0667644414,
+          "shortest_non12_13_distance_A": 2.0171664903463373,
+          "atom_pair": [
+            "17H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": -10.3211181614,
+          "water": -89.90161901,
+          "shortest_non12_13_distance_A": 2.3687629635391674,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": -10.8365021215,
+          "water": -90.1681051875,
+          "shortest_non12_13_distance_A": 2.368762967185919,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": -165,
+        "range_kcal": 4084.0781310104
+      },
+      "water": {
+        "n": 24,
+        "min_angle": -165,
+        "range_kcal": 4085.7305391548
+      },
+      "pm7_gas": {
+        "n": 6,
+        "min_angle": -120,
+        "range_kcal": 84.97738000000001
+      },
+      "pm7_cosmo": {
+        "n": 6,
+        "min_angle": -180,
+        "range_kcal": 81.81433
+      },
+      "severe": 0
+    },
+    {
+      "deck": "BPPSA_anion_b_pyr_CNpyrSO2N",
+      "representation": "intact_ligand",
+      "charge": -1,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": -11.5961324167,
+          "water": -89.6171008835,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -165,
+          "gas": -11.7333349571,
+          "water": -89.9908423778,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": -10.5369322208,
+          "water": -88.7302371235,
+          "shortest_non12_13_distance_A": 2.3203357634346435,
+          "atom_pair": [
+            "3O",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": -8.8523651722,
+          "water": -86.8999506799,
+          "shortest_non12_13_distance_A": 2.282105958576045,
+          "atom_pair": [
+            "3O",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": -7.8054300305,
+          "water": -85.9047157764,
+          "shortest_non12_13_distance_A": 2.269433827875808,
+          "atom_pair": [
+            "1O",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -105,
+          "gas": -8.4933770858,
+          "water": -86.9480806005,
+          "shortest_non12_13_distance_A": 2.268477972292325,
+          "atom_pair": [
+            "1O",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": -9.7725001622,
+          "water": -88.6991222222,
+          "shortest_non12_13_distance_A": 2.354823731375259,
+          "atom_pair": [
+            "1O",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": -10.9526996338,
+          "water": -90.2295680612,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": -10.9537034095,
+          "water": -90.157095044,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -45,
+          "gas": -9.6430225106,
+          "water": -88.3220055746,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": -5.2751636398,
+          "water": -83.255285819,
+          "shortest_non12_13_distance_A": 2.2300766601511066,
+          "atom_pair": [
+            "4N",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 3.3220682806,
+          "water": -73.9793297603,
+          "shortest_non12_13_distance_A": 2.0443787367562116,
+          "atom_pair": [
+            "4N",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 10.4097115357,
+          "water": -66.4047488642,
+          "shortest_non12_13_distance_A": 1.9645557513038625,
+          "atom_pair": [
+            "4N",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 15,
+          "gas": 4.2552617966,
+          "water": -72.3184119467,
+          "shortest_non12_13_distance_A": 2.0087394984049523,
+          "atom_pair": [
+            "4N",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": -6.6223807512,
+          "water": -83.2017719254,
+          "shortest_non12_13_distance_A": 2.1666069894681383,
+          "atom_pair": [
+            "4N",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": -12.9154891298,
+          "water": -89.5711322507,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": -14.8643466685,
+          "water": -91.5190219517,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 75,
+          "gas": -13.3350846615,
+          "water": -89.8789342987,
+          "shortest_non12_13_distance_A": 2.335378859034613,
+          "atom_pair": [
+            "4N",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": -6.643375403,
+          "water": -82.898925653,
+          "shortest_non12_13_distance_A": 2.1264221598031514,
+          "atom_pair": [
+            "4N",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 3.335525247,
+          "water": -72.7224010515,
+          "shortest_non12_13_distance_A": 2.0101274345136906,
+          "atom_pair": [
+            "4N",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 5.796792081,
+          "water": -70.2818145638,
+          "shortest_non12_13_distance_A": 2.0108707436861875,
+          "atom_pair": [
+            "4N",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 135,
+          "gas": -0.3905346159,
+          "water": -76.7144676121,
+          "shortest_non12_13_distance_A": 2.128481621088183,
+          "atom_pair": [
+            "4N",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": -6.4268247184,
+          "water": -83.2699627308,
+          "shortest_non12_13_distance_A": 2.338361398526713,
+          "atom_pair": [
+            "4N",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": -9.7590715994,
+          "water": -87.2168608968,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": 60,
+        "range_kcal": 25.2740582042
+      },
+      "water": {
+        "n": 24,
+        "min_angle": 60,
+        "range_kcal": 25.114273087499996
+      },
+      "pm7_gas": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "pm7_cosmo": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "severe": 0
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "representation": "intact_ligand",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": -119.9394706536,
+          "water": -130.9467137141,
+          "shortest_non12_13_distance_A": 2.3687629716914382,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -39.38293,
+          "pm7_cosmo": -53.85205
+        },
+        {
+          "angle": -165,
+          "gas": -119.4248725419,
+          "water": -130.8812770768,
+          "shortest_non12_13_distance_A": 2.3687629678670117,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": -118.3450743948,
+          "water": -130.3627390572,
+          "shortest_non12_13_distance_A": 2.3687629695073604,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": -117.1007983751,
+          "water": -129.636584782,
+          "shortest_non12_13_distance_A": 2.3162148658817903,
+          "atom_pair": [
+            "12N",
+            "17H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": -116.1424070106,
+          "water": -129.0224505063,
+          "shortest_non12_13_distance_A": 2.2968779224871794,
+          "atom_pair": [
+            "12N",
+            "17H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -36.77849,
+          "pm7_cosmo": -51.41392
+        },
+        {
+          "angle": -105,
+          "gas": -115.5397374701,
+          "water": -128.4672299823,
+          "shortest_non12_13_distance_A": 2.326078225177043,
+          "atom_pair": [
+            "12N",
+            "17H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": -112.7413163394,
+          "water": -125.4395693622,
+          "shortest_non12_13_distance_A": 2.219492843532093,
+          "atom_pair": [
+            "17H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": -82.1521431843,
+          "water": -94.51091938,
+          "shortest_non12_13_distance_A": 2.1602769626528207,
+          "atom_pair": [
+            "11Br",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 17.4439418982,
+          "water": 5.4280556553,
+          "shortest_non12_13_distance_A": 1.933983544314558,
+          "atom_pair": [
+            "11Br",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -17.54552,
+          "pm7_cosmo": -32.30262
+        },
+        {
+          "angle": -45,
+          "gas": -21.0853228788,
+          "water": -32.8771718382,
+          "shortest_non12_13_distance_A": 2.0200711268250915,
+          "atom_pair": [
+            "11Br",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": -78.3203138771,
+          "water": -90.0419825551,
+          "shortest_non12_13_distance_A": 2.1838378849018514,
+          "atom_pair": [
+            "10C",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": -84.9644669542,
+          "water": -96.6676930208,
+          "shortest_non12_13_distance_A": 2.0832349883862915,
+          "atom_pair": [
+            "10C",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": -86.4937397277,
+          "water": -98.0819396945,
+          "shortest_non12_13_distance_A": 2.205583433445991,
+          "atom_pair": [
+            "10C",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -26.31552,
+          "pm7_cosmo": -41.55025
+        },
+        {
+          "angle": 15,
+          "gas": -67.7160405951,
+          "water": -79.1627402353,
+          "shortest_non12_13_distance_A": 2.078341549328444,
+          "atom_pair": [
+            "6C",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 121.6822554777,
+          "water": 110.2071654742,
+          "shortest_non12_13_distance_A": 1.6561762261996789,
+          "atom_pair": [
+            "6C",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 665.6961748311,
+          "water": 654.0992328268,
+          "shortest_non12_13_distance_A": 1.4718202910725198,
+          "atom_pair": [
+            "6C",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 3787.898928987,
+          "water": 3776.0714953003,
+          "shortest_non12_13_distance_A": 1.0185576334769098,
+          "atom_pair": [
+            "18H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 46.98258,
+          "pm7_cosmo": 29.54932
+        },
+        {
+          "angle": 75,
+          "gas": 3967.4383774755,
+          "water": 3955.4523326262,
+          "shortest_non12_13_distance_A": 1.0154170809403922,
+          "atom_pair": [
+            "18H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 336.0255688842,
+          "water": 324.05017312,
+          "shortest_non12_13_distance_A": 1.3012770803300053,
+          "atom_pair": [
+            "18H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 236.2211729721,
+          "water": 224.4024985333,
+          "shortest_non12_13_distance_A": 1.2395916128355555,
+          "atom_pair": [
+            "18H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": -90.6030501407,
+          "water": -102.088626454,
+          "shortest_non12_13_distance_A": 1.5319508619073186,
+          "atom_pair": [
+            "18H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -36.46046,
+          "pm7_cosmo": -51.95973
+        },
+        {
+          "angle": 135,
+          "gas": -117.2947018285,
+          "water": -128.3622434747,
+          "shortest_non12_13_distance_A": 2.0171664903463373,
+          "atom_pair": [
+            "18H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": -119.0146635534,
+          "water": -129.7947335679,
+          "shortest_non12_13_distance_A": 2.3687629635391674,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": -119.7980011525,
+          "water": -130.5356971443,
+          "shortest_non12_13_distance_A": 2.368762967185919,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": -180,
+        "range_kcal": 4087.3778481291
+      },
+      "water": {
+        "n": 24,
+        "min_angle": -180,
+        "range_kcal": 4086.3990463403
+      },
+      "pm7_gas": {
+        "n": 6,
+        "min_angle": -180,
+        "range_kcal": 86.36551
+      },
+      "pm7_cosmo": {
+        "n": 6,
+        "min_angle": -180,
+        "range_kcal": 83.40137
+      },
+      "severe": 0
+    },
+    {
+      "deck": "BPPSA_neutral_b_pyr_CNpyrSO2N",
+      "representation": "intact_ligand",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": -115.2428564674,
+          "water": -127.7208731422,
+          "shortest_non12_13_distance_A": 2.2370568516383704,
+          "atom_pair": [
+            "17H",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -165,
+          "gas": -116.7519091956,
+          "water": -128.688938537,
+          "shortest_non12_13_distance_A": 2.3140028045749546,
+          "atom_pair": [
+            "17H",
+            "29H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": -117.0051481572,
+          "water": -128.146242158,
+          "shortest_non12_13_distance_A": 2.3203357634346435,
+          "atom_pair": [
+            "3O",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": -116.5974007119,
+          "water": -126.9525104209,
+          "shortest_non12_13_distance_A": 2.282105958576045,
+          "atom_pair": [
+            "3O",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": -116.5308017154,
+          "water": -126.3787314177,
+          "shortest_non12_13_distance_A": 2.269433827875808,
+          "atom_pair": [
+            "1O",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -105,
+          "gas": -117.663942171,
+          "water": -127.4186750928,
+          "shortest_non12_13_distance_A": 2.268477972292325,
+          "atom_pair": [
+            "1O",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": -119.1358173073,
+          "water": -129.1650957497,
+          "shortest_non12_13_distance_A": 2.354823731375259,
+          "atom_pair": [
+            "1O",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": -120.0972529241,
+          "water": -130.6166672105,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": -119.6577936651,
+          "water": -130.7302456786,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -45,
+          "gas": -117.5751500189,
+          "water": -129.1193445951,
+          "shortest_non12_13_distance_A": 2.368762968302232,
+          "atom_pair": [
+            "23H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": -112.2391365712,
+          "water": -124.1238127445,
+          "shortest_non12_13_distance_A": 2.2300766601511066,
+          "atom_pair": [
+            "4N",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": -102.2747562098,
+          "water": -114.2996368739,
+          "shortest_non12_13_distance_A": 2.0443787367562116,
+          "atom_pair": [
+            "4N",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": -93.4375986969,
+          "water": -105.6275563373,
+          "shortest_non12_13_distance_A": 1.802612590143928,
+          "atom_pair": [
+            "17H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 15,
+          "gas": -97.769813157,
+          "water": -110.2365599576,
+          "shortest_non12_13_distance_A": 1.5673868629299295,
+          "atom_pair": [
+            "17H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": -107.723574927,
+          "water": -120.5195127768,
+          "shortest_non12_13_distance_A": 1.5168505510530241,
+          "atom_pair": [
+            "17H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": -114.4157738089,
+          "water": -127.4867977549,
+          "shortest_non12_13_distance_A": 1.6710583972707511,
+          "atom_pair": [
+            "17H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": -117.197185014,
+          "water": -130.4595828344,
+          "shortest_non12_13_distance_A": 1.9743357353698365,
+          "atom_pair": [
+            "17H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 75,
+          "gas": -116.2167723048,
+          "water": -129.5296398789,
+          "shortest_non12_13_distance_A": 2.335378859034613,
+          "atom_pair": [
+            "4N",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": -109.800056502,
+          "water": -122.9452698839,
+          "shortest_non12_13_distance_A": 2.1264221598031514,
+          "atom_pair": [
+            "4N",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": -99.6168488128,
+          "water": -112.5444292216,
+          "shortest_non12_13_distance_A": 1.942424017585734,
+          "atom_pair": [
+            "17H",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": -96.3701189531,
+          "water": -109.2451839882,
+          "shortest_non12_13_distance_A": 1.66894371492786,
+          "atom_pair": [
+            "17H",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 135,
+          "gas": -101.826495288,
+          "water": -114.7318810026,
+          "shortest_non12_13_distance_A": 1.552677136539887,
+          "atom_pair": [
+            "17H",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": -107.984339187,
+          "water": -120.9107484288,
+          "shortest_non12_13_distance_A": 1.6354928126938135,
+          "atom_pair": [
+            "17H",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": -112.2813815452,
+          "water": -125.0815126322,
+          "shortest_non12_13_distance_A": 1.8866560945167912,
+          "atom_pair": [
+            "17H",
+            "28H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": -75,
+        "range_kcal": 26.659654227200008
+      },
+      "water": {
+        "n": 24,
+        "min_angle": -60,
+        "range_kcal": 25.102689341299993
+      },
+      "pm7_gas": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "pm7_cosmo": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "severe": 0
+    },
+    {
+      "deck": "M1_45_a_biaryl_CarCar",
+      "representation": "acyclic_model_fragment",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": 602.1464264688,
+          "water": 591.7483037633,
+          "shortest_non12_13_distance_A": 1.5174535510873686,
+          "atom_pair": [
+            "2N",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -165,
+          "gas": 67.0115871338,
+          "water": 56.5873141449,
+          "shortest_non12_13_distance_A": 1.885997536255464,
+          "atom_pair": [
+            "26H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": 27.5810743203,
+          "water": 16.7897218431,
+          "shortest_non12_13_distance_A": 2.135545391262056,
+          "atom_pair": [
+            "26H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": 21.7979867641,
+          "water": 10.5840381418,
+          "shortest_non12_13_distance_A": 2.2838271636068668,
+          "atom_pair": [
+            "22H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": 21.2732842187,
+          "water": 9.7919634969,
+          "shortest_non12_13_distance_A": 2.2838271636068668,
+          "atom_pair": [
+            "22H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -105,
+          "gas": 21.7995254524,
+          "water": 10.1114717769,
+          "shortest_non12_13_distance_A": 2.2838271636068668,
+          "atom_pair": [
+            "22H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": 22.7163254729,
+          "water": 10.8965428408,
+          "shortest_non12_13_distance_A": 2.1772623714630406,
+          "atom_pair": [
+            "23H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": 25.7162986581,
+          "water": 13.8633106194,
+          "shortest_non12_13_distance_A": 1.649344639409612,
+          "atom_pair": [
+            "23H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 58.7456451181,
+          "water": 46.9088034363,
+          "shortest_non12_13_distance_A": 1.1434339663869808,
+          "atom_pair": [
+            "23H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -45,
+          "gas": 2199.6581306067,
+          "water": 2187.918789883,
+          "shortest_non12_13_distance_A": 0.7733488327366652,
+          "atom_pair": [
+            "23H",
+            "27H"
+          ],
+          "severe_overlap": true,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": 4966.9132024181,
+          "water": 4955.6487309833,
+          "shortest_non12_13_distance_A": 0.8003511097652427,
+          "atom_pair": [
+            "23H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 6282.4143850988,
+          "water": 6271.6450182793,
+          "shortest_non12_13_distance_A": 1.196672820135241,
+          "atom_pair": [
+            "23H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 677.283504906,
+          "water": 666.9991543689,
+          "shortest_non12_13_distance_A": 1.5010769608720813,
+          "atom_pair": [
+            "2N",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 15,
+          "gas": 70.9269801097,
+          "water": 60.988998008,
+          "shortest_non12_13_distance_A": 1.8976104768102449,
+          "atom_pair": [
+            "26H",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 27.557468059,
+          "water": 17.5709255197,
+          "shortest_non12_13_distance_A": 2.1495724970382417,
+          "atom_pair": [
+            "26H",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 21.1024007022,
+          "water": 10.8689356904,
+          "shortest_non12_13_distance_A": 2.2838271636068668,
+          "atom_pair": [
+            "22H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 20.3474685843,
+          "water": 9.9152816925,
+          "shortest_non12_13_distance_A": 2.2838271636068668,
+          "atom_pair": [
+            "22H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 75,
+          "gas": 20.7606834645,
+          "water": 10.1711120692,
+          "shortest_non12_13_distance_A": 2.2838271636068668,
+          "atom_pair": [
+            "22H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 21.5609853464,
+          "water": 10.8965308094,
+          "shortest_non12_13_distance_A": 2.1628504957447308,
+          "atom_pair": [
+            "23H",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 24.3826347191,
+          "water": 13.7468275401,
+          "shortest_non12_13_distance_A": 1.6359592434484744,
+          "atom_pair": [
+            "23H",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 59.7415927383,
+          "water": 49.1490111948,
+          "shortest_non12_13_distance_A": 1.1335013856601455,
+          "atom_pair": [
+            "23H",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 135,
+          "gas": 2198.4373513122,
+          "water": 2187.8791983825,
+          "shortest_non12_13_distance_A": 0.7733960502015852,
+          "atom_pair": [
+            "23H",
+            "33H"
+          ],
+          "severe_overlap": true,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": 4729.1281818807,
+          "water": 4718.718559861,
+          "shortest_non12_13_distance_A": 0.8143139544168332,
+          "atom_pair": [
+            "23H",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": 5679.3159130768,
+          "water": 5668.8647042332,
+          "shortest_non12_13_distance_A": 1.2146173687154076,
+          "atom_pair": [
+            "23H",
+            "33H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 22,
+        "min_angle": 60,
+        "range_kcal": 6262.0669165145
+      },
+      "water": {
+        "n": 22,
+        "min_angle": -120,
+        "range_kcal": 6261.853054782399
+      },
+      "pm7_gas": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "pm7_cosmo": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "severe": 2
+    },
+    {
+      "deck": "M1_45_b_benzamide_CarCO",
+      "representation": "acyclic_model_fragment",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": 40.5205896599,
+          "water": 26.7453673026,
+          "shortest_non12_13_distance_A": 1.5417688731470547,
+          "atom_pair": [
+            "21H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -165,
+          "gas": 39.9163376919,
+          "water": 26.7667112207,
+          "shortest_non12_13_distance_A": 1.6608179126867941,
+          "atom_pair": [
+            "21H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": 36.7499297672,
+          "water": 24.2199298824,
+          "shortest_non12_13_distance_A": 1.93042925819148,
+          "atom_pair": [
+            "21H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": 33.1749346775,
+          "water": 21.0517129983,
+          "shortest_non12_13_distance_A": 2.283810448811201,
+          "atom_pair": [
+            "21H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": 30.6668178759,
+          "water": 18.7629678277,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -105,
+          "gas": 29.5982524157,
+          "water": 17.8429104153,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": 29.0814027174,
+          "water": 17.4937684429,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": 28.4919644882,
+          "water": 17.1910580789,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 27.6849123964,
+          "water": 16.875524617,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -45,
+          "gas": 26.9485149621,
+          "water": 16.9242173721,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": 27.3983302878,
+          "water": 18.3577448085,
+          "shortest_non12_13_distance_A": 2.19987349854857,
+          "atom_pair": [
+            "12C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 30.5884170157,
+          "water": 22.2510335896,
+          "shortest_non12_13_distance_A": 1.9395394837883109,
+          "atom_pair": [
+            "12C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 39.0254494802,
+          "water": 30.7004632191,
+          "shortest_non12_13_distance_A": 1.7336358277773023,
+          "atom_pair": [
+            "13C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 15,
+          "gas": 59.367012129,
+          "water": 50.5080566923,
+          "shortest_non12_13_distance_A": 1.4941780058826017,
+          "atom_pair": [
+            "13C",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 61.3040136633,
+          "water": 51.5250661305,
+          "shortest_non12_13_distance_A": 1.2910685036203773,
+          "atom_pair": [
+            "21H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 50.7414443127,
+          "water": 39.7402397664,
+          "shortest_non12_13_distance_A": 1.2286597689651038,
+          "atom_pair": [
+            "21H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 37.0678780651,
+          "water": 25.0530078355,
+          "shortest_non12_13_distance_A": 1.48236522901954,
+          "atom_pair": [
+            "21H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 75,
+          "gas": 32.4213985947,
+          "water": 19.695569409,
+          "shortest_non12_13_distance_A": 1.9192161977683768,
+          "atom_pair": [
+            "21H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 31.1219054565,
+          "water": 17.8881955209,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 30.8904666564,
+          "water": 17.27400888,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 31.01799068,
+          "water": 17.0830543324,
+          "shortest_non12_13_distance_A": 2.285348796561007,
+          "atom_pair": [
+            "18H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 135,
+          "gas": 31.8294099967,
+          "water": 17.6690177945,
+          "shortest_non12_13_distance_A": 2.1925223891107892,
+          "atom_pair": [
+            "21H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": 34.0265112272,
+          "water": 19.7515657677,
+          "shortest_non12_13_distance_A": 1.8540787498781361,
+          "atom_pair": [
+            "21H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": 37.6399237743,
+          "water": 23.4667481465,
+          "shortest_non12_13_distance_A": 1.6151610015227607,
+          "atom_pair": [
+            "21H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": -45,
+        "range_kcal": 34.3554987012
+      },
+      "water": {
+        "n": 24,
+        "min_angle": -60,
+        "range_kcal": 34.6495415135
+      },
+      "pm7_gas": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "pm7_cosmo": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "severe": 0
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "representation": "acyclic_model_fragment",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": 14.5721704789,
+          "water": 4.4417074325,
+          "shortest_non12_13_distance_A": 2.1291570320766935,
+          "atom_pair": [
+            "6O",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -55.62983,
+          "pm7_cosmo": -66.80281
+        },
+        {
+          "angle": -165,
+          "gas": 15.2053484511,
+          "water": 5.1024134753,
+          "shortest_non12_13_distance_A": 2.1153755327697734,
+          "atom_pair": [
+            "18H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": 17.388242923,
+          "water": 7.3472460997,
+          "shortest_non12_13_distance_A": 1.9001806277439184,
+          "atom_pair": [
+            "18H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": 21.7075186815,
+          "water": 11.7421104286,
+          "shortest_non12_13_distance_A": 1.7470851765617934,
+          "atom_pair": [
+            "18H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": 25.0712047057,
+          "water": 15.2223930759,
+          "shortest_non12_13_distance_A": 1.6845553989033528,
+          "atom_pair": [
+            "18H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -54.57425,
+          "pm7_cosmo": -65.85596
+        },
+        {
+          "angle": -105,
+          "gas": 22.2068176831,
+          "water": 12.5244703684,
+          "shortest_non12_13_distance_A": 1.7267224642344996,
+          "atom_pair": [
+            "18H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": 17.342997099,
+          "water": 7.935525758,
+          "shortest_non12_13_distance_A": 1.8638762482072588,
+          "atom_pair": [
+            "18H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": 15.8454764044,
+          "water": 6.8839548807,
+          "shortest_non12_13_distance_A": 2.0691928037858447,
+          "atom_pair": [
+            "18H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 25.6355469774,
+          "water": 17.3809515247,
+          "shortest_non12_13_distance_A": 2.000714204029798,
+          "atom_pair": [
+            "7C",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -48.38127,
+          "pm7_cosmo": -59.25962
+        },
+        {
+          "angle": -45,
+          "gas": 150.7669049331,
+          "water": 143.1739638343,
+          "shortest_non12_13_distance_A": 1.7041777564183251,
+          "atom_pair": [
+            "7C",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": 4568.8422217195,
+          "water": 4560.3365003964,
+          "shortest_non12_13_distance_A": 1.2917737530273359,
+          "atom_pair": [
+            "8C",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 4380532.705191688,
+          "water": 4380512.787862708,
+          "shortest_non12_13_distance_A": 0.7173496643712376,
+          "atom_pair": [
+            "2N",
+            "19H"
+          ],
+          "severe_overlap": true,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 192006379934917.3,
+          "water": 192006379934898.12,
+          "shortest_non12_13_distance_A": 0.1652625827323636,
+          "atom_pair": [
+            "2N",
+            "19H"
+          ],
+          "severe_overlap": true,
+          "pm7_gas": 2329084.50539,
+          "pm7_cosmo": 2329076.08625
+        },
+        {
+          "angle": 15,
+          "gas": 26154163.07469303,
+          "water": 26154142.992729213,
+          "shortest_non12_13_distance_A": 0.6182096662090627,
+          "atom_pair": [
+            "2N",
+            "19H"
+          ],
+          "severe_overlap": true,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 9696.7732134339,
+          "water": 9687.3513764338,
+          "shortest_non12_13_distance_A": 1.172746941455188,
+          "atom_pair": [
+            "8C",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 224.8724321978,
+          "water": 217.2486563807,
+          "shortest_non12_13_distance_A": 1.6432137320215534,
+          "atom_pair": [
+            "7C",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 29.8046609892,
+          "water": 21.6367271631,
+          "shortest_non12_13_distance_A": 1.9372462628007259,
+          "atom_pair": [
+            "7C",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -45.41416,
+          "pm7_cosmo": -56.0768
+        },
+        {
+          "angle": 75,
+          "gas": 16.3046499112,
+          "water": 7.4106768067,
+          "shortest_non12_13_distance_A": 2.069999868439286,
+          "atom_pair": [
+            "17H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 17.3511198996,
+          "water": 7.9750782574,
+          "shortest_non12_13_distance_A": 1.8647042579969828,
+          "atom_pair": [
+            "17H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 22.1537644487,
+          "water": 12.4843875552,
+          "shortest_non12_13_distance_A": 1.7274924020525453,
+          "atom_pair": [
+            "17H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 24.9963687825,
+          "water": 15.1454103847,
+          "shortest_non12_13_distance_A": 1.685174589732249,
+          "atom_pair": [
+            "17H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": -54.59961,
+          "pm7_cosmo": -65.83375
+        },
+        {
+          "angle": 135,
+          "gas": 21.7081776134,
+          "water": 11.7491572307,
+          "shortest_non12_13_distance_A": 1.7474878875265418,
+          "atom_pair": [
+            "17H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": 17.3256596359,
+          "water": 7.283008776,
+          "shortest_non12_13_distance_A": 1.9003564310652827,
+          "atom_pair": [
+            "17H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": 15.1384326015,
+          "water": 5.0343658917,
+          "shortest_non12_13_distance_A": 2.1153564824034894,
+          "atom_pair": [
+            "17H",
+            "19H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 21,
+        "min_angle": -180,
+        "range_kcal": 9682.201042955001
+      },
+      "water": {
+        "n": 21,
+        "min_angle": -180,
+        "range_kcal": 9682.909669001301
+      },
+      "pm7_gas": {
+        "n": 5,
+        "min_angle": -180,
+        "range_kcal": 10.215669999999996
+      },
+      "pm7_cosmo": {
+        "n": 5,
+        "min_angle": -180,
+        "range_kcal": 10.726009999999995
+      },
+      "severe": 3
+    },
+    {
+      "deck": "M1_45_d_linker_NHCH2CH2CH2",
+      "representation": "acyclic_model_fragment",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": 14.0346758738,
+          "water": 3.7598763464,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -165,
+          "gas": 14.0188997689,
+          "water": 3.7615085301,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": 13.9804835467,
+          "water": 3.7557684357,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": 14.0110503177,
+          "water": 3.7909905441,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": 14.0294102272,
+          "water": 3.7398344569,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -105,
+          "gas": 14.0529920747,
+          "water": 3.624056284,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": 14.2848416924,
+          "water": 3.7004188908,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": 14.9659080479,
+          "water": 4.3168940952,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 17.510173372,
+          "water": 7.0181274565,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -45,
+          "gas": 27.6315659958,
+          "water": 17.3929191474,
+          "shortest_non12_13_distance_A": 2.0243078588396157,
+          "atom_pair": [
+            "6O",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": 47.0124862575,
+          "water": 37.0515622392,
+          "shortest_non12_13_distance_A": 1.8849448033236647,
+          "atom_pair": [
+            "6O",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 50.4664277568,
+          "water": 40.8006870534,
+          "shortest_non12_13_distance_A": 1.9175126618814882,
+          "atom_pair": [
+            "6O",
+            "16H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 47.4061602699,
+          "water": 37.8664502689,
+          "shortest_non12_13_distance_A": 2.038846368671252,
+          "atom_pair": [
+            "6O",
+            "17H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 15,
+          "gas": 57.7340407532,
+          "water": 48.029728654,
+          "shortest_non12_13_distance_A": 1.8633586137144336,
+          "atom_pair": [
+            "6O",
+            "17H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 51.1611583869,
+          "water": 41.1891869432,
+          "shortest_non12_13_distance_A": 1.8578658104953105,
+          "atom_pair": [
+            "6O",
+            "17H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 27.2945162051,
+          "water": 17.057081348,
+          "shortest_non12_13_distance_A": 2.0240967193283237,
+          "atom_pair": [
+            "6O",
+            "17H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 17.2015945927,
+          "water": 6.7210598488,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 75,
+          "gas": 14.9975079085,
+          "water": 4.3872662224,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 14.4731863002,
+          "water": 3.9549574355,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 14.3086043304,
+          "water": 3.9489042006,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 14.2123760125,
+          "water": 3.977436136,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 135,
+          "gas": 14.0429482345,
+          "water": 3.8566467753,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": 13.918264762,
+          "water": 3.7062701922,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": 13.9560934653,
+          "water": 3.7010411521,
+          "shortest_non12_13_distance_A": 2.181687090944627,
+          "atom_pair": [
+            "20H",
+            "25H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": 150,
+        "range_kcal": 43.8157759912
+      },
+      "water": {
+        "n": 24,
+        "min_angle": -105,
+        "range_kcal": 44.405672370000005
+      },
+      "pm7_gas": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "pm7_cosmo": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "severe": 0
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "representation": "intact_ligand",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": 169.620834216,
+          "water": 152.3069263594,
+          "shortest_non12_13_distance_A": 1.3554279328634051,
+          "atom_pair": [
+            "24H",
+            "30H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 47.17867,
+          "pm7_cosmo": 31.37967
+        },
+        {
+          "angle": -165,
+          "gas": 85.7184045605,
+          "water": 68.3616864985,
+          "shortest_non12_13_distance_A": 1.6493642879176906,
+          "atom_pair": [
+            "24H",
+            "30H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": 67.5847677477,
+          "water": 50.0592061418,
+          "shortest_non12_13_distance_A": 1.8088943127479062,
+          "atom_pair": [
+            "25H",
+            "30H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": 61.1052664409,
+          "water": 43.384144316,
+          "shortest_non12_13_distance_A": 1.9959029865072866,
+          "atom_pair": [
+            "25H",
+            "30H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": 59.7208805842,
+          "water": 41.874598106,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 38.0996,
+          "pm7_cosmo": 21.15547
+        },
+        {
+          "angle": -105,
+          "gas": 59.7770020356,
+          "water": 41.8546249537,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": 59.8738433965,
+          "water": 41.8797291138,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": 59.6714180085,
+          "water": 41.6051646774,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 59.4146295575,
+          "water": 41.2600547529,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 38.11004,
+          "pm7_cosmo": 20.55898
+        },
+        {
+          "angle": -45,
+          "gas": 60.5436410376,
+          "water": 42.3377818724,
+          "shortest_non12_13_distance_A": 1.9947801669534595,
+          "atom_pair": [
+            "24H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": 78.3078843784,
+          "water": 60.027168723,
+          "shortest_non12_13_distance_A": 1.5859283464285363,
+          "atom_pair": [
+            "24H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 189.5355856418,
+          "water": 171.1732563662,
+          "shortest_non12_13_distance_A": 1.346493104191356,
+          "atom_pair": [
+            "24H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 163.5998783549,
+          "water": 145.2020279672,
+          "shortest_non12_13_distance_A": 1.385864870655924,
+          "atom_pair": [
+            "24H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 46.696,
+          "pm7_cosmo": 29.54465
+        },
+        {
+          "angle": 15,
+          "gas": 84.6026459378,
+          "water": 66.1666289749,
+          "shortest_non12_13_distance_A": 1.6824300335670879,
+          "atom_pair": [
+            "24H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 67.328622465,
+          "water": 48.82168657,
+          "shortest_non12_13_distance_A": 1.8410576521279538,
+          "atom_pair": [
+            "25H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 61.1570004304,
+          "water": 42.6217436776,
+          "shortest_non12_13_distance_A": 2.031493008144393,
+          "atom_pair": [
+            "25H",
+            "27H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 59.8718250516,
+          "water": 41.4053370664,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 38.31352,
+          "pm7_cosmo": 20.6918
+        },
+        {
+          "angle": 75,
+          "gas": 59.9348004879,
+          "water": 41.6187311929,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 59.9880246755,
+          "water": 41.8479112758,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 59.7409713977,
+          "water": 41.7772392107,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 59.4170649008,
+          "water": 41.623589567,
+          "shortest_non12_13_distance_A": 2.3328969115672478,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": 37.93951,
+          "pm7_cosmo": 20.95685
+        },
+        {
+          "angle": 135,
+          "gas": 60.4063400787,
+          "water": 42.8012294803,
+          "shortest_non12_13_distance_A": 1.9808669119494957,
+          "atom_pair": [
+            "24H",
+            "30H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": 76.9657667921,
+          "water": 59.5159665468,
+          "shortest_non12_13_distance_A": 1.5684791014887314,
+          "atom_pair": [
+            "24H",
+            "30H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": 189.8500579569,
+          "water": 172.481284502,
+          "shortest_non12_13_distance_A": 1.3222744113984515,
+          "atom_pair": [
+            "24H",
+            "30H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": -60,
+        "range_kcal": 130.4354283994
+      },
+      "water": {
+        "n": 24,
+        "min_angle": -60,
+        "range_kcal": 131.2212297491
+      },
+      "pm7_gas": {
+        "n": 6,
+        "min_angle": 120,
+        "range_kcal": 9.239159999999998
+      },
+      "pm7_cosmo": {
+        "n": 6,
+        "min_angle": -60,
+        "range_kcal": 10.820690000000003
+      },
+      "severe": 0
+    },
+    {
+      "deck": "RA11_M_01_b_methoxy_CCOme",
+      "representation": "intact_ligand",
+      "charge": 0,
+      "frames": [
+        {
+          "angle": -180,
+          "gas": 59.876784157,
+          "water": 42.0540036248,
+          "shortest_non12_13_distance_A": 2.2416603238830013,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -165,
+          "gas": 59.4517589303,
+          "water": 41.6479805425,
+          "shortest_non12_13_distance_A": 2.3660374538716025,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -150,
+          "gas": 60.0690754495,
+          "water": 42.2591085846,
+          "shortest_non12_13_distance_A": 2.3457634269680985,
+          "atom_pair": [
+            "19H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -135,
+          "gas": 60.9709393141,
+          "water": 43.1287448788,
+          "shortest_non12_13_distance_A": 2.3468707133030313,
+          "atom_pair": [
+            "19H",
+            "21H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -120,
+          "gas": 61.443388352,
+          "water": 43.5340218787,
+          "shortest_non12_13_distance_A": 2.3920658470624283,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -105,
+          "gas": 61.2190558698,
+          "water": 43.2164039266,
+          "shortest_non12_13_distance_A": 2.392065840590631,
+          "atom_pair": [
+            "22H",
+            "24H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -90,
+          "gas": 60.735999135,
+          "water": 42.6224634212,
+          "shortest_non12_13_distance_A": 2.2934095657179205,
+          "atom_pair": [
+            "19H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -75,
+          "gas": 61.6290595842,
+          "water": 43.4028007205,
+          "shortest_non12_13_distance_A": 1.9837014367648558,
+          "atom_pair": [
+            "19H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -60,
+          "gas": 66.9800557356,
+          "water": 48.6376863319,
+          "shortest_non12_13_distance_A": 1.776093631854246,
+          "atom_pair": [
+            "19H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -45,
+          "gas": 74.1450971347,
+          "water": 55.7226347232,
+          "shortest_non12_13_distance_A": 1.7237265227868368,
+          "atom_pair": [
+            "19H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -30,
+          "gas": 77.43578116,
+          "water": 58.9728636786,
+          "shortest_non12_13_distance_A": 1.843294570065927,
+          "atom_pair": [
+            "19H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": -15,
+          "gas": 81.5544600986,
+          "water": 63.0734323723,
+          "shortest_non12_13_distance_A": 1.8846380749316494,
+          "atom_pair": [
+            "19H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 0,
+          "gas": 84.3127206035,
+          "water": 65.8536174869,
+          "shortest_non12_13_distance_A": 1.800235019819517,
+          "atom_pair": [
+            "19H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 15,
+          "gas": 79.6163908148,
+          "water": 61.22041361,
+          "shortest_non12_13_distance_A": 1.8617113706369268,
+          "atom_pair": [
+            "18H",
+            "23H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 30,
+          "gas": 73.0103410943,
+          "water": 54.7090225826,
+          "shortest_non12_13_distance_A": 2.0412654295596426,
+          "atom_pair": [
+            "18H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 45,
+          "gas": 68.9765246005,
+          "water": 50.7622438678,
+          "shortest_non12_13_distance_A": 1.902101108204332,
+          "atom_pair": [
+            "18H",
+            "22H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 60,
+          "gas": 68.1458108264,
+          "water": 50.028187744,
+          "shortest_non12_13_distance_A": 1.849523603026838,
+          "atom_pair": [
+            "19H",
+            "32H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 75,
+          "gas": 70.0501196124,
+          "water": 52.0135473248,
+          "shortest_non12_13_distance_A": 1.7739728770364607,
+          "atom_pair": [
+            "19H",
+            "32H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 90,
+          "gas": 70.8554770077,
+          "water": 52.8820318222,
+          "shortest_non12_13_distance_A": 1.8661211390585681,
+          "atom_pair": [
+            "19H",
+            "32H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 105,
+          "gas": 71.7023478732,
+          "water": 53.7747421332,
+          "shortest_non12_13_distance_A": 2.004156344898546,
+          "atom_pair": [
+            "18H",
+            "32H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 120,
+          "gas": 71.9206691017,
+          "water": 54.0129532731,
+          "shortest_non12_13_distance_A": 1.872043801821975,
+          "atom_pair": [
+            "18H",
+            "32H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 135,
+          "gas": 69.0912388338,
+          "water": 51.2032656494,
+          "shortest_non12_13_distance_A": 1.896423849759989,
+          "atom_pair": [
+            "18H",
+            "32H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 150,
+          "gas": 64.807337465,
+          "water": 46.9400214395,
+          "shortest_non12_13_distance_A": 2.0702675658344813,
+          "atom_pair": [
+            "18H",
+            "32H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        },
+        {
+          "angle": 165,
+          "gas": 61.6485591157,
+          "water": 43.8059146275,
+          "shortest_non12_13_distance_A": 2.2463155492698936,
+          "atom_pair": [
+            "18H",
+            "31H"
+          ],
+          "severe_overlap": false,
+          "pm7_gas": null,
+          "pm7_cosmo": null
+        }
+      ],
+      "gas": {
+        "n": 24,
+        "min_angle": -165,
+        "range_kcal": 24.860961673199995
+      },
+      "water": {
+        "n": 24,
+        "min_angle": -165,
+        "range_kcal": 24.205636944400005
+      },
+      "pm7_gas": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "pm7_cosmo": {
+        "n": 0,
+        "min_angle": null,
+        "range_kcal": null
+      },
+      "severe": 0
+    }
+  ],
+  "native_complex": {
+    "chains": [
+      {
+        "chain": "Monomer_A",
+        "n": 4307,
+        "charge": 4.000000149999936,
+        "lowercase_type_atoms": 0,
+        "unique_types": 29
+      },
+      {
+        "chain": "Monomer_B",
+        "n": 4307,
+        "charge": 4.0000001399999565,
+        "lowercase_type_atoms": 0,
+        "unique_types": 30
+      },
+      {
+        "chain": "FAD_Site1",
+        "n": 84,
+        "charge": -1.9999999100000005,
+        "lowercase_type_atoms": 18,
+        "unique_types": 27
+      },
+      {
+        "chain": "FAD_OppositeSite2",
+        "n": 84,
+        "charge": -1.9999999100000005,
+        "lowercase_type_atoms": 18,
+        "unique_types": 27
+      },
+      {
+        "chain": "LIG_M1_45",
+        "n": 47,
+        "charge": -4.440892098500626e-16,
+        "lowercase_type_atoms": 17,
+        "unique_types": 14
+      }
+    ],
+    "cutoff_energy_kcal": -2584,
+    "no_cutoff_energy_kcal": -8738.97,
+    "max_abs_gradient_cutoff_kcal_A": 274.984,
+    "max_abs_gradient_no_cutoff_kcal_A": 274.902,
+    "lj_pairs": 616,
+    "lj_ok": 616,
+    "lj_positive_epsilon": 616,
+    "lj_exponents": [
+      [
+        "12",
+        "6"
+      ]
+    ]
+  },
+  "severe_total": 5,
+  "pm7_completed": 48,
+  "notes": "Fixed rigid grid only. No optimization or DFT performed; severe overlap threshold <0.8 A for non 1-2/1-3 pairs. Do not use rigid maxima as barriers. No production MD.",
+  "FAD_exact_name_heavy_charge_comparison": [
+    {
+      "atom": "PA",
+      "element": "P",
+      "amber_EHT": 1.15337506,
+      "CGenFF": 1.5,
+      "difference": -0.3466249400000001
+    },
+    {
+      "atom": "O1A",
+      "element": "O",
+      "amber_EHT": -0.79025897,
+      "CGenFF": -0.82,
+      "difference": 0.029741029999999946
+    },
+    {
+      "atom": "O2A",
+      "element": "O",
+      "amber_EHT": -0.79025897,
+      "CGenFF": -0.82,
+      "difference": 0.029741029999999946
+    },
+    {
+      "atom": "O5B",
+      "element": "O",
+      "amber_EHT": -0.49059995,
+      "CGenFF": -0.62,
+      "difference": 0.12940005
+    },
+    {
+      "atom": "C5B",
+      "element": "C",
+      "amber_EHT": -0.16770397,
+      "CGenFF": -0.08,
+      "difference": -0.08770397
+    },
+    {
+      "atom": "C4B",
+      "element": "C",
+      "amber_EHT": 0.30567703,
+      "CGenFF": 0.11,
+      "difference": 0.19567703000000003
+    },
+    {
+      "atom": "O4B",
+      "element": "O",
+      "amber_EHT": -0.48434296,
+      "CGenFF": -0.4,
+      "difference": -0.08434295999999997
+    },
+    {
+      "atom": "C3B",
+      "element": "C",
+      "amber_EHT": 0.24056003,
+      "CGenFF": 0.14,
+      "difference": 0.10056003
+    },
+    {
+      "atom": "O3B",
+      "element": "O",
+      "amber_EHT": -0.71556696,
+      "CGenFF": -0.65,
+      "difference": -0.06556695999999995
+    },
+    {
+      "atom": "C2B",
+      "element": "C",
+      "amber_EHT": 0.13663804,
+      "CGenFF": 0.14,
+      "difference": -0.003361960000000025
+    },
+    {
+      "atom": "O2B",
+      "element": "O",
+      "amber_EHT": -0.69613298,
+      "CGenFF": -0.65,
+      "difference": -0.04613297999999999
+    },
+    {
+      "atom": "C1B",
+      "element": "C",
+      "amber_EHT": 0.02616304,
+      "CGenFF": 0.11,
+      "difference": -0.08383696
+    },
+    {
+      "atom": "N9A",
+      "element": "N",
+      "amber_EHT": -0.03597896,
+      "CGenFF": -0.05,
+      "difference": 0.014021040000000005
+    },
+    {
+      "atom": "C8A",
+      "element": "C",
+      "amber_EHT": 0.23718404,
+      "CGenFF": 0.34,
+      "difference": -0.10281596000000001
+    },
+    {
+      "atom": "N7A",
+      "element": "N",
+      "amber_EHT": -0.65190198,
+      "CGenFF": -0.71,
+      "difference": 0.05809801999999997
+    },
+    {
+      "atom": "C5A",
+      "element": "C",
+      "amber_EHT": 0.06454903,
+      "CGenFF": 0.28,
+      "difference": -0.21545097000000002
+    },
+    {
+      "atom": "C6A",
+      "element": "C",
+      "amber_EHT": 0.74073902,
+      "CGenFF": 0.46,
+      "difference": 0.28073902
+    },
+    {
+      "atom": "N6A",
+      "element": "N",
+      "amber_EHT": -0.99008294,
+      "CGenFF": -0.77,
+      "difference": -0.22008293999999995
+    },
+    {
+      "atom": "N1A",
+      "element": "N",
+      "amber_EHT": -0.77179494,
+      "CGenFF": -0.74,
+      "difference": -0.03179494000000005
+    },
+    {
+      "atom": "C2A",
+      "element": "C",
+      "amber_EHT": 0.50605706,
+      "CGenFF": 0.5,
+      "difference": 0.0060570599999999475
+    },
+    {
+      "atom": "N3A",
+      "element": "N",
+      "amber_EHT": -0.65492197,
+      "CGenFF": -0.75,
+      "difference": 0.09507803000000004
+    },
+    {
+      "atom": "C4A",
+      "element": "C",
+      "amber_EHT": 0.33005104,
+      "CGenFF": 0.43,
+      "difference": -0.09994895999999998
+    },
+    {
+      "atom": "N1",
+      "element": "N",
+      "amber_EHT": -0.51139697,
+      "CGenFF": -0.598,
+      "difference": 0.08660303000000003
+    },
+    {
+      "atom": "C2",
+      "element": "C",
+      "amber_EHT": 0.65046701,
+      "CGenFF": 0.691,
+      "difference": -0.04053298999999999
+    },
+    {
+      "atom": "O2",
+      "element": "O",
+      "amber_EHT": -0.58285197,
+      "CGenFF": -0.506,
+      "difference": -0.07685196999999999
+    },
+    {
+      "atom": "N3",
+      "element": "N",
+      "amber_EHT": -0.40418597,
+      "CGenFF": -0.508,
+      "difference": 0.10381403
+    },
+    {
+      "atom": "C4",
+      "element": "C",
+      "amber_EHT": 0.40873305,
+      "CGenFF": 0.341,
+      "difference": 0.06773304999999996
+    },
+    {
+      "atom": "O4",
+      "element": "O",
+      "amber_EHT": -0.53373596,
+      "CGenFF": -0.419,
+      "difference": -0.11473596000000003
+    },
+    {
+      "atom": "C4X",
+      "element": "C",
+      "amber_EHT": 0.47374303,
+      "CGenFF": 0.336,
+      "difference": 0.13774303
+    },
+    {
+      "atom": "N5",
+      "element": "N",
+      "amber_EHT": -0.55642995,
+      "CGenFF": -0.505,
+      "difference": -0.05142994999999995
+    },
+    {
+      "atom": "C5X",
+      "element": "C",
+      "amber_EHT": 0.32240204,
+      "CGenFF": 0.2,
+      "difference": 0.12240203999999999
+    },
+    {
+      "atom": "C6",
+      "element": "C",
+      "amber_EHT": -0.24626897,
+      "CGenFF": -0.229,
+      "difference": -0.017268969999999995
+    },
+    {
+      "atom": "C7",
+      "element": "C",
+      "amber_EHT": 0.05866504,
+      "CGenFF": 0.056,
+      "difference": 0.0026650400000000005
+    },
+    {
+      "atom": "C7M",
+      "element": "C",
+      "amber_EHT": -0.36852195,
+      "CGenFF": -0.251,
+      "difference": -0.11752194999999999
+    },
+    {
+      "atom": "C8",
+      "element": "C",
+      "amber_EHT": 0.24661303,
+      "CGenFF": 0.065,
+      "difference": 0.18161303
+    },
+    {
+      "atom": "C8M",
+      "element": "C",
+      "amber_EHT": -0.31804397,
+      "CGenFF": -0.231,
+      "difference": -0.08704397
+    },
+    {
+      "atom": "C9",
+      "element": "C",
+      "amber_EHT": -0.41336896,
+      "CGenFF": -0.271,
+      "difference": -0.14236896
+    },
+    {
+      "atom": "C9A",
+      "element": "C",
+      "amber_EHT": -0.03835096,
+      "CGenFF": 0.284,
+      "difference": -0.32235095999999996
+    },
+    {
+      "atom": "N10",
+      "element": "N",
+      "amber_EHT": -0.04249596,
+      "CGenFF": -0.391,
+      "difference": 0.34850404
+    },
+    {
+      "atom": "C10",
+      "element": "C",
+      "amber_EHT": 0.24657803,
+      "CGenFF": 0.506,
+      "difference": -0.25942197
+    },
+    {
+      "atom": "C1'",
+      "element": "C",
+      "amber_EHT": -0.05993996,
+      "CGenFF": 0.053,
+      "difference": -0.11293996
+    },
+    {
+      "atom": "C2'",
+      "element": "C",
+      "amber_EHT": 0.13370504,
+      "CGenFF": 0.14,
+      "difference": -0.006294960000000016
+    },
+    {
+      "atom": "O2'",
+      "element": "O",
+      "amber_EHT": -0.53228297,
+      "CGenFF": -0.65,
+      "difference": 0.11771703
+    },
+    {
+      "atom": "C3'",
+      "element": "C",
+      "amber_EHT": -0.01207696,
+      "CGenFF": 0.14,
+      "difference": -0.15207696
+    },
+    {
+      "atom": "O3'",
+      "element": "O",
+      "amber_EHT": -0.64263299,
+      "CGenFF": -0.65,
+      "difference": 0.007367010000000063
+    },
+    {
+      "atom": "C4'",
+      "element": "C",
+      "amber_EHT": 0.00082104,
+      "CGenFF": 0.14,
+      "difference": -0.13917896000000002
+    },
+    {
+      "atom": "O4'",
+      "element": "O",
+      "amber_EHT": -0.52186098,
+      "CGenFF": -0.65,
+      "difference": 0.12813902
+    },
+    {
+      "atom": "C5'",
+      "element": "C",
+      "amber_EHT": 0.04020504,
+      "CGenFF": -0.08,
+      "difference": 0.12020504
+    },
+    {
+      "atom": "O5'",
+      "element": "O",
+      "amber_EHT": -0.37008696,
+      "CGenFF": -0.62,
+      "difference": 0.24991303999999998
+    },
+    {
+      "atom": "P",
+      "element": "P",
+      "amber_EHT": 1.13507704,
+      "CGenFF": 1.5,
+      "difference": -0.3649229599999999
+    },
+    {
+      "atom": "O1P",
+      "element": "O",
+      "amber_EHT": -0.76837399,
+      "CGenFF": -0.82,
+      "difference": 0.05162601
+    },
+    {
+      "atom": "O2P",
+      "element": "O",
+      "amber_EHT": -0.76837399,
+      "CGenFF": -0.82,
+      "difference": 0.05162601
+    },
+    {
+      "atom": "O3P",
+      "element": "O",
+      "amber_EHT": -0.41655096,
+      "CGenFF": -0.68,
+      "difference": 0.26344904
+    }
+  ],
+  "FAD_charge_rms_e": 0.15304777480349652,
+  "CHARMM_archive": {
+    "oxidized_particles": 73150,
+    "reduced_particles": 73157,
+    "cofactor_charge": -2,
+    "cofactor_atoms": [
+      84,
+      86
+    ],
+    "NBFIX_source": 73,
+    "NBFIX_matched": 73,
+    "ox_min_max_force_kJ_mol_nm": 4812.734309354053,
+    "red_min_max_force_kJ_mol_nm": 7294.1679201136585,
+    "ox_min_rms_force": 570.3818149837269,
+    "red_min_rms_force": 572.6286012650452,
+    "min_tolerance": 100,
+    "ligand_parameters": "No verified CGenFF candidate-specific topology or penalty score recovered; CHARMM27 in MOE is not CGenFF."
+  },
+  "restrained_MM": [
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": -180,
+      "solvent": "gas",
+      "observed_angle": 179.421659,
+      "angle_error_deg": 0.5783410000000231,
+      "maxabs_restrained_gradient": 0.14964154,
+      "restraint_kcal": 0.0001343985000019643,
+      "base_energy_kcal": -37.1712769784,
+      "rigid_energy_kcal": -11.1598841623,
+      "min_nonbonded_A": 2.2820533884210694,
+      "old_min_A": 2.3687629716914382,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": -180,
+      "solvent": "implicit_water",
+      "observed_angle": 179.770064,
+      "angle_error_deg": 0.2299359999999524,
+      "maxabs_restrained_gradient": 0.13893871,
+      "restraint_kcal": 5.590000000665896e-07,
+      "base_energy_kcal": -113.8265204202,
+      "rigid_energy_kcal": -90.4441273589,
+      "min_nonbonded_A": 2.288897428062846,
+      "old_min_A": 2.3687629716914382,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": -120,
+      "solvent": "gas",
+      "observed_angle": -120.904637,
+      "angle_error_deg": 0.9046369999999797,
+      "maxabs_restrained_gradient": 0.083977,
+      "restraint_kcal": 0.0018297171999961392,
+      "base_energy_kcal": -33.7002562852,
+      "rigid_energy_kcal": -10.3290734948,
+      "min_nonbonded_A": 2.2812283345580284,
+      "old_min_A": 2.36876297075883,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": -120,
+      "solvent": "implicit_water",
+      "observed_angle": -120.971378,
+      "angle_error_deg": 0.9713780000000156,
+      "maxabs_restrained_gradient": 0.10645791,
+      "restraint_kcal": 0.0028154703000069503,
+      "base_energy_kcal": -109.0261584335,
+      "rigid_energy_kcal": -88.6685411149,
+      "min_nonbonded_A": 2.2885418476902033,
+      "old_min_A": 2.36876297075883,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": -60,
+      "solvent": "gas",
+      "observed_angle": -60.505817,
+      "angle_error_deg": 0.5058170000000075,
+      "maxabs_restrained_gradient": 0.16094475,
+      "restraint_kcal": 5.748180000608727e-05,
+      "base_energy_kcal": -36.8082849059,
+      "rigid_energy_kcal": 124.0295402029,
+      "min_nonbonded_A": 2.282044177087735,
+      "old_min_A": 1.933983544314558,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": -60,
+      "solvent": "implicit_water",
+      "observed_angle": -60.727696,
+      "angle_error_deg": 0.7276960000000088,
+      "maxabs_restrained_gradient": 0.15963049,
+      "restraint_kcal": 0.0005141506000114759,
+      "base_energy_kcal": -111.699686678,
+      "rigid_energy_kcal": 49.6668974791,
+      "min_nonbonded_A": 2.2894406024803073,
+      "old_min_A": 1.933983544314558,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": 0,
+      "solvent": "gas",
+      "observed_angle": -1.059759,
+      "angle_error_deg": 1.0597590000000139,
+      "maxabs_restrained_gradient": 0.16702989,
+      "restraint_kcal": 0.0048515466000012,
+      "base_energy_kcal": -29.402279996,
+      "rigid_energy_kcal": 16.4174340736,
+      "min_nonbonded_A": 2.2844397717634903,
+      "old_min_A": 2.205583433445991,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": 0,
+      "solvent": "implicit_water",
+      "observed_angle": -1.030662,
+      "angle_error_deg": 1.0306620000000066,
+      "maxabs_restrained_gradient": 0.19386386,
+      "restraint_kcal": 0.0041016497999919466,
+      "base_energy_kcal": -104.3053642403,
+      "rigid_energy_kcal": -56.901987425,
+      "min_nonbonded_A": 2.29037700178969,
+      "old_min_A": 2.205583433445991,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": 60,
+      "solvent": "gas",
+      "observed_angle": 59.370031,
+      "angle_error_deg": 0.6299690000000169,
+      "maxabs_restrained_gradient": 0.10808712,
+      "restraint_kcal": 0.00024366519999929892,
+      "base_energy_kcal": -24.1170344712,
+      "rigid_energy_kcal": 3892.1533941459,
+      "min_nonbonded_A": 2.2881538679841538,
+      "old_min_A": 1.0185576334769098,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": 60,
+      "solvent": "implicit_water",
+      "observed_angle": 60.750738,
+      "angle_error_deg": 0.7507380000000126,
+      "maxabs_restrained_gradient": 0.14782652,
+      "restraint_kcal": 0.0005816296999938686,
+      "base_energy_kcal": -101.0653907032,
+      "rigid_energy_kcal": 3816.3266498197,
+      "min_nonbonded_A": 2.2925634343144354,
+      "old_min_A": 1.0185576334769098,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": 120,
+      "solvent": "gas",
+      "observed_angle": 120.890887,
+      "angle_error_deg": 0.8908870000000206,
+      "maxabs_restrained_gradient": 0.17169556,
+      "restraint_kcal": 0.0017267379000003302,
+      "base_energy_kcal": -34.2634574772,
+      "rigid_energy_kcal": 16.9134605179,
+      "min_nonbonded_A": 2.2818244199714237,
+      "old_min_A": 1.5319508619073186,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_anion_a_CarNSO2N",
+      "angle": 120,
+      "solvent": "implicit_water",
+      "observed_angle": 120.808797,
+      "angle_error_deg": 0.8087969999999984,
+      "maxabs_restrained_gradient": 0.09483169,
+      "restraint_kcal": 0.0009645895999881304,
+      "base_energy_kcal": -105.8515072275,
+      "rigid_energy_kcal": -63.2202236155,
+      "min_nonbonded_A": 2.288892235112075,
+      "old_min_A": 1.5319508619073186,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": -180,
+      "solvent": "gas",
+      "observed_angle": 179.302403,
+      "angle_error_deg": 0.6975969999999734,
+      "maxabs_restrained_gradient": 0.11096593,
+      "restraint_kcal": 0.00041262540000275294,
+      "base_energy_kcal": -128.0334592637,
+      "rigid_energy_kcal": -119.9394706536,
+      "min_nonbonded_A": 2.281943910114439,
+      "old_min_A": 2.3687629716914382,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": -180,
+      "solvent": "implicit_water",
+      "observed_angle": 179.46826,
+      "angle_error_deg": 0.5317400000000134,
+      "maxabs_restrained_gradient": 0.13637886,
+      "restraint_kcal": 8.133369999541173e-05,
+      "base_energy_kcal": -138.7567147461,
+      "rigid_energy_kcal": -130.9467137141,
+      "min_nonbonded_A": 2.2842312634193727,
+      "old_min_A": 2.3687629716914382,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": -120,
+      "solvent": "gas",
+      "observed_angle": -119.147871,
+      "angle_error_deg": 0.8521289999999908,
+      "maxabs_restrained_gradient": 0.10579284,
+      "restraint_kcal": 0.0014354193999963627,
+      "base_energy_kcal": -127.6114607328,
+      "rigid_energy_kcal": -116.1424070106,
+      "min_nonbonded_A": 2.2826451217399497,
+      "old_min_A": 2.2968779224871794,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": -120,
+      "solvent": "implicit_water",
+      "observed_angle": -119.401127,
+      "angle_error_deg": 0.5988729999999975,
+      "maxabs_restrained_gradient": 0.26303363,
+      "restraint_kcal": 0.0001773509999907219,
+      "base_energy_kcal": -137.3637925372,
+      "rigid_energy_kcal": -129.0224505063,
+      "min_nonbonded_A": 2.2762156915352008,
+      "old_min_A": 2.2968779224871794,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": -60,
+      "solvent": "gas",
+      "observed_angle": -60.797679,
+      "angle_error_deg": 0.7976790000000165,
+      "maxabs_restrained_gradient": 0.18859642,
+      "restraint_kcal": 0.0008935497000095438,
+      "base_energy_kcal": -129.7979160699,
+      "rigid_energy_kcal": 17.4439418982,
+      "min_nonbonded_A": 2.2814425773893827,
+      "old_min_A": 1.933983544314558,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": -60,
+      "solvent": "implicit_water",
+      "observed_angle": -59.433713,
+      "angle_error_deg": 0.5662869999999884,
+      "maxabs_restrained_gradient": 0.15222636,
+      "restraint_kcal": 0.00011955210001701744,
+      "base_energy_kcal": -139.2398066066,
+      "rigid_energy_kcal": 5.4280556553,
+      "min_nonbonded_A": 2.2848677374301753,
+      "old_min_A": 1.933983544314558,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": 0,
+      "solvent": "gas",
+      "observed_angle": -0.882613,
+      "angle_error_deg": 0.8826129999999921,
+      "maxabs_restrained_gradient": 0.20931762,
+      "restraint_kcal": 0.0016090939000008575,
+      "base_energy_kcal": -123.9159096142,
+      "rigid_energy_kcal": -86.4937397277,
+      "min_nonbonded_A": 2.283146439669967,
+      "old_min_A": 2.205583433445991,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": 0,
+      "solvent": "implicit_water",
+      "observed_angle": -0.887054,
+      "angle_error_deg": 0.8870540000000062,
+      "maxabs_restrained_gradient": 0.06716767,
+      "restraint_kcal": 0.0016585859000031178,
+      "base_energy_kcal": -134.8569992642,
+      "rigid_energy_kcal": -98.0819396945,
+      "min_nonbonded_A": 2.285483271925891,
+      "old_min_A": 2.205583433445991,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": 60,
+      "solvent": "gas",
+      "observed_angle": 60.830746,
+      "angle_error_deg": 0.8307460000000049,
+      "maxabs_restrained_gradient": 0.1712953,
+      "restraint_kcal": 0.001076577500001008,
+      "base_energy_kcal": -125.3043552642,
+      "rigid_energy_kcal": 3787.898928987,
+      "min_nonbonded_A": 2.282133774508783,
+      "old_min_A": 1.0185576334769098,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": 60,
+      "solvent": "implicit_water",
+      "observed_angle": 60.774874,
+      "angle_error_deg": 0.7748740000000112,
+      "maxabs_restrained_gradient": 0.12274513,
+      "restraint_kcal": 0.0007050843000229179,
+      "base_energy_kcal": -135.817720669,
+      "rigid_energy_kcal": 3776.0714953003,
+      "min_nonbonded_A": 2.288624560948203,
+      "old_min_A": 1.0185576334769098,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": 120,
+      "solvent": "gas",
+      "observed_angle": 120.618877,
+      "angle_error_deg": 0.6188769999999977,
+      "maxabs_restrained_gradient": 0.18400814,
+      "restraint_kcal": 0.00019214350000140712,
+      "base_energy_kcal": -127.563618307,
+      "rigid_energy_kcal": -90.6030501407,
+      "min_nonbonded_A": 2.2811511263756468,
+      "old_min_A": 1.5319508619073186,
+      "pilot_gate": true
+    },
+    {
+      "deck": "BPPSA_neutral_a_CarNSO2N",
+      "angle": 120,
+      "solvent": "implicit_water",
+      "observed_angle": 120.583513,
+      "angle_error_deg": 0.5835129999999822,
+      "maxabs_restrained_gradient": 0.12020697,
+      "restraint_kcal": 0.00013472390000401901,
+      "base_energy_kcal": -138.4638079628,
+      "rigid_energy_kcal": -102.088626454,
+      "min_nonbonded_A": 2.2853421075380154,
+      "old_min_A": 1.5319508619073186,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": -180,
+      "solvent": "gas",
+      "observed_angle": -179.791201,
+      "angle_error_deg": 0.20879899999999907,
+      "maxabs_restrained_gradient": 0.17061844,
+      "restraint_kcal": 1.5670000053091826e-07,
+      "base_energy_kcal": 10.6018795092,
+      "rigid_energy_kcal": 14.5721704789,
+      "min_nonbonded_A": 2.264329541341183,
+      "old_min_A": 2.1291570320766935,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": -180,
+      "solvent": "implicit_water",
+      "observed_angle": -179.587049,
+      "angle_error_deg": 0.4129509999999925,
+      "maxabs_restrained_gradient": 0.13378567,
+      "restraint_kcal": 1.4574100000053214e-05,
+      "base_energy_kcal": 0.2946485187,
+      "rigid_energy_kcal": 4.4417074325,
+      "min_nonbonded_A": 2.275867025309788,
+      "old_min_A": 2.1291570320766935,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": -120,
+      "solvent": "gas",
+      "observed_angle": -119.164814,
+      "angle_error_deg": 0.8351859999999931,
+      "maxabs_restrained_gradient": 0.13091369,
+      "restraint_kcal": 0.001092925200000039,
+      "base_energy_kcal": 12.028857319,
+      "rigid_energy_kcal": 25.0712047057,
+      "min_nonbonded_A": 2.2556292847945705,
+      "old_min_A": 1.6845553989033528,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": -120,
+      "solvent": "implicit_water",
+      "observed_angle": -119.172027,
+      "angle_error_deg": 0.8279729999999859,
+      "maxabs_restrained_gradient": 0.17445682,
+      "restraint_kcal": 0.0010366577000002763,
+      "base_energy_kcal": 2.3614380932,
+      "rigid_energy_kcal": 15.2223930759,
+      "min_nonbonded_A": 2.259157447226872,
+      "old_min_A": 1.6845553989033528,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": -60,
+      "solvent": "gas",
+      "observed_angle": -60.835583,
+      "angle_error_deg": 0.8355829999999855,
+      "maxabs_restrained_gradient": 0.18521203,
+      "restraint_kcal": 0.001262382400000206,
+      "base_energy_kcal": 10.445829582,
+      "rigid_energy_kcal": 25.6355469774,
+      "min_nonbonded_A": 2.2974966663668948,
+      "old_min_A": 2.000714204029798,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": -60,
+      "solvent": "implicit_water",
+      "observed_angle": -60.759349,
+      "angle_error_deg": 0.7593489999999861,
+      "maxabs_restrained_gradient": 0.18155049,
+      "restraint_kcal": 0.0007145418000000237,
+      "base_energy_kcal": 0.4916165707,
+      "rigid_energy_kcal": 17.3809515247,
+      "min_nonbonded_A": 2.2464413964466217,
+      "old_min_A": 2.000714204029798,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": 0,
+      "solvent": "gas",
+      "observed_angle": -0.777884,
+      "angle_error_deg": 0.7778840000000002,
+      "maxabs_restrained_gradient": 0.14072082,
+      "restraint_kcal": 0.0013498816999977237,
+      "base_energy_kcal": 16.4793128634,
+      "rigid_energy_kcal": 192006379934917.3,
+      "min_nonbonded_A": 2.329002387635241,
+      "old_min_A": 0.1652625827323636,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": 0,
+      "solvent": "implicit_water",
+      "observed_angle": -0.685307,
+      "angle_error_deg": 0.6853069999999946,
+      "maxabs_restrained_gradient": 0.16023496,
+      "restraint_kcal": 0.0006782184000000413,
+      "base_energy_kcal": 5.1744238464,
+      "rigid_energy_kcal": 192006379934898.12,
+      "min_nonbonded_A": 2.3149914143564794,
+      "old_min_A": 0.1652625827323636,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": 60,
+      "solvent": "gas",
+      "observed_angle": 60.908721,
+      "angle_error_deg": 0.9087210000000141,
+      "maxabs_restrained_gradient": 0.18868574,
+      "restraint_kcal": 0.0012096863000010671,
+      "base_energy_kcal": 10.4417217751,
+      "rigid_energy_kcal": 29.8046609892,
+      "min_nonbonded_A": 2.2958917716824954,
+      "old_min_A": 1.9372462628007259,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": 60,
+      "solvent": "implicit_water",
+      "observed_angle": 60.810214,
+      "angle_error_deg": 0.810214000000002,
+      "maxabs_restrained_gradient": 0.12906708,
+      "restraint_kcal": 0.0005703898000000152,
+      "base_energy_kcal": 0.4876363028,
+      "rigid_energy_kcal": 21.6367271631,
+      "min_nonbonded_A": 2.2513860698478307,
+      "old_min_A": 1.9372462628007259,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": 120,
+      "solvent": "gas",
+      "observed_angle": 119.206259,
+      "angle_error_deg": 0.7937410000000114,
+      "maxabs_restrained_gradient": 0.10080044,
+      "restraint_kcal": 0.0012150421000001188,
+      "base_energy_kcal": 12.0324786273,
+      "rigid_energy_kcal": 24.9963687825,
+      "min_nonbonded_A": 2.2558125693845392,
+      "old_min_A": 1.685174589732249,
+      "pilot_gate": true
+    },
+    {
+      "deck": "M1_45_c_ether_amide_CarOCH2CO",
+      "angle": 120,
+      "solvent": "implicit_water",
+      "observed_angle": 119.240642,
+      "angle_error_deg": 0.7593580000000202,
+      "maxabs_restrained_gradient": 0.12943251,
+      "restraint_kcal": 0.000944708600000066,
+      "base_energy_kcal": 2.3691744326,
+      "rigid_energy_kcal": 15.1454103847,
+      "min_nonbonded_A": 2.2621046326803667,
+      "old_min_A": 1.685174589732249,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": -180,
+      "solvent": "gas",
+      "observed_angle": -179.165459,
+      "angle_error_deg": 0.8345410000000015,
+      "maxabs_restrained_gradient": 0.13588296,
+      "restraint_kcal": 0.001022131599995646,
+      "base_energy_kcal": 63.0654907416,
+      "rigid_energy_kcal": 169.620834216,
+      "min_nonbonded_A": 2.0835736516730705,
+      "old_min_A": 1.3554279328634051,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": -180,
+      "solvent": "implicit_water",
+      "observed_angle": -179.127488,
+      "angle_error_deg": 0.8725120000000004,
+      "maxabs_restrained_gradient": 0.11079791,
+      "restraint_kcal": 0.0013440255999981332,
+      "base_energy_kcal": 45.9119709984,
+      "rigid_energy_kcal": 152.3069263594,
+      "min_nonbonded_A": 2.0782826511059946,
+      "old_min_A": 1.3554279328634051,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": -120,
+      "solvent": "gas",
+      "observed_angle": -120.286082,
+      "angle_error_deg": 0.2860819999999933,
+      "maxabs_restrained_gradient": 0.07472664,
+      "restraint_kcal": 1.241900001502927e-06,
+      "base_energy_kcal": 59.1920919092,
+      "rigid_energy_kcal": 59.7208805842,
+      "min_nonbonded_A": 2.3245548588541896,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": -120,
+      "solvent": "implicit_water",
+      "observed_angle": -119.487884,
+      "angle_error_deg": 0.5121159999999918,
+      "maxabs_restrained_gradient": 0.15546415,
+      "restraint_kcal": 8.059000000315564e-05,
+      "base_energy_kcal": 41.5965777861,
+      "rigid_energy_kcal": 41.874598106,
+      "min_nonbonded_A": 2.316626761511654,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": -60,
+      "solvent": "gas",
+      "observed_angle": -59.44273,
+      "angle_error_deg": 0.5572700000000168,
+      "maxabs_restrained_gradient": 0.05772784,
+      "restraint_kcal": 8.556129999703899e-05,
+      "base_energy_kcal": 59.0148585732,
+      "rigid_energy_kcal": 59.4146295575,
+      "min_nonbonded_A": 2.3125381829786344,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": -60,
+      "solvent": "implicit_water",
+      "observed_angle": -59.423932,
+      "angle_error_deg": 0.5760679999999923,
+      "maxabs_restrained_gradient": 0.11837778,
+      "restraint_kcal": 0.00010514430000085895,
+      "base_energy_kcal": 41.1297060701,
+      "rigid_energy_kcal": 41.2600547529,
+      "min_nonbonded_A": 2.3072458438830186,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": 0,
+      "solvent": "gas",
+      "observed_angle": 0.760143,
+      "angle_error_deg": 0.7601429999999993,
+      "maxabs_restrained_gradient": 0.08285397,
+      "restraint_kcal": 0.0007814336000038224,
+      "base_energy_kcal": 62.7657685059,
+      "rigid_energy_kcal": 163.5998783549,
+      "min_nonbonded_A": 2.107136615615154,
+      "old_min_A": 1.385864870655924,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": 0,
+      "solvent": "implicit_water",
+      "observed_angle": 0.801543,
+      "angle_error_deg": 0.8015430000000094,
+      "maxabs_restrained_gradient": 0.27078255,
+      "restraint_kcal": 0.001066659000002801,
+      "base_energy_kcal": 44.7455988251,
+      "rigid_energy_kcal": 145.2020279672,
+      "min_nonbonded_A": 2.102244302904085,
+      "old_min_A": 1.385864870655924,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": 60,
+      "solvent": "gas",
+      "observed_angle": 59.504461,
+      "angle_error_deg": 0.49553900000000795,
+      "maxabs_restrained_gradient": 0.09613619,
+      "restraint_kcal": 6.635680000499633e-05,
+      "base_energy_kcal": 59.3403035319,
+      "rigid_energy_kcal": 59.8718250516,
+      "min_nonbonded_A": 2.3196107632550853,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": 60,
+      "solvent": "implicit_water",
+      "observed_angle": 59.457774,
+      "angle_error_deg": 0.5422259999999994,
+      "maxabs_restrained_gradient": 0.24878724,
+      "restraint_kcal": 0.00011162620000249035,
+      "base_energy_kcal": 41.1457911594,
+      "rigid_energy_kcal": 41.4053370664,
+      "min_nonbonded_A": 2.3141916655897634,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": 120,
+      "solvent": "gas",
+      "observed_angle": 120.488996,
+      "angle_error_deg": 0.488995999999986,
+      "maxabs_restrained_gradient": 0.15072704,
+      "restraint_kcal": 5.461719999999559e-05,
+      "base_energy_kcal": 59.0456548802,
+      "rigid_energy_kcal": 59.4170649008,
+      "min_nonbonded_A": 2.3115091408916477,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    },
+    {
+      "deck": "RA11_M_01_a_biheteroaryl_ChetCpyr",
+      "angle": 120,
+      "solvent": "implicit_water",
+      "observed_angle": 119.451511,
+      "angle_error_deg": 0.5484890000000178,
+      "maxabs_restrained_gradient": 0.21178831,
+      "restraint_kcal": 8.603199999868139e-05,
+      "base_energy_kcal": 41.5378989234,
+      "rigid_energy_kcal": 41.623589567,
+      "min_nonbonded_A": 2.3122605239074,
+      "old_min_A": 2.3328969115672478,
+      "pilot_gate": true
+    }
+  ],
+  "restrained_gate_pass": 48
+}
