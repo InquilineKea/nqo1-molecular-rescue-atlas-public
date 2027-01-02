@@ -1,0 +1,1675 @@
+{
+  "q": [
+    {
+      "seed": 4102727,
+      "core_n": 396,
+      "core_RMSD_A": 1.0101357667952116,
+      "dimer_CA_centroid_sep_A": 24.151930581871458,
+      "reference_sep_A": 23.35652492653962,
+      "loop_RMSD_A": {
+        "A": 0.9832493851661256,
+        "B": 1.2103357324099668
+      },
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.7048811282456462,
+          "atoms_lt2": 2,
+          "atoms_lt2_5": 9,
+          "residues_lt2": [
+            "B:ARG201",
+            "B:GLN105"
+          ]
+        },
+        "D": {
+          "min_A": 1.540749182591557,
+          "atoms_lt2": 4,
+          "atoms_lt2_5": 11,
+          "residues_lt2": [
+            "A:GLN105"
+          ]
+        }
+      },
+      "qc": {
+        "temperature_K": {
+          "mean": 310.1973210726218,
+          "sd": 1.0027477302875956
+        },
+        "density_kg_m3": {
+          "mean": 1022.195661045998,
+          "sd": 1.7054088400874607
+        },
+        "potential_kJ_mol": {
+          "mean": -756752.9555959372,
+          "sd": 817.6766458097545
+        }
+      },
+      "valid_for_diagnostic_docking": true,
+      "endpoint_sha256": "a9ca4da5aa8ac7cc89240e92082f05bfe49380fbcab2c448c1151c9f1d633223",
+      "PDB_sha256": "1c2ceea77c4bfb76e97e783939fb02807e73be57035e7061fe400c2f04242a00",
+      "scope": "Independent velocity seed / shared starting parent; 500ps unrestrained pilot, not converged ensemble. Rigid FAD transfer is a geometric warning only."
+    },
+    {
+      "seed": 5170829,
+      "core_n": 396,
+      "core_RMSD_A": 0.9486444357377777,
+      "dimer_CA_centroid_sep_A": 24.0661342573485,
+      "reference_sep_A": 23.35652492653962,
+      "loop_RMSD_A": {
+        "A": 1.3252009341653805,
+        "B": 1.6290773303283412
+      },
+      "FAD_back_projection": {
+        "C": {
+          "min_A": 1.6809656580461072,
+          "atoms_lt2": 2,
+          "atoms_lt2_5": 5,
+          "residues_lt2": [
+            "B:ARG201",
+            "B:ASN19"
+          ]
+        },
+        "D": {
+          "min_A": 2.079021003824349,
+          "atoms_lt2": 0,
+          "atoms_lt2_5": 4,
+          "residues_lt2": []
+        }
+      },
+      "qc": {
+        "temperature_K": {
+          "mean": 310.2358448938965,
+          "sd": 1.061458084989954
+        },
+        "density_kg_m3": {
+          "mean": 1022.141709835457,
+          "sd": 2.175096771299339
+        },
+        "potential_kJ_mol": {
+          "mean": -756658.0593091777,
+          "sd": 900.1014115252287
+        }
+      },
+      "valid_for_diagnostic_docking": true,
+      "endpoint_sha256": "7b1f796ae9f795fd4004105c81cd67b6120af30bfad1a0b8ffa45bfcfbbba242",
+      "PDB_sha256": "4d02c260a1cb378921f5b1e4c4587f60c6f8ea8d5c2c52dc1bf18e158d95ac6c",
+      "scope": "Independent velocity seed / shared starting parent; 500ps unrestrained pilot, not converged ensemble. Rigid FAD transfer is a geometric warning only."
+    }
+  ],
+  "results": [
+    {
+      "ligand": "M1_45",
+      "support_by_seed": {
+        "4102727": 4,
+        "5170829": 0
+      },
+      "replicated": false,
+      "cross_holdout_pairs": [],
+      "passing_pairs": []
+    },
+    {
+      "ligand": "RA11_M_01",
+      "support_by_seed": {
+        "4102727": 0,
+        "5170829": 0
+      },
+      "replicated": false,
+      "cross_holdout_pairs": [],
+      "passing_pairs": []
+    }
+  ],
+  "sites": [
+    {
+      "drift": 0,
+      "passes": true,
+      "ligand": "M1_45",
+      "accepted": [
+        {
+          "pocket": 7,
+          "centroid": [
+            -0.25354967609799184,
+            -38.41401008361223,
+            -12.976330347037507
+          ],
+          "contact_set": [
+            "A:ASN166",
+            "A:ASP164",
+            "A:ASP267",
+            "A:GLY153",
+            "A:ILE270",
+            "A:LEU158",
+            "A:LEU189",
+            "A:MET165",
+            "A:SER157",
+            "A:TYR156",
+            "A:TYR191"
+          ],
+          "matches": [
+            {
+              "reference_seed": "12217",
+              "reference_pocket": 8,
+              "centroid_distance_A": 1.4159172410334258,
+              "contact_Jaccard": 0.8181818181818182,
+              "passes": true
+            },
+            {
+              "reference_seed": "84743",
+              "reference_pocket": 10,
+              "centroid_distance_A": 1.404862574884323,
+              "contact_Jaccard": 0.9090909090909091,
+              "passes": true
+            }
+          ]
+        }
+      ],
+      "nearest": [
+        {
+          "pocket": 7,
+          "seed": "84743",
+          "distance": 1.404862574884323,
+          "jaccard": 0.9090909090909091
+        },
+        {
+          "pocket": 7,
+          "seed": "12217",
+          "distance": 1.4159172410334258,
+          "jaccard": 0.8181818181818182
+        }
+      ],
+      "seed": "4102727"
+    },
+    {
+      "drift": 0,
+      "passes": true,
+      "ligand": "RA11_M_01",
+      "accepted": [
+        {
+          "pocket": 6,
+          "centroid": [
+            -7.319638184414491,
+            -21.041502709632784,
+            -1.6993896341565196
+          ],
+          "contact_set": [
+            "A:ALA224",
+            "A:ARG139",
+            "A:ASP134",
+            "A:GLN183",
+            "A:GLY181",
+            "A:HIS178",
+            "A:LEU221",
+            "A:PHE182",
+            "A:PHE223",
+            "A:PRO220",
+            "A:PRO225",
+            "A:TYR133",
+            "A:TYR222",
+            "A:VAL184"
+          ],
+          "matches": [
+            {
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 1.5854499687069172,
+              "contact_Jaccard": 0.7333333333333333,
+              "passes": true
+            },
+            {
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.029667714935027,
+              "contact_Jaccard": 0.6666666666666666,
+              "passes": true
+            }
+          ]
+        }
+      ],
+      "nearest": [
+        {
+          "pocket": 6,
+          "seed": "12217",
+          "distance": 1.5854499687069172,
+          "jaccard": 0.7333333333333333
+        },
+        {
+          "pocket": 6,
+          "seed": "84743",
+          "distance": 2.029667714935027,
+          "jaccard": 0.6666666666666666
+        }
+      ],
+      "seed": "4102727"
+    },
+    {
+      "drift": 0,
+      "passes": false,
+      "ligand": "M1_45",
+      "accepted": [],
+      "nearest": [
+        {
+          "pocket": 6,
+          "seed": "84743",
+          "distance": 5.087425131619833,
+          "jaccard": 0.5625
+        },
+        {
+          "pocket": 6,
+          "seed": "12217",
+          "distance": 5.09491000034558,
+          "jaccard": 0.6
+        }
+      ],
+      "seed": "5170829"
+    },
+    {
+      "drift": 0,
+      "passes": true,
+      "ligand": "RA11_M_01",
+      "accepted": [
+        {
+          "pocket": 9,
+          "centroid": [
+            -7.353329598007057,
+            -20.616535731759917,
+            -2.695407240071732
+          ],
+          "contact_set": [
+            "A:ARG139",
+            "A:ASP134",
+            "A:GLN183",
+            "A:GLY181",
+            "A:HIS178",
+            "A:LEU221",
+            "A:PHE182",
+            "A:PHE223",
+            "A:PRO220",
+            "A:THR219",
+            "A:TYR133",
+            "A:TYR222",
+            "A:VAL184"
+          ],
+          "matches": [
+            {
+              "reference_seed": "12217",
+              "reference_pocket": 7,
+              "centroid_distance_A": 0.9939588978684154,
+              "contact_Jaccard": 0.7857142857142857,
+              "passes": true
+            },
+            {
+              "reference_seed": "84743",
+              "reference_pocket": 3,
+              "centroid_distance_A": 2.0715973533358216,
+              "contact_Jaccard": 0.7142857142857143,
+              "passes": true
+            }
+          ]
+        }
+      ],
+      "nearest": [
+        {
+          "pocket": 9,
+          "seed": "12217",
+          "distance": 0.9939588978684154,
+          "jaccard": 0.7857142857142857
+        },
+        {
+          "pocket": 9,
+          "seed": "84743",
+          "distance": 2.0715973533358216,
+          "jaccard": 0.7142857142857143
+        }
+      ],
+      "seed": "5170829"
+    }
+  ],
+  "rows": [
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 1,
+      "rank": 1,
+      "score": -5.154333,
+      "charge": 0,
+      "FAD_min_A": 12.105470363043766,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLN159",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:MET165",
+        "A:SER157",
+        "A:TYR156",
+        "A:TYR191",
+        "B:LEU238"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 8.054470149088734,
+          "Jaccard": 0.625
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 7.595258237574887,
+          "Jaccard": 0.625
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 2,
+      "rank": 2,
+      "score": -5.120674,
+      "charge": 0,
+      "FAD_min_A": 12.085471094513982,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLN159",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:SER154",
+        "A:SER157",
+        "A:THR266",
+        "A:TYR156",
+        "B:LEU238"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 8.172265169262356,
+          "Jaccard": 0.4444444444444444
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 7.827083738113911,
+          "Jaccard": 0.4444444444444444
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 3,
+      "rank": 3,
+      "score": -5.054255,
+      "charge": 0,
+      "FAD_min_A": 11.869596599863256,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLN159",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:MET165",
+        "A:SER154",
+        "A:SER157",
+        "A:TYR156",
+        "A:TYR191",
+        "B:LEU238"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 7.750122841296232,
+          "Jaccard": 0.5882352941176471
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 7.298534152844125,
+          "Jaccard": 0.5882352941176471
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 4,
+      "rank": 4,
+      "score": -5.044029,
+      "charge": 0,
+      "FAD_min_A": 11.9438472563261,
+      "contacts": [
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:LEU169",
+        "A:LEU189",
+        "A:SER157",
+        "A:SER187",
+        "A:TYR156",
+        "A:TYR191"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 2.681500824458708,
+          "Jaccard": 0.6666666666666666
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 1.8725199163076354,
+          "Jaccard": 0.6666666666666666
+        }
+      ],
+      "support": true,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 1,
+      "rank": 1,
+      "score": -5.665355,
+      "charge": 0,
+      "FAD_min_A": 11.274247403100796,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLN159",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:MET165",
+        "A:SER154",
+        "A:SER157",
+        "A:THR266",
+        "A:TYR156",
+        "A:TYR191",
+        "B:LEU238"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 7.922292424225431,
+          "Jaccard": 0.5555555555555556
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 7.466093477727163,
+          "Jaccard": 0.5555555555555556
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 2,
+      "rank": 2,
+      "score": -5.237573,
+      "charge": 0,
+      "FAD_min_A": 11.465515796604954,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLN159",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:MET165",
+        "A:SER154",
+        "A:SER157",
+        "A:TYR156",
+        "A:TYR191",
+        "B:LEU238"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 7.504244523896357,
+          "Jaccard": 0.5882352941176471
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 6.987810652708806,
+          "Jaccard": 0.5882352941176471
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 3,
+      "rank": 3,
+      "score": -5.191082,
+      "charge": 0,
+      "FAD_min_A": 11.951413551160853,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:LEU169",
+        "A:LEU189",
+        "A:MET165",
+        "A:SER157",
+        "A:SER187",
+        "A:TYR156",
+        "A:TYR191"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 2.6214661950604343,
+          "Jaccard": 0.8
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 1.8437053578417042,
+          "Jaccard": 0.8
+        }
+      ],
+      "support": true,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 4,
+      "rank": 4,
+      "score": -5.129505,
+      "charge": 0,
+      "FAD_min_A": 12.045207405057111,
+      "contacts": [
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:LEU169",
+        "A:LEU189",
+        "A:MET165",
+        "A:SER157",
+        "A:SER187",
+        "A:TYR156",
+        "A:TYR191"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 2.635161594176891,
+          "Jaccard": 0.7333333333333333
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 1.7945717646785075,
+          "Jaccard": 0.7333333333333333
+        }
+      ],
+      "support": true,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 1,
+      "rank": 1,
+      "score": -5.124383,
+      "charge": 0,
+      "FAD_min_A": 11.034134261445395,
+      "contacts": [
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLN188",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU189",
+        "A:LYS271",
+        "A:MET165",
+        "A:SER157",
+        "A:SER187",
+        "A:TYR156",
+        "A:TYR191"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 1.5305728228393092,
+          "Jaccard": 0.7333333333333333
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 1.9813117610059967,
+          "Jaccard": 0.8571428571428571
+        }
+      ],
+      "support": true,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 2,
+      "rank": 2,
+      "score": -5.025308,
+      "charge": 0,
+      "FAD_min_A": 12.138404474100417,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLN159",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:MET165",
+        "A:SER154",
+        "A:SER157",
+        "A:TYR156",
+        "B:LEU238"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 9.017725900322437,
+          "Jaccard": 0.5294117647058824
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 8.699936900311913,
+          "Jaccard": 0.5294117647058824
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 3,
+      "rank": 3,
+      "score": -4.792592,
+      "charge": 0,
+      "FAD_min_A": 12.143838942065486,
+      "contacts": [
+        "A:GLN159",
+        "A:GLY153",
+        "A:LEU158",
+        "A:SER154",
+        "A:SER157",
+        "A:TYR156",
+        "A:TYR191",
+        "B:LEU238"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 6.742287479548234,
+          "Jaccard": 0.29411764705882354
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 6.354260456296602,
+          "Jaccard": 0.29411764705882354
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "M1_45",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 4,
+      "rank": 4,
+      "score": -4.779212,
+      "charge": 0,
+      "FAD_min_A": 12.082513511905933,
+      "contacts": [
+        "A:ASN166",
+        "A:ASP164",
+        "A:ASP267",
+        "A:GLY153",
+        "A:ILE270",
+        "A:LEU158",
+        "A:LEU189",
+        "A:LYS271",
+        "A:SER157",
+        "A:THR266",
+        "A:TYR156",
+        "A:TYR191"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 3.7969277800103636,
+          "Jaccard": 0.7333333333333333
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 3.083995370049329,
+          "Jaccard": 0.7333333333333333
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 1,
+      "rank": 1,
+      "score": -5.005813,
+      "charge": 0,
+      "FAD_min_A": 18.945943304009138,
+      "contacts": [
+        "A:ALA224",
+        "A:ASP134",
+        "A:GLN183",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.870568350210868,
+          "Jaccard": 0.5384615384615384
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 5.657788281090105,
+          "Jaccard": 0.5833333333333334
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 2,
+      "rank": 2,
+      "score": -4.928037,
+      "charge": 0,
+      "FAD_min_A": 18.642859294089003,
+      "contacts": [
+        "A:ALA224",
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO225",
+        "A:TYR133",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 3.929138299336643,
+          "Jaccard": 0.4666666666666667
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 3.8247602812684613,
+          "Jaccard": 0.5
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 3,
+      "rank": 3,
+      "score": -4.907735,
+      "charge": 0,
+      "FAD_min_A": 18.639827620994005,
+      "contacts": [
+        "A:ALA224",
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO225",
+        "A:TYR133",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 3.9200422881258055,
+          "Jaccard": 0.4666666666666667
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 3.815274215632368,
+          "Jaccard": 0.5
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 1,
+      "row": 4,
+      "rank": 4,
+      "score": -4.827632,
+      "charge": 0,
+      "FAD_min_A": 19.088457259156534,
+      "contacts": [
+        "A:ALA224",
+        "A:ASP134",
+        "A:GLN183",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.74544496722292,
+          "Jaccard": 0.5384615384615384
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 5.505151489430179,
+          "Jaccard": 0.5833333333333334
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 1,
+      "rank": 1,
+      "score": -5.071214,
+      "charge": 0,
+      "FAD_min_A": 16.82380164997808,
+      "contacts": [
+        "A:ALA224",
+        "A:ASP134",
+        "A:GLN183",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:SER226",
+        "A:TYR133",
+        "A:TYR222",
+        "A:VAL184"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.146808530058817,
+          "Jaccard": 0.5333333333333333
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 4.820653936769083,
+          "Jaccard": 0.5714285714285714
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 2,
+      "rank": 2,
+      "score": -4.946509,
+      "charge": 0,
+      "FAD_min_A": 19.061911714972275,
+      "contacts": [
+        "A:ALA224",
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO225",
+        "A:TYR133",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 4.13438820924397,
+          "Jaccard": 0.4666666666666667
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 4.0272784166959905,
+          "Jaccard": 0.5
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 3,
+      "rank": 3,
+      "score": -4.903948,
+      "charge": 0,
+      "FAD_min_A": 18.851924809289283,
+      "contacts": [
+        "A:ALA224",
+        "A:ASP134",
+        "A:GLN183",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 6.121534545714361,
+          "Jaccard": 0.5384615384615384
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 5.8950357103279085,
+          "Jaccard": 0.5833333333333334
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 2,
+      "row": 4,
+      "rank": 4,
+      "score": -4.847782,
+      "charge": 0,
+      "FAD_min_A": 19.73127046473783,
+      "contacts": [
+        "A:ALA224",
+        "A:ASP134",
+        "A:GLN183",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.759103679973717,
+          "Jaccard": 0.5384615384615384
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 5.557960185889771,
+          "Jaccard": 0.5833333333333334
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 1,
+      "rank": 1,
+      "score": -6.230845,
+      "charge": 0,
+      "FAD_min_A": 14.194040828178784,
+      "contacts": [
+        "A:ALA224",
+        "A:ASN268",
+        "A:ASP134",
+        "A:GLN269",
+        "A:HIS178",
+        "A:HIS258",
+        "A:LEU254",
+        "A:PHE223",
+        "A:PHE229",
+        "A:PRO225",
+        "A:SER174",
+        "A:SER226",
+        "A:SER255",
+        "A:TRP170",
+        "A:TYR133",
+        "B:ILE161"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 10.224551485785582,
+          "Jaccard": 0.125
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 9.453687994414008,
+          "Jaccard": 0.13043478260869565
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 2,
+      "rank": 2,
+      "score": -5.466306,
+      "charge": 0,
+      "FAD_min_A": 14.076423861800015,
+      "contacts": [
+        "A:ALA224",
+        "A:ASP134",
+        "A:HIS178",
+        "A:HIS258",
+        "A:PHE223",
+        "A:PHE229",
+        "A:PRO225",
+        "A:SER226",
+        "A:TYR133",
+        "B:ILE161"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 9.03998268493272,
+          "Jaccard": 0.16666666666666666
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 8.359902388745082,
+          "Jaccard": 0.17647058823529413
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 3,
+      "rank": 3,
+      "score": -5.015909,
+      "charge": 0,
+      "FAD_min_A": 18.286032765810717,
+      "contacts": [
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE223",
+        "A:PRO225",
+        "A:TYR133",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.670173929763065,
+          "Jaccard": 0.5
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 6.059162755695605,
+          "Jaccard": 0.5384615384615384
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "4102727",
+      "conformer": 3,
+      "row": 4,
+      "rank": 4,
+      "score": -4.888923,
+      "charge": 0,
+      "FAD_min_A": 17.496729962958064,
+      "contacts": [
+        "A:ALA224",
+        "A:ASP134",
+        "A:GLN183",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR133"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 3.73923266092504,
+          "Jaccard": 0.42857142857142855
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 4.55154956247194,
+          "Jaccard": 0.46153846153846156
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 1,
+      "row": 1,
+      "rank": 1,
+      "score": -5.527008,
+      "charge": 0,
+      "FAD_min_A": 14.911709632541035,
+      "contacts": [
+        "A:ALA224",
+        "A:ASN268",
+        "A:ASP134",
+        "A:HIS178",
+        "A:HIS258",
+        "A:LEU254",
+        "A:PHE223",
+        "A:PHE229",
+        "A:PRO225",
+        "A:SER226",
+        "A:SER255",
+        "A:TYR133",
+        "A:TYR222",
+        "B:ILE161"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 11.107248646310465,
+          "Jaccard": 0.19047619047619047
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 10.229133942451893,
+          "Jaccard": 0.2
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 1,
+      "row": 2,
+      "rank": 2,
+      "score": -5.112649,
+      "charge": 0,
+      "FAD_min_A": 14.272539493704034,
+      "contacts": [
+        "A:ALA224",
+        "A:ASN268",
+        "A:ASP134",
+        "A:HIS178",
+        "A:HIS258",
+        "A:LEU254",
+        "A:PHE223",
+        "A:PHE229",
+        "A:PRO225",
+        "A:SER226",
+        "A:SER255",
+        "A:TRP170",
+        "A:TYR133",
+        "A:TYR222",
+        "B:ILE161"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 10.973563892511219,
+          "Jaccard": 0.18181818181818182
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 10.133061839703172,
+          "Jaccard": 0.19047619047619047
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 1,
+      "row": 3,
+      "rank": 3,
+      "score": -5.011322,
+      "charge": 0,
+      "FAD_min_A": 21.460626192908673,
+      "contacts": [
+        "A:ALA224",
+        "A:ARG273",
+        "A:ASN268",
+        "A:ASP267",
+        "A:LEU221",
+        "A:LEU254",
+        "A:LYS271",
+        "A:THR266",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 10.806486151228563,
+          "Jaccard": 0.17647058823529413
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 9.445604803940409,
+          "Jaccard": 0.11764705882352941
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 1,
+      "row": 4,
+      "rank": 4,
+      "score": -5.008468,
+      "charge": 0,
+      "FAD_min_A": 21.05954048660294,
+      "contacts": [
+        "A:ALA224",
+        "A:ASN268",
+        "A:GLU247",
+        "A:GLY253",
+        "A:LEU254",
+        "A:LYS250",
+        "A:PHE223",
+        "A:PRO265",
+        "A:THR266",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 11.547267980508968,
+          "Jaccard": 0.10526315789473684
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 10.093960826105263,
+          "Jaccard": 0.1111111111111111
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 2,
+      "row": 1,
+      "rank": 1,
+      "score": -5.041655,
+      "charge": 0,
+      "FAD_min_A": 18.89725714743473,
+      "contacts": [
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR133",
+        "A:VAL184"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.370318608673655,
+          "Jaccard": 0.6428571428571429
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 5.853155824491549,
+          "Jaccard": 0.6923076923076923
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 2,
+      "row": 2,
+      "rank": 2,
+      "score": -5.021862,
+      "charge": 0,
+      "FAD_min_A": 11.74962598595392,
+      "contacts": [
+        "A:ALA224",
+        "A:ASN268",
+        "A:HIS178",
+        "A:HIS258",
+        "A:LEU254",
+        "A:PHE223",
+        "A:PHE229",
+        "A:SER174",
+        "A:SER255",
+        "A:TRP170",
+        "A:TYR133",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 11.003018376479897,
+          "Jaccard": 0.15
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 10.130343412815616,
+          "Jaccard": 0.15789473684210525
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 2,
+      "row": 3,
+      "rank": 3,
+      "score": -4.916747,
+      "charge": 0,
+      "FAD_min_A": 18.904872016727868,
+      "contacts": [
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR133",
+        "A:VAL184"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.3849682223779505,
+          "Jaccard": 0.6428571428571429
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 5.934497670783737,
+          "Jaccard": 0.6923076923076923
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 2,
+      "row": 4,
+      "rank": 4,
+      "score": -4.782114,
+      "charge": 0,
+      "FAD_min_A": 18.508704239037424,
+      "contacts": [
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO220",
+        "A:TYR133",
+        "A:VAL184"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.696394905980896,
+          "Jaccard": 0.6923076923076923
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 6.3581435756773095,
+          "Jaccard": 0.75
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 3,
+      "row": 1,
+      "rank": 1,
+      "score": -5.423453,
+      "charge": 0,
+      "FAD_min_A": 21.461071783469936,
+      "contacts": [
+        "A:ALA224",
+        "A:ARG273",
+        "A:ASN268",
+        "A:ASP267",
+        "A:LEU221",
+        "A:LEU254",
+        "A:LYS271",
+        "A:PRO265",
+        "A:THR266",
+        "A:TYR222"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 10.874364260418574,
+          "Jaccard": 0.16666666666666666
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 9.765647292122146,
+          "Jaccard": 0.1111111111111111
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 3,
+      "row": 2,
+      "rank": 2,
+      "score": -5.086854,
+      "charge": 0,
+      "FAD_min_A": 14.270464827964451,
+      "contacts": [
+        "A:ALA224",
+        "A:ASN268",
+        "A:ASP134",
+        "A:HIS178",
+        "A:HIS258",
+        "A:LEU254",
+        "A:PHE223",
+        "A:PHE229",
+        "A:PRO225",
+        "A:SER226",
+        "A:SER255",
+        "A:TRP170",
+        "A:TYR133",
+        "A:TYR222",
+        "B:ILE161"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 10.915957979043483,
+          "Jaccard": 0.18181818181818182
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 10.072989465344415,
+          "Jaccard": 0.19047619047619047
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 3,
+      "row": 3,
+      "rank": 3,
+      "score": -4.940499,
+      "charge": 0,
+      "FAD_min_A": 18.42707915121706,
+      "contacts": [
+        "A:ALA224",
+        "A:ARG139",
+        "A:ASP134",
+        "A:GLN183",
+        "A:GLY181",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO220",
+        "A:PRO225",
+        "A:TYR222",
+        "A:VAL184"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 4.696101311812092,
+          "Jaccard": 0.7142857142857143
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 4.964747440437154,
+          "Jaccard": 0.7692307692307693
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    },
+    {
+      "ligand": "RA11_M_01",
+      "seed": "5170829",
+      "conformer": 3,
+      "row": 4,
+      "rank": 4,
+      "score": -4.73119,
+      "charge": 0,
+      "FAD_min_A": 18.255667445290676,
+      "contacts": [
+        "A:GLN183",
+        "A:HIS178",
+        "A:LEU221",
+        "A:PHE182",
+        "A:PHE223",
+        "A:PRO220",
+        "A:TYR222",
+        "A:VAL184"
+      ],
+      "reference_comparisons": [
+        {
+          "reference": "12217",
+          "RMSD_A": 5.79635242282359,
+          "Jaccard": 0.7272727272727273
+        },
+        {
+          "reference": "84743",
+          "RMSD_A": 5.918743652676066,
+          "Jaccard": 0.8
+        }
+      ],
+      "support": false,
+      "status": "scored"
+    }
+  ],
+  "scope": "Derived numerical observations; no raw native all-atom coordinates. Both 500 ps apo endpoints completed; postprocessor parser corrected for protein terminal ARG273, frozen thresholds unchanged. No ligand MD."
+}
