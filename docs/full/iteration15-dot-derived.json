@@ -1493,8 +1493,689 @@
     ]
   },
   "tight_minimization": {
-    "status": "running",
+    "scope": "Tighter bounded same-Hamiltonian constrained minimization, not dynamics or full-system independent validation",
+    "status": "completed_call",
     "tolerance_kJ_mol_nm": 10,
-    "iteration_cap": 1000
+    "iteration_cap": 1000,
+    "elapsed_s": 61.71900000004098,
+    "energy_kJ_mol": -1171018.4024536004,
+    "raw_max_force_kJ_mol_nm": 2718.4123405162763,
+    "raw_rms_components": 598.2102472784618,
+    "raw_max_FAD_force_kJ_mol_nm": 1213.4462905832268,
+    "CA_RMSD_from_previous_A": 0.34830464781836534,
+    "geometry": [
+      {
+        "chain": "C",
+        "C7_C6_A": 1.4001415848539625,
+        "C7_C8_A": 1.411849562876227,
+        "C7_oop_A": 0.027030833539658267
+      },
+      {
+        "chain": "D",
+        "C7_C6_A": 1.397955064473879,
+        "C7_C8_A": 1.4110902066759365,
+        "C7_oop_A": 0.015392369487023723
+      }
+    ],
+    "top_raw_force_atoms": [
+      {
+        "chain": "5",
+        "name": "HOH",
+        "residue": "14872",
+        "atom": "O",
+        "force": 2718.4123405162763
+      },
+      {
+        "chain": "5",
+        "name": "HOH",
+        "residue": "1026",
+        "atom": "O",
+        "force": 2340.644669322815
+      },
+      {
+        "chain": "5",
+        "name": "HOH",
+        "residue": "3865",
+        "atom": "O",
+        "force": 2298.7484284186653
+      },
+      {
+        "chain": "5",
+        "name": "HOH",
+        "residue": "8453",
+        "atom": "O",
+        "force": 2293.633421871428
+      },
+      {
+        "chain": "5",
+        "name": "HOH",
+        "residue": "19049",
+        "atom": "O",
+        "force": 2277.95254307869
+      }
+    ],
+    "state_sha256": "68642f399d5ad3af92ac5b363a9e55538f6bdb3ab7e424c487a0577e6cc079b1",
+    "logged_iterations": [
+      {
+        "iteration": 0,
+        "args": {
+          "max constraint error": 0.03429539605843412,
+          "restraint energy": 54980.82150182935,
+          "restraint strength": 1000000,
+          "system energy": -1176248.3577032771
+        },
+        "gradient_rms": 682.1696190257189
+      },
+      {
+        "iteration": 1,
+        "args": {
+          "max constraint error": 0.023750526797671874,
+          "restraint energy": 23576.488717858818,
+          "restraint strength": 1000000,
+          "system energy": -1161355.5319841483
+        },
+        "gradient_rms": 166.37338869505217
+      },
+      {
+        "iteration": 50,
+        "args": {
+          "max constraint error": 0.02849473795199006,
+          "restraint energy": 32587.766307964994,
+          "restraint strength": 1000000,
+          "system energy": -1194880.405347628
+        },
+        "gradient_rms": 49.669311948046825
+      },
+      {
+        "iteration": 100,
+        "args": {
+          "max constraint error": 0.024647984322313816,
+          "restraint energy": 33942.461123063425,
+          "restraint strength": 1000000,
+          "system energy": -1210855.1593717579
+        },
+        "gradient_rms": 29.469858705651742
+      },
+      {
+        "iteration": 150,
+        "args": {
+          "max constraint error": 0.023818528826380147,
+          "restraint energy": 34159.37506057569,
+          "restraint strength": 1000000,
+          "system energy": -1220370.5541449657
+        },
+        "gradient_rms": 42.495581521214646
+      },
+      {
+        "iteration": 200,
+        "args": {
+          "max constraint error": 0.024360740699359628,
+          "restraint energy": 34698.30205893719,
+          "restraint strength": 1000000,
+          "system energy": -1227491.8535037574
+        },
+        "gradient_rms": 21.16840300110819
+      },
+      {
+        "iteration": 250,
+        "args": {
+          "max constraint error": 0.023622188598333135,
+          "restraint energy": 34973.556192891956,
+          "restraint strength": 1000000,
+          "system energy": -1232713.260012022
+        },
+        "gradient_rms": 20.1408610340239
+      },
+      {
+        "iteration": 300,
+        "args": {
+          "max constraint error": 0.023923373821894963,
+          "restraint energy": 35267.206820738975,
+          "restraint strength": 1000000,
+          "system energy": -1236791.8578912101
+        },
+        "gradient_rms": 15.464927457556566
+      },
+      {
+        "iteration": 350,
+        "args": {
+          "max constraint error": 0.023592805270193366,
+          "restraint energy": 35468.595545282726,
+          "restraint strength": 1000000,
+          "system energy": -1239971.0350099795
+        },
+        "gradient_rms": 13.806083223152923
+      },
+      {
+        "iteration": 400,
+        "args": {
+          "max constraint error": 0.02427742486696082,
+          "restraint energy": 35645.80720444496,
+          "restraint strength": 1000000,
+          "system energy": -1242513.0196815615
+        },
+        "gradient_rms": 18.297164529000362
+      },
+      {
+        "iteration": 450,
+        "args": {
+          "max constraint error": 0.024131728502465092,
+          "restraint energy": 35679.64611862036,
+          "restraint strength": 1000000,
+          "system energy": -1244622.0822455448
+        },
+        "gradient_rms": 10.624394154559159
+      },
+      {
+        "iteration": 500,
+        "args": {
+          "max constraint error": 0.024259996714686323,
+          "restraint energy": 35829.19710929452,
+          "restraint strength": 1000000,
+          "system energy": -1246377.775844584
+        },
+        "gradient_rms": 10.433814085051932
+      },
+      {
+        "iteration": 550,
+        "args": {
+          "max constraint error": 0.024325720807815133,
+          "restraint energy": 35894.16107668208,
+          "restraint strength": 1000000,
+          "system energy": -1247741.027538711
+        },
+        "gradient_rms": 10.785476960791236
+      },
+      {
+        "iteration": 600,
+        "args": {
+          "max constraint error": 0.023983669569729468,
+          "restraint energy": 35977.93874575876,
+          "restraint strength": 1000000,
+          "system energy": -1249152.6450562435
+        },
+        "gradient_rms": 12.456331459241584
+      },
+      {
+        "iteration": 650,
+        "args": {
+          "max constraint error": 0.024011738381838125,
+          "restraint energy": 36050.36684555331,
+          "restraint strength": 1000000,
+          "system energy": -1250301.6395942322
+        },
+        "gradient_rms": 9.338657459851719
+      },
+      {
+        "iteration": 700,
+        "args": {
+          "max constraint error": 0.02393208313818275,
+          "restraint energy": 36077.78647923472,
+          "restraint strength": 1000000,
+          "system energy": -1251217.6860141566
+        },
+        "gradient_rms": 8.278941227136656
+      },
+      {
+        "iteration": 750,
+        "args": {
+          "max constraint error": 0.023981231369845448,
+          "restraint energy": 36125.23106610375,
+          "restraint strength": 1000000,
+          "system energy": -1252099.843783514
+        },
+        "gradient_rms": 11.468241946364488
+      },
+      {
+        "iteration": 800,
+        "args": {
+          "max constraint error": 0.023975534059670914,
+          "restraint energy": 36195.96196689367,
+          "restraint strength": 1000000,
+          "system energy": -1252894.491371834
+        },
+        "gradient_rms": 11.006140042374232
+      },
+      {
+        "iteration": 850,
+        "args": {
+          "max constraint error": 0.02385068979284452,
+          "restraint energy": 36236.506230400075,
+          "restraint strength": 1000000,
+          "system energy": -1253608.0695346962
+        },
+        "gradient_rms": 8.203386612657948
+      },
+      {
+        "iteration": 900,
+        "args": {
+          "max constraint error": 0.023808398470862056,
+          "restraint energy": 36269.855905467586,
+          "restraint strength": 1000000,
+          "system energy": -1254254.2239172177
+        },
+        "gradient_rms": 7.9746323567804795
+      },
+      {
+        "iteration": 0,
+        "args": {
+          "max constraint error": 0.00213480656414817,
+          "restraint energy": 2126.1288544844288,
+          "restraint strength": 10000000,
+          "system energy": -1112976.9646992984
+        },
+        "gradient_rms": 367.80399569888266
+      },
+      {
+        "iteration": 1,
+        "args": {
+          "max constraint error": 0.0024126490076217953,
+          "restraint energy": 2356.717205445573,
+          "restraint strength": 10000000,
+          "system energy": -1114072.2392451195
+        },
+        "gradient_rms": 174.76336494627637
+      },
+      {
+        "iteration": 50,
+        "args": {
+          "max constraint error": 0.012714757699126139,
+          "restraint energy": 3268.7146177002,
+          "restraint strength": 10000000,
+          "system energy": -1118992.2056978769
+        },
+        "gradient_rms": 154.29575038795534
+      },
+      {
+        "iteration": 100,
+        "args": {
+          "max constraint error": 0.003488524824619803,
+          "restraint energy": 3152.20207020213,
+          "restraint strength": 10000000,
+          "system energy": -1126914.6250734702
+        },
+        "gradient_rms": 49.952291176469295
+      },
+      {
+        "iteration": 150,
+        "args": {
+          "max constraint error": 0.004570701728564905,
+          "restraint energy": 3151.8681669294238,
+          "restraint strength": 10000000,
+          "system energy": -1133856.9528507167
+        },
+        "gradient_rms": 66.4782015436427
+      },
+      {
+        "iteration": 200,
+        "args": {
+          "max constraint error": 0.005456638070932876,
+          "restraint energy": 3314.3251291055,
+          "restraint strength": 10000000,
+          "system energy": -1140024.1289838166
+        },
+        "gradient_rms": 59.44348480879771
+      },
+      {
+        "iteration": 250,
+        "args": {
+          "max constraint error": 0.00379430458198952,
+          "restraint energy": 3331.896320019459,
+          "restraint strength": 10000000,
+          "system energy": -1145070.7702441586
+        },
+        "gradient_rms": 52.988487266559986
+      },
+      {
+        "iteration": 300,
+        "args": {
+          "max constraint error": 0.004038758595709139,
+          "restraint energy": 3256.3584740890915,
+          "restraint strength": 10000000,
+          "system energy": -1149194.9915891453
+        },
+        "gradient_rms": 55.9646405768173
+      },
+      {
+        "iteration": 350,
+        "args": {
+          "max constraint error": 0.008082143106144047,
+          "restraint energy": 3332.4762010341383,
+          "restraint strength": 10000000,
+          "system energy": -1153038.319445433
+        },
+        "gradient_rms": 127.37340675678823
+      },
+      {
+        "iteration": 400,
+        "args": {
+          "max constraint error": 0.0026483923448539773,
+          "restraint energy": 3349.9230422997102,
+          "restraint strength": 10000000,
+          "system energy": -1155360.5178888896
+        },
+        "gradient_rms": 41.00817992042989
+      },
+      {
+        "iteration": 450,
+        "args": {
+          "max constraint error": 0.0024406919940556564,
+          "restraint energy": 3329.729771873227,
+          "restraint strength": 10000000,
+          "system energy": -1157814.602951677
+        },
+        "gradient_rms": 31.976161525095694
+      },
+      {
+        "iteration": 500,
+        "args": {
+          "max constraint error": 0.0023664895198504056,
+          "restraint energy": 3348.0336217216054,
+          "restraint strength": 10000000,
+          "system energy": -1160153.1783002005
+        },
+        "gradient_rms": 33.18520319603417
+      },
+      {
+        "iteration": 550,
+        "args": {
+          "max constraint error": 0.008499706262699858,
+          "restraint energy": 3489.216733856811,
+          "restraint strength": 10000000,
+          "system energy": -1162378.026133798
+        },
+        "gradient_rms": 115.36869478903743
+      },
+      {
+        "iteration": 600,
+        "args": {
+          "max constraint error": 0.0024301855601419685,
+          "restraint energy": 3355.4343743090544,
+          "restraint strength": 10000000,
+          "system energy": -1164263.0513631173
+        },
+        "gradient_rms": 37.828064238083684
+      },
+      {
+        "iteration": 650,
+        "args": {
+          "max constraint error": 0.0024104534035563397,
+          "restraint energy": 3367.792412900853,
+          "restraint strength": 10000000,
+          "system energy": -1166080.0922621298
+        },
+        "gradient_rms": 31.262362875982728
+      },
+      {
+        "iteration": 700,
+        "args": {
+          "max constraint error": 0.0073863836753011725,
+          "restraint energy": 3390.198803391738,
+          "restraint strength": 10000000,
+          "system energy": -1167808.6969605954
+        },
+        "gradient_rms": 62.83374943663037
+      },
+      {
+        "iteration": 750,
+        "args": {
+          "max constraint error": 0.002383635526112102,
+          "restraint energy": 3392.82495523451,
+          "restraint strength": 10000000,
+          "system energy": -1169330.4191493373
+        },
+        "gradient_rms": 25.075889921666512
+      },
+      {
+        "iteration": 800,
+        "args": {
+          "max constraint error": 0.0023775184334106424,
+          "restraint energy": 3395.897681800551,
+          "restraint strength": 10000000,
+          "system energy": -1170411.7863223432
+        },
+        "gradient_rms": 23.216598017534867
+      },
+      {
+        "iteration": 850,
+        "args": {
+          "max constraint error": 0.0023991398268041375,
+          "restraint energy": 3400.4839101579814,
+          "restraint strength": 10000000,
+          "system energy": -1171391.9383072192
+        },
+        "gradient_rms": 23.09921795875256
+      },
+      {
+        "iteration": 900,
+        "args": {
+          "max constraint error": 0.002390905737038742,
+          "restraint energy": 3411.701639890417,
+          "restraint strength": 10000000,
+          "system energy": -1172515.3109292858
+        },
+        "gradient_rms": 23.07630319955792
+      },
+      {
+        "iteration": 950,
+        "args": {
+          "max constraint error": 0.0023830804072182622,
+          "restraint energy": 3425.016079902423,
+          "restraint strength": 10000000,
+          "system energy": -1173668.8257658277
+        },
+        "gradient_rms": 20.67671793794509
+      },
+      {
+        "iteration": 0,
+        "args": {
+          "max constraint error": 0.001929400172237467,
+          "restraint energy": 12152.696633389944,
+          "restraint strength": 100000000,
+          "system energy": -1170291.6401548292
+        },
+        "gradient_rms": 3713.937216689739
+      },
+      {
+        "iteration": 1,
+        "args": {
+          "max constraint error": 0.00104954549423745,
+          "restraint energy": 3676.0831655962265,
+          "restraint strength": 100000000,
+          "system energy": -1169521.3794578435
+        },
+        "gradient_rms": 1621.3665457519594
+      },
+      {
+        "iteration": 50,
+        "args": {
+          "max constraint error": 0.0002437106004401524,
+          "restraint energy": 342.4775948291556,
+          "restraint strength": 100000000,
+          "system energy": -1168633.2398340078
+        },
+        "gradient_rms": 8.458354353126904
+      },
+      {
+        "iteration": 100,
+        "args": {
+          "max constraint error": 0.00023258384663443963,
+          "restraint energy": 347.07174988791274,
+          "restraint strength": 100000000,
+          "system energy": -1168821.840995742
+        },
+        "gradient_rms": 29.844282335507465
+      },
+      {
+        "iteration": 150,
+        "args": {
+          "max constraint error": 0.0003018624859352086,
+          "restraint energy": 341.10243285718457,
+          "restraint strength": 100000000,
+          "system energy": -1169039.8104095305
+        },
+        "gradient_rms": 46.55323678775079
+      },
+      {
+        "iteration": 200,
+        "args": {
+          "max constraint error": 0.00025579089111603897,
+          "restraint energy": 340.7994883517335,
+          "restraint strength": 100000000,
+          "system energy": -1169167.1163263526
+        },
+        "gradient_rms": 20.543140915298167
+      },
+      {
+        "iteration": 250,
+        "args": {
+          "max constraint error": 0.00025732539859817593,
+          "restraint energy": 350.6720393454762,
+          "restraint strength": 100000000,
+          "system energy": -1169525.3398649273
+        },
+        "gradient_rms": 33.58436099065131
+      },
+      {
+        "iteration": 300,
+        "args": {
+          "max constraint error": 0.0008394687730012926,
+          "restraint energy": 348.41969014341885,
+          "restraint strength": 100000000,
+          "system energy": -1169720.4549786816
+        },
+        "gradient_rms": 104.48211905176554
+      },
+      {
+        "iteration": 350,
+        "args": {
+          "max constraint error": 0.0009773992426492539,
+          "restraint energy": 340.2049445914365,
+          "restraint strength": 100000000,
+          "system energy": -1169933.0753168995
+        },
+        "gradient_rms": 69.17712275725826
+      },
+      {
+        "iteration": 400,
+        "args": {
+          "max constraint error": 0.0006990608407817558,
+          "restraint energy": 345.1290602733318,
+          "restraint strength": 100000000,
+          "system energy": -1170318.6492400318
+        },
+        "gradient_rms": 55.291823874247115
+      },
+      {
+        "iteration": 450,
+        "args": {
+          "max constraint error": 0.00024373238303372383,
+          "restraint energy": 342.1248154798724,
+          "restraint strength": 100000000,
+          "system energy": -1170579.8478359887
+        },
+        "gradient_rms": 28.653668213982538
+      },
+      {
+        "iteration": 500,
+        "args": {
+          "max constraint error": 0.00024325827602183716,
+          "restraint energy": 342.774178701845,
+          "restraint strength": 100000000,
+          "system energy": -1170657.9194873786
+        },
+        "gradient_rms": 6.529116307037162
+      },
+      {
+        "iteration": 550,
+        "args": {
+          "max constraint error": 0.00026659350094565104,
+          "restraint energy": 343.36696358119656,
+          "restraint strength": 100000000,
+          "system energy": -1170965.8621994848
+        },
+        "gradient_rms": 31.51945728802547
+      },
+      {
+        "iteration": 600,
+        "args": {
+          "max constraint error": 0.0006481639358498115,
+          "restraint energy": 345.1867624415126,
+          "restraint strength": 100000000,
+          "system energy": -1171058.6344282865
+        },
+        "gradient_rms": 56.270276737805574
+      },
+      {
+        "iteration": 650,
+        "args": {
+          "max constraint error": 0.0002424387411028792,
+          "restraint energy": 342.5224824954406,
+          "restraint strength": 100000000,
+          "system energy": -1171177.5527288564
+        },
+        "gradient_rms": 10.207015626367
+      },
+      {
+        "iteration": 700,
+        "args": {
+          "max constraint error": 0.0004042915375226329,
+          "restraint energy": 344.83852802333536,
+          "restraint strength": 100000000,
+          "system energy": -1171368.8597625694
+        },
+        "gradient_rms": 38.53082379374164
+      },
+      {
+        "iteration": 750,
+        "args": {
+          "max constraint error": 0.0003933586882780085,
+          "restraint energy": 347.6053084774661,
+          "restraint strength": 100000000,
+          "system energy": -1171554.757809726
+        },
+        "gradient_rms": 44.193192330573744
+      },
+      {
+        "iteration": 800,
+        "args": {
+          "max constraint error": 0.00024265645182936887,
+          "restraint energy": 344.03059663740646,
+          "restraint strength": 100000000,
+          "system energy": -1171639.0219934434
+        },
+        "gradient_rms": 7.967170981529943
+      },
+      {
+        "iteration": 850,
+        "args": {
+          "max constraint error": 0.00028627785043300357,
+          "restraint energy": 345.08626866043386,
+          "restraint strength": 100000000,
+          "system energy": -1171701.5415647537
+        },
+        "gradient_rms": 19.69421318034594
+      },
+      {
+        "iteration": 0,
+        "args": {
+          "max constraint error": 0.00011787005457000189,
+          "restraint energy": 1340.222084753724,
+          "restraint strength": 1000000000,
+          "system energy": -1171157.812655353
+        },
+        "gradient_rms": 5038.747518030468
+      },
+      {
+        "iteration": 1,
+        "args": {
+          "max constraint error": 0.00006184874170798909,
+          "restraint energy": 377.9396642513358,
+          "restraint strength": 1000000000,
+          "system energy": -1171193.7444700594
+        },
+        "gradient_rms": 1642.728575256524
+      }
+    ]
   }
 }
