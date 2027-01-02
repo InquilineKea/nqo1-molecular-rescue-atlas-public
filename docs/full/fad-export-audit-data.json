@@ -1,0 +1,151 @@
+{
+  "sites": [
+    {
+      "site": "FAD_Site1",
+      "n_atoms": 84,
+      "charge": -2.0000000018658453,
+      "max_charge_error": 2.7518798351167106e-09,
+      "cubic": 61,
+      "oop": 12,
+      "removed_oop_approx": 36,
+      "nonzero_improper_count": 20,
+      "native_energy": 14.419583536965,
+      "native_energy_precision": "native full precision TSV",
+      "results": [
+        {
+          "path": "pure_prmtop",
+          "energy_kcal": 5.328926435790116,
+          "dE_kcal": -9.090657101174884,
+          "force_L2_rel_pct": 10.00604337089129,
+          "max_force_component_error": 39.801316916226114
+        },
+        {
+          "path": "exact_cubic",
+          "energy_kcal": 6.110722151460998,
+          "dE_kcal": -8.308861385504002,
+          "force_L2_rel_pct": 8.137250537362576,
+          "max_force_component_error": 31.97309568016547
+        },
+        {
+          "path": "exact_cubic_Wilson_OOP",
+          "energy_kcal": 12.568028886852725,
+          "dE_kcal": -1.8515546501122753,
+          "force_L2_rel_pct": 0.5514128284769649,
+          "max_force_component_error": 1.1432712874982398
+        },
+        {
+          "path": "exact_cubic_Wilson_OOP_native_improper_order",
+          "energy_kcal": 12.568028886755124,
+          "dE_kcal": -1.8515546502098754,
+          "force_L2_rel_pct": 0.5514128288509494,
+          "max_force_component_error": 1.1432712874982398
+        }
+      ]
+    },
+    {
+      "site": "FAD_OppositeSite2",
+      "n_atoms": 84,
+      "charge": -2.0000000018658453,
+      "max_charge_error": 2.7518798351167106e-09,
+      "cubic": 61,
+      "oop": 12,
+      "removed_oop_approx": 36,
+      "nonzero_improper_count": 20,
+      "native_energy": -69.974751401886,
+      "native_energy_precision": "native full precision TSV",
+      "results": [
+        {
+          "path": "pure_prmtop",
+          "energy_kcal": -70.60862747763277,
+          "dE_kcal": -0.6338760757467696,
+          "force_L2_rel_pct": 4.643664860744734,
+          "max_force_component_error": 2.034562933545134
+        },
+        {
+          "path": "exact_cubic",
+          "energy_kcal": -70.71946812132492,
+          "dE_kcal": -0.7447167194389266,
+          "force_L2_rel_pct": 2.54041020112986,
+          "max_force_component_error": 1.0232815209919028
+        },
+        {
+          "path": "exact_cubic_Wilson_OOP",
+          "energy_kcal": -70.72487614927704,
+          "dE_kcal": -0.7501247473910411,
+          "force_L2_rel_pct": 2.5254210673596433,
+          "max_force_component_error": 1.0232815209919064
+        },
+        {
+          "path": "exact_cubic_Wilson_OOP_native_improper_order",
+          "energy_kcal": -70.72487614926463,
+          "dE_kcal": -0.750124747378635,
+          "force_L2_rel_pct": 2.525421066842375,
+          "max_force_component_error": 1.0232815209919064
+        }
+      ]
+    }
+  ],
+  "energy_decomposition": [
+    {
+      "site": "FAD_Site1",
+      "openmm": {
+        "str": 42.02098372978004,
+        "ang": 28.487311058639058,
+        "oop": 24.023937150241558,
+        "tor": 68.788044449097,
+        "vdw": 18.274391907176312,
+        "ele": -169.02663940817885,
+        "stb": 0
+      },
+      "native": {
+        "str": 42.020984805924,
+        "ang": 28.487309335113,
+        "stb": 0.0,
+        "oop": 24.040245469635,
+        "tor": 70.631610732471,
+        "vdw": 18.262757250729,
+        "ele": -169.023324056907
+      },
+      "delta": {
+        "str": -1.076143959721776e-06,
+        "ang": 1.7235260578729594e-06,
+        "oop": -0.016308319393441906,
+        "tor": -1.8435662833740025,
+        "vdw": 0.011634656447313318,
+        "ele": -0.003315351271851341,
+        "stb": 0.0
+      }
+    },
+    {
+      "site": "FAD_OppositeSite2",
+      "openmm": {
+        "str": 8.271675354191366,
+        "ang": 20.16949393084051,
+        "oop": 0.3045709994069972,
+        "tor": 47.201876540089636,
+        "vdw": 19.819524208639216,
+        "ele": -166.49201718243236,
+        "stb": 0
+      },
+      "native": {
+        "str": 8.271675925239,
+        "ang": 20.169491545319,
+        "stb": 0.0,
+        "oop": 0.311715693319,
+        "tor": 47.953266198516,
+        "vdw": 19.807800291143,
+        "ele": -166.488701055422
+      },
+      "delta": {
+        "str": -5.710476340681225e-07,
+        "ang": 2.3855215083301573e-06,
+        "oop": -0.007144693912002786,
+        "tor": -0.751389658426362,
+        "vdw": 0.011723917496215819,
+        "ele": -0.003316127010350556,
+        "stb": 0.0
+      }
+    }
+  ],
+  "scope": "Native isolated oxidized FAD geometries, not full complex or validated dynamics; residual torsion mismatch unresolved"
+}
