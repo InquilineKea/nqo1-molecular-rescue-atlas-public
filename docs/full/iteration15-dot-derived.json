@@ -1,0 +1,1366 @@
+{
+  "scope": "Dot independent Iteration 15 actual measured results. No production MD or screening. No Antigravity writes.",
+  "date": "2027-01-02",
+  "standalone": {
+    "completed": "8 isolated reconstructions, 24 coordinate sets with CIF and exact-order nm NumPy arrays, same-engine reader parity on each",
+    "blocker": "No full system MD or thermodynamic validity. H-only starting structures have high heavy-atom force; restrained models nonzero force in absence of restraints.",
+    "RCSB_exact_hashes": {
+      "5EA2": "5ab8db2968fb8d25fed721f3dfbf400e7d4ebfcf007e197d7879c3ae569e0c8e",
+      "4CF6": "342e58f1b6bb405ecce2b5498ef5487d94c7f225eb9e883fa51f9927a96d0bd3"
+    },
+    "archive_inputs_rehashed_unchanged": 11,
+    "prior_outputs_verified": 52,
+    "formula_states": {
+      "FAD": "84 atoms, 53 heavy/31 H, -2; C7 3 heavy neighbors only",
+      "FADR": "86 atoms, 53 heavy/33 H, -2; H1 bonded N1 and H5 bonded N5"
+    },
+    "old_contaminated_standalone": {
+      "FAD": {
+        "C7_C6_A": 1.5228263197095053,
+        "C7_C8_A": 1.538668255342911,
+        "C7_out_of_plane_A": 0.4905534504143521,
+        "iso14_planarity_RMSD_A": 0.15703923349595392
+      },
+      "FADR": {
+        "C7_C6_A": 1.4187038106036238,
+        "C7_C8_A": 1.4351460205223667,
+        "C7_out_of_plane_A": 0.3243127644685491,
+        "iso14_planarity_RMSD_A": 0.14884513883817022
+      }
+    },
+    "new_restrained": {
+      "5EA2_A_FAD": {
+        "C7_C6_A": 1.400869,
+        "C7_C8_A": 1.413476,
+        "C7_out_of_plane_A": 0.011549,
+        "iso14_planarity_RMSD_A": 0.064483,
+        "energy_kJ_mol": -570.245352,
+        "max_force_kJ_mol_nm": 190.167047,
+        "hydrogen_force_max_kJ_mol_nm": 13.87538,
+        "heavy_displacement_RMSD_A": 0.095175,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.806031,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      },
+      "5EA2_A_FADR": {
+        "C7_C6_A": 1.400827,
+        "C7_C8_A": 1.410916,
+        "C7_out_of_plane_A": 0.003969,
+        "iso14_planarity_RMSD_A": 0.171457,
+        "energy_kJ_mol": -1006.536255,
+        "max_force_kJ_mol_nm": 217.092778,
+        "hydrogen_force_max_kJ_mol_nm": 17.9359,
+        "heavy_displacement_RMSD_A": 0.135024,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.775124,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      },
+      "5EA2_C_FAD": {
+        "C7_C6_A": 1.401013,
+        "C7_C8_A": 1.412932,
+        "C7_out_of_plane_A": 0.00762,
+        "iso14_planarity_RMSD_A": 0.0753,
+        "energy_kJ_mol": -579.200189,
+        "max_force_kJ_mol_nm": 152.317759,
+        "hydrogen_force_max_kJ_mol_nm": 16.051646,
+        "heavy_displacement_RMSD_A": 0.095934,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.789463,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      },
+      "5EA2_C_FADR": {
+        "C7_C6_A": 1.400775,
+        "C7_C8_A": 1.410964,
+        "C7_out_of_plane_A": 0.002162,
+        "iso14_planarity_RMSD_A": 0.174728,
+        "energy_kJ_mol": -1016.782822,
+        "max_force_kJ_mol_nm": 217.386754,
+        "hydrogen_force_max_kJ_mol_nm": 18.345981,
+        "heavy_displacement_RMSD_A": 0.129329,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.797745,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      },
+      "4CF6_A_FAD": {
+        "C7_C6_A": 1.400422,
+        "C7_C8_A": 1.413355,
+        "C7_out_of_plane_A": 0.006571,
+        "iso14_planarity_RMSD_A": 0.051539,
+        "energy_kJ_mol": -549.232463,
+        "max_force_kJ_mol_nm": 205.64395,
+        "hydrogen_force_max_kJ_mol_nm": 19.501077,
+        "heavy_displacement_RMSD_A": 0.102978,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.751868,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      },
+      "4CF6_A_FADR": {
+        "C7_C6_A": 1.400115,
+        "C7_C8_A": 1.411247,
+        "C7_out_of_plane_A": 0.004068,
+        "iso14_planarity_RMSD_A": 0.148471,
+        "energy_kJ_mol": -991.958559,
+        "max_force_kJ_mol_nm": 184.186807,
+        "hydrogen_force_max_kJ_mol_nm": 12.586638,
+        "heavy_displacement_RMSD_A": 0.13243,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.764638,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      },
+      "4CF6_B_FAD": {
+        "C7_C6_A": 1.400255,
+        "C7_C8_A": 1.4134,
+        "C7_out_of_plane_A": 0.005271,
+        "iso14_planarity_RMSD_A": 0.051909,
+        "energy_kJ_mol": -550.733844,
+        "max_force_kJ_mol_nm": 225.387506,
+        "hydrogen_force_max_kJ_mol_nm": 15.083843,
+        "heavy_displacement_RMSD_A": 0.108831,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.77779,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      },
+      "4CF6_B_FADR": {
+        "C7_C6_A": 1.400478,
+        "C7_C8_A": 1.411513,
+        "C7_out_of_plane_A": 0.003619,
+        "iso14_planarity_RMSD_A": 0.145992,
+        "energy_kJ_mol": -995.011032,
+        "max_force_kJ_mol_nm": 234.4632,
+        "hydrogen_force_max_kJ_mol_nm": 19.703961,
+        "heavy_displacement_RMSD_A": 0.132389,
+        "nonbonded_min_excluding_1_2_1_3_A": 1.786553,
+        "reader_energy_abs_diff_kJ_mol": 0,
+        "reader_force_relative_L2": 0,
+        "cif_coordinate_max_error_nm": 0.000005
+      }
+    },
+    "notes": [
+      "Both original crystal files are exact current RCSB byte matches; 5EA2 dimer A/C from REMARK 350.",
+      "4CF6 raw C7 flat but long C7-C8 (1.4829/1.4836 A) at 2.7 A crystallographic resolution; do not mistake planarity for quantitative bond agreement.",
+      "The oxidized form is modeled from crystal heavy geometry, fully reduced form built from same geometry by N1 and N5 addition, not an experimental redox structure.",
+      "H positions initially constructed from old local H-relative directions (prior contaminated heavy coordinates never transferred) and relaxed with heavy geometry held exactly. Restrained min allows flavin deformation.",
+      "No CGenFF force-field parameters or raw vendor files changed. AM1-BCC Muse refresh explicitly outside this CHARMM-family branch, prior contaminated GAFF2 geometry flagged; no cross-family mixing.",
+      "Force-field reader parity on same OpenMM Reference evaluator is not independent engine validation or accuracy."
+    ]
+  },
+  "historical_holo": {
+    "scope": "Independent read-only observation of historic coordinates, not Iteration 15 clean rebuild or new dynamics. Historical source heavy atoms overwritten by receptor native heavy atoms; standalone coordinates supplied H transfer templates. Do not infer contamination absent actual coordinates.",
+    "models": [
+      {
+        "redox": "oxidized",
+        "particles": 73150,
+        "constraints": 68559,
+        "charge_e": -1.7053025658242404e-13,
+        "force_types": [
+          "HarmonicBondForce",
+          "PeriodicTorsionForce",
+          "CustomTorsionForce",
+          "CMAPTorsionForce",
+          "NonbondedForce",
+          "LennardJones",
+          "CustomTorsionForce",
+          "CMMotionRemover",
+          "HarmonicAngleForce",
+          "LennardJones14"
+        ],
+        "exceptions": 112921,
+        "sha256_system": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+        "sha256_topology": "56f919133ac559f8343d73a88ed69cd9532c9e0cadfee7c6067d564968356420",
+        "states": [
+          {
+            "stage": "initial",
+            "verified_hash": "e3a4dc321937118dcae0b5ad62c42ad2607ec2484c6854990d4230993ae4abf5",
+            "time_ps": 0,
+            "sites": [
+              {
+                "chain": "C",
+                "residue": "FAD",
+                "atoms": 84,
+                "unique_names": 84,
+                "C7_C6_A": 1.3784088653226243,
+                "C7_C8_A": 1.399075766354346,
+                "C7_C7M_A": 1.5231194962969925,
+                "C7_neighbor_plane_departure_A": 0.0053035981829737955,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.11330298256972593
+              },
+              {
+                "chain": "D",
+                "residue": "FAD",
+                "atoms": 84,
+                "unique_names": 84,
+                "C7_C6_A": 1.3768609225335737,
+                "C7_C8_A": 1.3984141017595593,
+                "C7_C7M_A": 1.522742263155521,
+                "C7_neighbor_plane_departure_A": 0.009245432223674209,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.1149424835269052
+              }
+            ]
+          },
+          {
+            "stage": "minimized",
+            "verified_hash": "94c1ffb0154a76ad137a7121c3c1de2ea167e1ef0f2a179b7940bcae09591217",
+            "time_ps": 0,
+            "sites": [
+              {
+                "chain": "C",
+                "residue": "FAD",
+                "atoms": 84,
+                "unique_names": 84,
+                "C7_C6_A": 1.4013736272937456,
+                "C7_C8_A": 1.4105668228913784,
+                "C7_C7M_A": 1.49979006223339,
+                "C7_neighbor_plane_departure_A": 0.023807581599721933,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.1194621541602832
+              },
+              {
+                "chain": "D",
+                "residue": "FAD",
+                "atoms": 84,
+                "unique_names": 84,
+                "C7_C6_A": 1.3862527559629174,
+                "C7_C8_A": 1.412925318748067,
+                "C7_C7M_A": 1.521440813316787,
+                "C7_neighbor_plane_departure_A": 0.005052242496224026,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.10688862149592367
+              }
+            ]
+          },
+          {
+            "stage": "integration_diagnostic",
+            "verified_hash": "9db4ddaae3d121e980dfa3ee5e3e56ff759a73facfe06a94d27c7b2389b825aa",
+            "time_ps": 0.49999999999997263,
+            "sites": [
+              {
+                "chain": "C",
+                "residue": "FAD",
+                "atoms": 84,
+                "unique_names": 84,
+                "C7_C6_A": 1.3796898112690883,
+                "C7_C8_A": 1.4440586429129807,
+                "C7_C7M_A": 1.4990619191801555,
+                "C7_neighbor_plane_departure_A": 0.04162096733603507,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.12678079921324545
+              },
+              {
+                "chain": "D",
+                "residue": "FAD",
+                "atoms": 84,
+                "unique_names": 84,
+                "C7_C6_A": 1.4108110765486654,
+                "C7_C8_A": 1.4115841768135278,
+                "C7_C7M_A": 1.4772468730909165,
+                "C7_neighbor_plane_departure_A": 0.052889001975101074,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.09253351296439839
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "redox": "reduced",
+        "particles": 73157,
+        "constraints": 68566,
+        "charge_e": -1.7053025658242404e-13,
+        "force_types": [
+          "HarmonicBondForce",
+          "PeriodicTorsionForce",
+          "CustomTorsionForce",
+          "CMAPTorsionForce",
+          "NonbondedForce",
+          "LennardJones",
+          "CustomTorsionForce",
+          "CMMotionRemover",
+          "HarmonicAngleForce",
+          "LennardJones14"
+        ],
+        "exceptions": 112952,
+        "sha256_system": "71d7064428a6f00c663e3ae8193e32b453a1b30a031bddd887f051a20070cf80",
+        "sha256_topology": "aba9d6717f7132a244d2ccd2a591604812204fc5ac03076b8fac2c591e9d7254",
+        "states": [
+          {
+            "stage": "initial",
+            "verified_hash": "c1e4413b618f320b104db73e57667c858acf92528c1ecf32febb4df125dc6ffc",
+            "time_ps": 0,
+            "sites": [
+              {
+                "chain": "C",
+                "residue": "FADR",
+                "atoms": 86,
+                "unique_names": 86,
+                "C7_C6_A": 1.3784088653226243,
+                "C7_C8_A": 1.399075766354346,
+                "C7_C7M_A": 1.5231194962969925,
+                "C7_neighbor_plane_departure_A": 0.0053035981829737955,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.11330298256972593
+              },
+              {
+                "chain": "D",
+                "residue": "FADR",
+                "atoms": 86,
+                "unique_names": 86,
+                "C7_C6_A": 1.3768609225335737,
+                "C7_C8_A": 1.3984141017595593,
+                "C7_C7M_A": 1.522742263155521,
+                "C7_neighbor_plane_departure_A": 0.009245432223674209,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.1149424835269052
+              }
+            ]
+          },
+          {
+            "stage": "minimized",
+            "verified_hash": "f6ceb57334986b76ae9cca06eceff0f13dbbd231ff602de8639c3020800b0555",
+            "time_ps": 0,
+            "sites": [
+              {
+                "chain": "C",
+                "residue": "FADR",
+                "atoms": 86,
+                "unique_names": 86,
+                "C7_C6_A": 1.4000508186493108,
+                "C7_C8_A": 1.4087563764983073,
+                "C7_C7M_A": 1.5023654367616568,
+                "C7_neighbor_plane_departure_A": 0.034964072676916313,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.18902082007828752
+              },
+              {
+                "chain": "D",
+                "residue": "FADR",
+                "atoms": 86,
+                "unique_names": 86,
+                "C7_C6_A": 1.3865441930834879,
+                "C7_C8_A": 1.4370760776088438,
+                "C7_C7M_A": 1.5008368063418867,
+                "C7_neighbor_plane_departure_A": 0.028055917188698022,
+                "ring_points": 14,
+                "ring_planarity_rmsd_A": 0.19738849721119195
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "historical_reader": {
+    "scope": "historical oxidized 5EA2 candidate reader regeneration, same OpenMM CPU reference, not independent force-field validation or clean new system. No MD.",
+    "version": "8.6.1",
+    "reference_source_sha256": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+    "status": "computed",
+    "topology_atoms": 73150,
+    "particles": [
+      73150,
+      73150
+    ],
+    "constraints": [
+      68559,
+      68559
+    ],
+    "force_types": [
+      [
+        {
+          "name": "HarmonicBondForce",
+          "class": "HarmonicBondForce"
+        },
+        {
+          "name": "PeriodicTorsionForce",
+          "class": "PeriodicTorsionForce"
+        },
+        {
+          "name": "CustomTorsionForce",
+          "class": "CustomTorsionForce"
+        },
+        {
+          "name": "CMAPTorsionForce",
+          "class": "CMAPTorsionForce"
+        },
+        {
+          "name": "NonbondedForce",
+          "class": "NonbondedForce"
+        },
+        {
+          "name": "LennardJones",
+          "class": "CustomNonbondedForce"
+        },
+        {
+          "name": "CustomTorsionForce",
+          "class": "CustomTorsionForce"
+        },
+        {
+          "name": "CMMotionRemover",
+          "class": "CMMotionRemover"
+        },
+        {
+          "name": "HarmonicAngleForce",
+          "class": "HarmonicAngleForce"
+        },
+        {
+          "name": "LennardJones14",
+          "class": "CustomBondForce"
+        }
+      ],
+      [
+        {
+          "name": "HarmonicBondForce",
+          "class": "HarmonicBondForce"
+        },
+        {
+          "name": "PeriodicTorsionForce",
+          "class": "PeriodicTorsionForce"
+        },
+        {
+          "name": "CustomTorsionForce",
+          "class": "CustomTorsionForce"
+        },
+        {
+          "name": "CMAPTorsionForce",
+          "class": "CMAPTorsionForce"
+        },
+        {
+          "name": "NonbondedForce",
+          "class": "NonbondedForce"
+        },
+        {
+          "name": "LennardJones",
+          "class": "CustomNonbondedForce"
+        },
+        {
+          "name": "CustomTorsionForce",
+          "class": "CustomTorsionForce"
+        },
+        {
+          "name": "CMMotionRemover",
+          "class": "CMMotionRemover"
+        },
+        {
+          "name": "HarmonicAngleForce",
+          "class": "HarmonicAngleForce"
+        },
+        {
+          "name": "LennardJones14",
+          "class": "CustomBondForce"
+        }
+      ]
+    ],
+    "rebuild_seconds": 19.60899999999674,
+    "nonbonded": [
+      {
+        "exceptions": 112921,
+        "charge_e": 3.972516759986888e-15,
+        "cutoff_nm": 1,
+        "method": 4,
+        "ewald": 0.0005
+      },
+      {
+        "exceptions": 112921,
+        "charge_e": 3.972516759986888e-15,
+        "cutoff_nm": 1,
+        "method": 4,
+        "ewald": 0.0005
+      }
+    ],
+    "rows": [
+      {
+        "stage": "initial",
+        "archived_E_kJ_mol": -643292.9283066494,
+        "regenerated_E_kJ_mol": -643292.9283066494,
+        "delta_E_kJ_mol": 0,
+        "relative_L2_force": 1.5303735178404625e-7,
+        "max_atom_force_difference_kJ_mol_nm": 0.0625,
+        "max_force_archive_kJ_mol_nm": 418003.82125517074,
+        "term_archive": {
+          "0:HarmonicBondForce": 9055.986583476677,
+          "1:PeriodicTorsionForce": 27178.473276014156,
+          "2:CustomTorsionForce": 819.3821698474846,
+          "3:CMAPTorsionForce": -692.0015284305949,
+          "4:NonbondedForce": -972322.4526527217,
+          "5:LennardJones": 262511.7584527023,
+          "6:CustomTorsionForce": 0.5749938565270157,
+          "7:CMMotionRemover": 0,
+          "8:HarmonicAngleForce": 21665.07176788533,
+          "9:LennardJones14": 8490.278630720306
+        },
+        "term_regenerated": {
+          "0:HarmonicBondForce": 9055.986583476677,
+          "1:PeriodicTorsionForce": 27178.473276014156,
+          "2:CustomTorsionForce": 819.3821698474846,
+          "3:CMAPTorsionForce": -692.0015284305949,
+          "4:NonbondedForce": -972322.4526527217,
+          "5:LennardJones": 262511.7584527023,
+          "6:CustomTorsionForce": 0.5749938565270157,
+          "7:CMMotionRemover": 0,
+          "8:HarmonicAngleForce": 21665.07176788533,
+          "9:LennardJones14": 8490.278630720306
+        },
+        "seconds": [
+          9.48399999999674,
+          9.375
+        ]
+      },
+      {
+        "stage": "minimized",
+        "archived_E_kJ_mol": -1109096.4624726314,
+        "regenerated_E_kJ_mol": -1109096.4624726314,
+        "delta_E_kJ_mol": 0,
+        "relative_L2_force": 3.1637392757638477e-7,
+        "max_atom_force_difference_kJ_mol_nm": 0.0030124420603645182,
+        "max_force_archive_kJ_mol_nm": 4812.766689601796,
+        "term_archive": {
+          "0:HarmonicBondForce": 2795.6332663743297,
+          "1:PeriodicTorsionForce": 21144.19661848209,
+          "2:CustomTorsionForce": 305.4138819370825,
+          "3:CMAPTorsionForce": -1100.6429051385308,
+          "4:NonbondedForce": -1221249.0317562025,
+          "5:LennardJones": 74977.7434246391,
+          "6:CustomTorsionForce": 0.6209001351812806,
+          "7:CMMotionRemover": 0,
+          "8:HarmonicAngleForce": 6884.530761062567,
+          "9:LennardJones14": 7145.073336079017
+        },
+        "term_regenerated": {
+          "0:HarmonicBondForce": 2795.6332663743297,
+          "1:PeriodicTorsionForce": 21144.19661848209,
+          "2:CustomTorsionForce": 305.4138819370825,
+          "3:CMAPTorsionForce": -1100.6429051385308,
+          "4:NonbondedForce": -1221249.0317562025,
+          "5:LennardJones": 74977.7434246391,
+          "6:CustomTorsionForce": 0.6209001351812806,
+          "7:CMMotionRemover": 0,
+          "8:HarmonicAngleForce": 6884.530761062567,
+          "9:LennardJones14": 7145.073336079017
+        },
+        "seconds": [
+          9.360000000044238,
+          9.25
+        ]
+      },
+      {
+        "stage": "minimized_C7_x_plus_0.05A",
+        "archived_E_kJ_mol": -1109090.4468882973,
+        "regenerated_E_kJ_mol": -1109090.4468882973,
+        "delta_E_kJ_mol": 0,
+        "relative_L2_force": 3.149225285217311e-7,
+        "max_atom_force_difference_kJ_mol_nm": 0.0026952594735478097,
+        "max_force_archive_kJ_mol_nm": 4812.765951916911,
+        "term_archive": {
+          "0:HarmonicBondForce": 2801.969513417267,
+          "1:PeriodicTorsionForce": 21144.295098553463,
+          "2:CustomTorsionForce": 305.4138819370825,
+          "3:CMAPTorsionForce": -1100.6429051385308,
+          "4:NonbondedForce": -1221248.9982739273,
+          "5:LennardJones": 74977.75272975862,
+          "6:CustomTorsionForce": 0.6209001351812806,
+          "7:CMMotionRemover": 0,
+          "8:HarmonicAngleForce": 6886.264791748123,
+          "9:LennardJones14": 7142.877375218864
+        },
+        "term_regenerated": {
+          "0:HarmonicBondForce": 2801.969513417267,
+          "1:PeriodicTorsionForce": 21144.295098553463,
+          "2:CustomTorsionForce": 305.4138819370825,
+          "3:CMAPTorsionForce": -1100.6429051385308,
+          "4:NonbondedForce": -1221248.9982739273,
+          "5:LennardJones": 74977.75272975862,
+          "6:CustomTorsionForce": 0.6209001351812806,
+          "7:CMMotionRemover": 0,
+          "8:HarmonicAngleForce": 6886.264791748123,
+          "9:LennardJones14": 7142.877375218864
+        },
+        "seconds": [
+          9,
+          8.98399999999674
+        ]
+      }
+    ]
+  },
+  "clean_holo": {
+    "scope": "Oxidized historical 5EA2 whole-complex candidate cofactor H-only reconstruction from verified 15A raw-heavy source; preserved protein, solvent, heavy cofactor coordinates, topology and box at transfer. Actual local minimization, no MD. Same CHARMM36/CGenFF family; not independent force-field truth.",
+    "version": "8.6.1",
+    "status": "computed",
+    "protein_mapping_receipt_sha256": "471161471911732d9fcbae595793ea52d26e092e7d3381622dbb3397a8f3752a",
+    "initial_global_conformer_gate_rejected": "0.3 A strict global fit failed; independent protein frame confirms mapping, local H transfer only, heavy coordinates unchanged",
+    "matches": [
+      {
+        "system_chain": "C",
+        "source_chain": "C",
+        "source_sha256": "b70b068ae1a0b5386fb75c555d6485323e0ba5fec0c3efca469da9b5bae2fe20",
+        "exact_initial_heavy_fit_RMSD_A": 0.3290033902269129,
+        "H_rows": [
+          {
+            "H": "H3",
+            "parent": "N3",
+            "old_bond_A": 0.9969970393720529,
+            "new_bond_A": 0.9871541774211369,
+            "H_displacement_A": 0.04974685516425456,
+            "local_anchor_rmsd_A": 0.032220649276289155
+          },
+          {
+            "H": "H6",
+            "parent": "C6",
+            "old_bond_A": 1.0800004456833316,
+            "new_bond_A": 1.079568992700328,
+            "H_displacement_A": 0.06490855883230168,
+            "local_anchor_rmsd_A": 0.046831130863934686
+          },
+          {
+            "H": "H71",
+            "parent": "C7M",
+            "old_bond_A": 1.1110001652495576,
+            "new_bond_A": 1.1110560876931466,
+            "H_displacement_A": 0.029623597578331516,
+            "local_anchor_rmsd_A": 0.011875108875573259
+          },
+          {
+            "H": "H72",
+            "parent": "C7M",
+            "old_bond_A": 1.1110001320468847,
+            "new_bond_A": 1.110676456039295,
+            "H_displacement_A": 0.039019565396879514,
+            "local_anchor_rmsd_A": 0.011875108875573259
+          },
+          {
+            "H": "H73",
+            "parent": "C7M",
+            "old_bond_A": 1.1109996926596408,
+            "new_bond_A": 1.110955710188307,
+            "H_displacement_A": 0.01896128963780023,
+            "local_anchor_rmsd_A": 0.011875108875573259
+          },
+          {
+            "H": "H81",
+            "parent": "C8M",
+            "old_bond_A": 1.1110000908477573,
+            "new_bond_A": 1.110648324178268,
+            "H_displacement_A": 0.1097647433976398,
+            "local_anchor_rmsd_A": 0.013177155416587285
+          },
+          {
+            "H": "H82",
+            "parent": "C8M",
+            "old_bond_A": 1.1109999456081363,
+            "new_bond_A": 1.112720369185359,
+            "H_displacement_A": 0.11074632265890436,
+            "local_anchor_rmsd_A": 0.013177155416587285
+          },
+          {
+            "H": "H83",
+            "parent": "C8M",
+            "old_bond_A": 1.1109987075787833,
+            "new_bond_A": 1.109973179856162,
+            "H_displacement_A": 0.10421878955199507,
+            "local_anchor_rmsd_A": 0.013177155416587285
+          },
+          {
+            "H": "H9",
+            "parent": "C9",
+            "old_bond_A": 1.0799999076429359,
+            "new_bond_A": 1.080195449907098,
+            "H_displacement_A": 0.07069243901306249,
+            "local_anchor_rmsd_A": 0.024792689504954456
+          },
+          {
+            "H": "H1'",
+            "parent": "C1'",
+            "old_bond_A": 1.1109979474001799,
+            "new_bond_A": 1.109629212845444,
+            "H_displacement_A": 0.07355939081248086,
+            "local_anchor_rmsd_A": 0.11755966547498505
+          },
+          {
+            "H": "H1''",
+            "parent": "C1'",
+            "old_bond_A": 1.110999242657879,
+            "new_bond_A": 1.1108856196746804,
+            "H_displacement_A": 0.06058347093379224,
+            "local_anchor_rmsd_A": 0.11755966547498505
+          },
+          {
+            "H": "H2'",
+            "parent": "C2'",
+            "old_bond_A": 1.1110009890034078,
+            "new_bond_A": 1.1129763699198667,
+            "H_displacement_A": 0.06723140420605697,
+            "local_anchor_rmsd_A": 0.10628759656753067
+          },
+          {
+            "H": "HO2'",
+            "parent": "O2'",
+            "old_bond_A": 0.9600000169961831,
+            "new_bond_A": 0.9791462658867633,
+            "H_displacement_A": 0.2544951601041746,
+            "local_anchor_rmsd_A": 0.02066848381306472
+          },
+          {
+            "H": "H3'",
+            "parent": "C3'",
+            "old_bond_A": 1.1110016265241882,
+            "new_bond_A": 1.1165581534340272,
+            "H_displacement_A": 0.09804236081442635,
+            "local_anchor_rmsd_A": 0.1213984152426331
+          },
+          {
+            "H": "HO3'",
+            "parent": "O3'",
+            "old_bond_A": 0.9600000170580708,
+            "new_bond_A": 0.9691946398943828,
+            "H_displacement_A": 1.3816410165322914,
+            "local_anchor_rmsd_A": 0.04082236593838466
+          },
+          {
+            "H": "H4'",
+            "parent": "C4'",
+            "old_bond_A": 1.1110006518875952,
+            "new_bond_A": 1.1195363549255557,
+            "H_displacement_A": 0.09675324526036724,
+            "local_anchor_rmsd_A": 0.09270134534880248
+          },
+          {
+            "H": "HO4'",
+            "parent": "O4'",
+            "old_bond_A": 0.9600000170402958,
+            "new_bond_A": 0.9758855978033492,
+            "H_displacement_A": 0.18216753800981134,
+            "local_anchor_rmsd_A": 0.06236948774437306
+          },
+          {
+            "H": "H5'",
+            "parent": "C5'",
+            "old_bond_A": 1.1110000694200248,
+            "new_bond_A": 1.1135479019781758,
+            "H_displacement_A": 0.1302919673650124,
+            "local_anchor_rmsd_A": 0.1421553419982693
+          },
+          {
+            "H": "H5''",
+            "parent": "C5'",
+            "old_bond_A": 1.111001549261416,
+            "new_bond_A": 1.1188894002536613,
+            "H_displacement_A": 0.08844281169375022,
+            "local_anchor_rmsd_A": 0.1421553419982693
+          },
+          {
+            "H": "H5B",
+            "parent": "C5B",
+            "old_bond_A": 1.1109999942226878,
+            "new_bond_A": 1.1160161378761495,
+            "H_displacement_A": 0.2804834673927436,
+            "local_anchor_rmsd_A": 0.15253366923900472
+          },
+          {
+            "H": "H5BB",
+            "parent": "C5B",
+            "old_bond_A": 1.1110028669184775,
+            "new_bond_A": 1.1170417852524586,
+            "H_displacement_A": 0.28440289633089527,
+            "local_anchor_rmsd_A": 0.15253366923900472
+          },
+          {
+            "H": "H4B",
+            "parent": "C4B",
+            "old_bond_A": 1.0999990484322972,
+            "new_bond_A": 1.10225389997042,
+            "H_displacement_A": 0.1092468807783668,
+            "local_anchor_rmsd_A": 0.1265359540409343
+          },
+          {
+            "H": "H1B",
+            "parent": "C1B",
+            "old_bond_A": 1.0999991777535159,
+            "new_bond_A": 1.1044289791562005,
+            "H_displacement_A": 0.05799695734419731,
+            "local_anchor_rmsd_A": 0.05420117483442754
+          },
+          {
+            "H": "H8",
+            "parent": "C8A",
+            "old_bond_A": 1.0900007720747853,
+            "new_bond_A": 1.0946967296927481,
+            "H_displacement_A": 0.018120099626467948,
+            "local_anchor_rmsd_A": 0.024933285932848888
+          },
+          {
+            "H": "H2",
+            "parent": "C2A",
+            "old_bond_A": 1.0900023334455644,
+            "new_bond_A": 1.0931640727722434,
+            "H_displacement_A": 0.003866824327853181,
+            "local_anchor_rmsd_A": 0.03733646405355914
+          },
+          {
+            "H": "H61",
+            "parent": "N6A",
+            "old_bond_A": 0.9999964663698425,
+            "new_bond_A": 0.9933906482346209,
+            "H_displacement_A": 0.08347293999108035,
+            "local_anchor_rmsd_A": 0.01780331363537491
+          },
+          {
+            "H": "H62",
+            "parent": "N6A",
+            "old_bond_A": 1.0000035575551074,
+            "new_bond_A": 0.9972062224033622,
+            "H_displacement_A": 0.2462560955393589,
+            "local_anchor_rmsd_A": 0.01780331363537491
+          },
+          {
+            "H": "H2BB",
+            "parent": "C2B",
+            "old_bond_A": 1.1000010142178342,
+            "new_bond_A": 1.1062795035613684,
+            "H_displacement_A": 0.02018741480407244,
+            "local_anchor_rmsd_A": 0.04868231573134121
+          },
+          {
+            "H": "H2B",
+            "parent": "O2B",
+            "old_bond_A": 0.960003223823982,
+            "new_bond_A": 0.9650117926740573,
+            "H_displacement_A": 1.1866144590303607,
+            "local_anchor_rmsd_A": 0.019696608359976102
+          },
+          {
+            "H": "H3B",
+            "parent": "C3B",
+            "old_bond_A": 1.099999194362787,
+            "new_bond_A": 1.1021979132624047,
+            "H_displacement_A": 0.05162925100308763,
+            "local_anchor_rmsd_A": 0.05741195757572767
+          },
+          {
+            "H": "H3BB",
+            "parent": "O3B",
+            "old_bond_A": 0.9600044013760313,
+            "new_bond_A": 0.9617649920848669,
+            "H_displacement_A": 1.2715944678873923,
+            "local_anchor_rmsd_A": 0.018037013524714488
+          }
+        ]
+      },
+      {
+        "system_chain": "D",
+        "source_chain": "A",
+        "source_sha256": "5a003a97c3dc7e8758c2ad383e8758031d908541d06d5e6b3a7782d855f8b40d",
+        "exact_initial_heavy_fit_RMSD_A": 0.34382576766127443,
+        "H_rows": [
+          {
+            "H": "H3",
+            "parent": "N3",
+            "old_bond_A": 0.9969980175215919,
+            "new_bond_A": 0.9870869617212057,
+            "H_displacement_A": 0.11227502054510216,
+            "local_anchor_rmsd_A": 0.07550323489501856
+          },
+          {
+            "H": "H6",
+            "parent": "C6",
+            "old_bond_A": 1.07999629765107,
+            "new_bond_A": 1.0798031024219192,
+            "H_displacement_A": 0.018304527872360126,
+            "local_anchor_rmsd_A": 0.06019253031887707
+          },
+          {
+            "H": "H71",
+            "parent": "C7M",
+            "old_bond_A": 1.1109970993491614,
+            "new_bond_A": 1.111032119247683,
+            "H_displacement_A": 0.19431502090761626,
+            "local_anchor_rmsd_A": 0.01741330057924648
+          },
+          {
+            "H": "H72",
+            "parent": "C7M",
+            "old_bond_A": 1.1109974519179802,
+            "new_bond_A": 1.1105225211583973,
+            "H_displacement_A": 0.1847715463164205,
+            "local_anchor_rmsd_A": 0.01741330057924648
+          },
+          {
+            "H": "H73",
+            "parent": "C7M",
+            "old_bond_A": 1.1109976866411615,
+            "new_bond_A": 1.1111407651598415,
+            "H_displacement_A": 0.1984580664050269,
+            "local_anchor_rmsd_A": 0.01741330057924648
+          },
+          {
+            "H": "H81",
+            "parent": "C8M",
+            "old_bond_A": 1.1110019921493783,
+            "new_bond_A": 1.1107753823343416,
+            "H_displacement_A": 0.05044492761301149,
+            "local_anchor_rmsd_A": 0.02088935423529862
+          },
+          {
+            "H": "H82",
+            "parent": "C8M",
+            "old_bond_A": 1.1109994442810787,
+            "new_bond_A": 1.1126378476395642,
+            "H_displacement_A": 0.040310261544401885,
+            "local_anchor_rmsd_A": 0.02088935423529862
+          },
+          {
+            "H": "H83",
+            "parent": "C8M",
+            "old_bond_A": 1.1109982266084486,
+            "new_bond_A": 1.1098484986699746,
+            "H_displacement_A": 0.04841059133746135,
+            "local_anchor_rmsd_A": 0.02088935423529862
+          },
+          {
+            "H": "H9",
+            "parent": "C9",
+            "old_bond_A": 1.0799974802458703,
+            "new_bond_A": 1.080201615440377,
+            "H_displacement_A": 0.03580168360895168,
+            "local_anchor_rmsd_A": 0.04694297806690201
+          },
+          {
+            "H": "H1'",
+            "parent": "C1'",
+            "old_bond_A": 1.11099966518212,
+            "new_bond_A": 1.110103206913666,
+            "H_displacement_A": 0.028348556973939332,
+            "local_anchor_rmsd_A": 0.06800519410646648
+          },
+          {
+            "H": "H1''",
+            "parent": "C1'",
+            "old_bond_A": 1.111000662130176,
+            "new_bond_A": 1.1104095685826907,
+            "H_displacement_A": 0.032223958945912595,
+            "local_anchor_rmsd_A": 0.06800519410646648
+          },
+          {
+            "H": "H2'",
+            "parent": "C2'",
+            "old_bond_A": 1.111000740166793,
+            "new_bond_A": 1.1135339330258398,
+            "H_displacement_A": 0.080707670190338,
+            "local_anchor_rmsd_A": 0.10547293506873615
+          },
+          {
+            "H": "HO2'",
+            "parent": "O2'",
+            "old_bond_A": 0.9600000170031007,
+            "new_bond_A": 0.9780357048697151,
+            "H_displacement_A": 0.3727720860794823,
+            "local_anchor_rmsd_A": 0.013027842170863486
+          },
+          {
+            "H": "H3'",
+            "parent": "C3'",
+            "old_bond_A": 1.111001260415088,
+            "new_bond_A": 1.1170207921072939,
+            "H_displacement_A": 0.04131363607384531,
+            "local_anchor_rmsd_A": 0.17261262097350263
+          },
+          {
+            "H": "HO3'",
+            "parent": "O3'",
+            "old_bond_A": 0.9600000169954681,
+            "new_bond_A": 0.9683095011410349,
+            "H_displacement_A": 0.563066273741386,
+            "local_anchor_rmsd_A": 0.034010508463340014
+          },
+          {
+            "H": "H4'",
+            "parent": "C4'",
+            "old_bond_A": 1.1110003475684536,
+            "new_bond_A": 1.1187587407479782,
+            "H_displacement_A": 0.0648128176737531,
+            "local_anchor_rmsd_A": 0.1206730438901163
+          },
+          {
+            "H": "HO4'",
+            "parent": "O4'",
+            "old_bond_A": 0.9600000169992138,
+            "new_bond_A": 0.9763250944229604,
+            "H_displacement_A": 0.1412343176438229,
+            "local_anchor_rmsd_A": 0.034255014065081225
+          },
+          {
+            "H": "H5'",
+            "parent": "C5'",
+            "old_bond_A": 1.1109996704843188,
+            "new_bond_A": 1.1140460448293872,
+            "H_displacement_A": 0.1662202603709409,
+            "local_anchor_rmsd_A": 0.19346098683786528
+          },
+          {
+            "H": "H5''",
+            "parent": "C5'",
+            "old_bond_A": 1.1110021443179396,
+            "new_bond_A": 1.1202050972924569,
+            "H_displacement_A": 0.11036018991973487,
+            "local_anchor_rmsd_A": 0.19346098683786528
+          },
+          {
+            "H": "H5B",
+            "parent": "C5B",
+            "old_bond_A": 1.111001319880657,
+            "new_bond_A": 1.1147863562136016,
+            "H_displacement_A": 0.2138653216705774,
+            "local_anchor_rmsd_A": 0.19262585895225026
+          },
+          {
+            "H": "H5BB",
+            "parent": "C5B",
+            "old_bond_A": 1.1110020832614254,
+            "new_bond_A": 1.1173860031341,
+            "H_displacement_A": 0.21467295718872498,
+            "local_anchor_rmsd_A": 0.19262585895225026
+          },
+          {
+            "H": "H4B",
+            "parent": "C4B",
+            "old_bond_A": 1.1000003203289883,
+            "new_bond_A": 1.1034381677284897,
+            "H_displacement_A": 0.08108002611134749,
+            "local_anchor_rmsd_A": 0.1015148662226033
+          },
+          {
+            "H": "H1B",
+            "parent": "C1B",
+            "old_bond_A": 1.099999177360591,
+            "new_bond_A": 1.104470053917261,
+            "H_displacement_A": 0.025541026938673425,
+            "local_anchor_rmsd_A": 0.13735086847453942
+          },
+          {
+            "H": "H8",
+            "parent": "C8A",
+            "old_bond_A": 1.0900046400986827,
+            "new_bond_A": 1.0944659428232575,
+            "H_displacement_A": 0.059161560425097875,
+            "local_anchor_rmsd_A": 0.058020870297969054
+          },
+          {
+            "H": "H2",
+            "parent": "C2A",
+            "old_bond_A": 1.0899965334902422,
+            "new_bond_A": 1.0931651110422438,
+            "H_displacement_A": 0.035201618071145885,
+            "local_anchor_rmsd_A": 0.037658597180003674
+          },
+          {
+            "H": "H61",
+            "parent": "N6A",
+            "old_bond_A": 1.0000017012453435,
+            "new_bond_A": 0.9931926801985613,
+            "H_displacement_A": 0.0307195202296684,
+            "local_anchor_rmsd_A": 0.028807092256740628
+          },
+          {
+            "H": "H62",
+            "parent": "N6A",
+            "old_bond_A": 0.9999990401297172,
+            "new_bond_A": 0.9970589049800437,
+            "H_displacement_A": 0.19997828709960114,
+            "local_anchor_rmsd_A": 0.028807092256740628
+          },
+          {
+            "H": "H2BB",
+            "parent": "C2B",
+            "old_bond_A": 1.1000000689057234,
+            "new_bond_A": 1.104457215106135,
+            "H_displacement_A": 0.027938784034283168,
+            "local_anchor_rmsd_A": 0.07853814004464377
+          },
+          {
+            "H": "H2B",
+            "parent": "O2B",
+            "old_bond_A": 0.960000016997097,
+            "new_bond_A": 0.966396869821093,
+            "H_displacement_A": 1.437921781356396,
+            "local_anchor_rmsd_A": 0.023040983222144155
+          },
+          {
+            "H": "H3B",
+            "parent": "C3B",
+            "old_bond_A": 1.0999989285409284,
+            "new_bond_A": 1.1020903501982036,
+            "H_displacement_A": 0.030015642705034443,
+            "local_anchor_rmsd_A": 0.04646604482471555
+          },
+          {
+            "H": "H3BB",
+            "parent": "O3B",
+            "old_bond_A": 0.9600000169918714,
+            "new_bond_A": 0.962066697272078,
+            "H_displacement_A": 1.6132199210949019,
+            "local_anchor_rmsd_A": 0.018299655615188207
+          }
+        ]
+      }
+    ],
+    "source_system_sha256": "a339d0c24bc0e0d20c880c4020324685a30e4c66c49a88e84b21a8ded57eb7e8",
+    "source_initial_state_sha256": "e3a4dc321937118dcae0b5ad62c42ad2607ec2484c6854990d4230993ae4abf5",
+    "source_minimized_state_sha256": "94c1ffb0154a76ad137a7121c3c1de2ea167e1ef0f2a179b7940bcae09591217",
+    "source_pdb_sha256": "56f919133ac559f8343d73a88ed69cd9532c9e0cadfee7c6067d564968356420",
+    "changed_hydrogens": 62,
+    "cofactor_geometry_before": [
+      {
+        "chain": "C",
+        "C7_C6_A": 1.4013736272937456,
+        "C7_C8_A": 1.4105668228913784,
+        "C7_oop_A": 0.023807581599721933
+      },
+      {
+        "chain": "D",
+        "C7_C6_A": 1.3862527559629174,
+        "C7_C8_A": 1.412925318748067,
+        "C7_oop_A": 0.005052242496224026
+      }
+    ],
+    "cofactor_geometry_after_H_transfer": [
+      {
+        "chain": "C",
+        "C7_C6_A": 1.4013736272937456,
+        "C7_C8_A": 1.4105668228913784,
+        "C7_oop_A": 0.023807581599721933
+      },
+      {
+        "chain": "D",
+        "C7_C6_A": 1.3862527559629174,
+        "C7_C8_A": 1.412925318748067,
+        "C7_oop_A": 0.005052242496224026
+      }
+    ],
+    "platform": "OpenCL",
+    "properties": {
+      "Precision": "mixed"
+    },
+    "rows": [
+      {
+        "stage": "historical_minimized",
+        "energy_kJ_mol": -1109096.188952513,
+        "maxF_kJ_mol_nm": 4812.613623193912,
+        "rmsF_kJ_mol_nm": 987.9302303658885,
+        "maxF_FAD_kJ_mol_nm": 3020.1271645520483,
+        "maxF_FAD_H_kJ_mol_nm": 1222.9032901185747,
+        "top_force_atoms": [
+          {
+            "chain": "B",
+            "res": "GLU",
+            "resid": "92",
+            "atom": "CD",
+            "force_kJ_mol_nm": 4812.613623193912
+          },
+          {
+            "chain": "B",
+            "res": "TRP",
+            "resid": "34",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 4353.736873811264
+          },
+          {
+            "chain": "A",
+            "res": "TRP",
+            "resid": "105",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 4225.326663775087
+          },
+          {
+            "chain": "B",
+            "res": "ARG",
+            "resid": "4",
+            "atom": "NE",
+            "force_kJ_mol_nm": 4194.720822461572
+          },
+          {
+            "chain": "A",
+            "res": "LEU",
+            "resid": "29",
+            "atom": "C",
+            "force_kJ_mol_nm": 3933.919169129085
+          }
+        ],
+        "geometry": [
+          {
+            "chain": "C",
+            "C7_C6_A": 1.4013743380139394,
+            "C7_C8_A": 1.410566370516185,
+            "C7_oop_A": 0.023807571396486177
+          },
+          {
+            "chain": "D",
+            "C7_C6_A": 1.3862550257640434,
+            "C7_C8_A": 1.412918832775301,
+            "C7_oop_A": 0.005054345707512321
+          }
+        ],
+        "finite": true
+      },
+      {
+        "stage": "clean_H_transfer",
+        "energy_kJ_mol": -1108679.159493037,
+        "maxF_kJ_mol_nm": 4812.880734880849,
+        "rmsF_kJ_mol_nm": 988.0685600584383,
+        "maxF_FAD_kJ_mol_nm": 2950.2466289126933,
+        "maxF_FAD_H_kJ_mol_nm": 1702.4090057956982,
+        "top_force_atoms": [
+          {
+            "chain": "B",
+            "res": "GLU",
+            "resid": "92",
+            "atom": "CD",
+            "force_kJ_mol_nm": 4812.880734880849
+          },
+          {
+            "chain": "B",
+            "res": "TRP",
+            "resid": "34",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 4353.785912128754
+          },
+          {
+            "chain": "A",
+            "res": "TRP",
+            "resid": "105",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 4224.821707537955
+          },
+          {
+            "chain": "B",
+            "res": "ARG",
+            "resid": "4",
+            "atom": "NE",
+            "force_kJ_mol_nm": 4194.8773577009515
+          },
+          {
+            "chain": "A",
+            "res": "LEU",
+            "resid": "29",
+            "atom": "C",
+            "force_kJ_mol_nm": 3934.267464228686
+          }
+        ],
+        "geometry": [
+          {
+            "chain": "C",
+            "C7_C6_A": 1.4013736272937456,
+            "C7_C8_A": 1.4105668228913784,
+            "C7_oop_A": 0.023807581599721933
+          },
+          {
+            "chain": "D",
+            "C7_C6_A": 1.3862527559628997,
+            "C7_C8_A": 1.412925318748067,
+            "C7_oop_A": 0.005052242496204069
+          }
+        ],
+        "finite": true
+      },
+      {
+        "stage": "clean_H_transfer_minimized_500_cap",
+        "energy_kJ_mol": -1108804.0956824892,
+        "maxF_kJ_mol_nm": 3446.5241242322268,
+        "rmsF_kJ_mol_nm": 986.5710548792922,
+        "maxF_FAD_kJ_mol_nm": 1913.5021277919072,
+        "maxF_FAD_H_kJ_mol_nm": 1678.0950745022453,
+        "top_force_atoms": [
+          {
+            "chain": "B",
+            "res": "GLU",
+            "resid": "92",
+            "atom": "CD",
+            "force_kJ_mol_nm": 3446.5241242322268
+          },
+          {
+            "chain": "B",
+            "res": "TRP",
+            "resid": "34",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 3185.252684933488
+          },
+          {
+            "chain": "A",
+            "res": "TRP",
+            "resid": "105",
+            "atom": "CD2",
+            "force_kJ_mol_nm": 3087.9310808655014
+          },
+          {
+            "chain": "B",
+            "res": "ARG",
+            "resid": "4",
+            "atom": "NE",
+            "force_kJ_mol_nm": 3076.778443538249
+          },
+          {
+            "chain": "5",
+            "res": "HOH",
+            "resid": "14872",
+            "atom": "O",
+            "force_kJ_mol_nm": 2801.3513219352426
+          }
+        ],
+        "geometry": [
+          {
+            "chain": "C",
+            "C7_C6_A": 1.4014115660496989,
+            "C7_C8_A": 1.4110295800987391,
+            "C7_oop_A": 0.023502990750490227
+          },
+          {
+            "chain": "D",
+            "C7_C6_A": 1.387698236344359,
+            "C7_C8_A": 1.4132583651779713,
+            "C7_oop_A": 0.004524296201056786
+          }
+        ],
+        "finite": true,
+        "seconds": 4.01600000000326
+      }
+    ],
+    "CA_RMSD_A_from_historical_minimized": 0.0004510579420282377,
+    "cell_volume_nm3": 754.1213889728708,
+    "candidate_state_sha256": "b7b15992c64a6aa4d08bf82b8274c84c7664b85cdfb8e39f69e8d215ac8556c4"
+  },
+  "quantum_pilot": {
+    "status": "running",
+    "engine": "PySCF 2.15.1 / D3 1.7.0",
+    "method": "PBE0-D3(BJ)/def2-SVPD C-PCM ε=78.4",
+    "charge": -1,
+    "spin": 0,
+    "atoms": 28,
+    "electrons": 154,
+    "basis_functions": 450,
+    "angles_deg": [
+      0,
+      -90,
+      120
+    ],
+    "solvent": "water continuum",
+    "threads": 4,
+    "scf_tolerance": 1e-8,
+    "per_point_timeout_seconds": 720,
+    "source_sha256": "ed5a2b9f4c3eca97d3687df6d7b57572f3b939b228d0e58ef35a35add678644d",
+    "native_A14_delta_kcal": [
+      0,
+      10.13787,
+      12.05241
+    ],
+    "native_MMFF94x_delta_kcal": [
+      0,
+      -0.88272,
+      3.55164
+    ],
+    "scope": "Single point electronic energies on matched archived MM-relaxed coordinates. Not DFT-relaxed barrier, free energy or refit."
+  }
+}
